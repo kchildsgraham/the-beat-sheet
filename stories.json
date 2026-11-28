@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:59:29.577552+00:00",
+  "updated_at": "2026-11-28T22:27:34.079540+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,6 +20,102 @@
   "errors": [],
   "stories": [
     {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A.",
+      "summary": "Multiple aftershocks follow 5-magnitude earthquake near L.A. NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "published": "2026-11-28T20:37:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta",
+      "summary": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREpJTzhXcFFjUVdQbnlaaEZreFY1VzVTZklCX3d0WWZjOFBtNmVxUl9rQ2xWa041aFN3Mzc3MXJHVFphcjlIUXRBdU1rTFptdklMZjM2eEZwWE92N2tUY0szMmR6Mk1LajNZS1plZDNwdUg4WG1iLWU3WmFaeEFId1FvSXpmVmRSaGVz?oc=5",
+      "published": "2026-11-28T19:11:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Trump highlights flooding to make case for golf course renovation",
+      "summary": "Trump highlights flooding to make case for golf course renovation CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTS3pHb3VnbnN6OHdZSWE2Y3pBbGZheXlaR00yOHJ1cTFTNGwxa3JLa3djU1g5OVdXVDVzNUE4VjdDTGVDc0oxdlQtcGVyb2Jld0tzTXBqeGpOUnFLWkVVMzIzckg0aXRwWV9aWjR1VjV0QVVMLWtDa3VuR1Y?oc=5",
+      "published": "2026-11-28T18:48:24+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Streaming services are raising prices, but these 5+ are having sales for Black Friday",
+      "summary": "Streaming services are raising prices, but these 5+ are having sales for Black Friday NBC News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
+      "published": "2026-11-28T17:50:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+      "summary": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+      "published": "2026-11-28T17:47:44+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "summary": "EPA says initial tests show no toxic lead contamination in Iowa following detonation NPR",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUGZkR19xYVV5bWRjWWF2aTVOWjJENy1MenBCTVRsS2c5cWJLNHZtTkFwMm5VNkJDcklHX1FMME1uNjVZNjBTSmRXUmlCYkpscE10TGhiUnBLYU53anBIYkVBS0x0UXNtdE5tYmZsMHo4WXY1VWJTdm1CUVJGd3c?oc=5",
+      "published": "2026-11-28T17:32:26+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Walmart Black Friday deals are live: 45+ that are worth buying right now",
+      "summary": "Walmart Black Friday deals are live: 45+ that are worth buying right now NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3JueGwySWxtZUNpQ05pWTBLNTlQS2RsWHNKZzBUNmpUemRhMGFGYlI2QkUzT2pXNzRPLVhseEVQazQ1WkFnRlV3aV9nLTdLLURiTUJrSFlpNzREVTZjSHVSWUJTQ0x4ZDUzdDFjOWFLeTVEdzRFalozcktuWGZfR3NneEJHeXZmT0E?oc=5",
+      "published": "2026-11-28T17:15:46+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+      "summary": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw?oc=5",
+      "published": "2026-11-28T16:51:59+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
@@ -29,6 +125,32 @@
       "published": "2026-11-28T14:06:43+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Trump administration investigates 5 school districts for not outing trans kids to their parents",
+      "summary": "Trump administration investigates 5 school districts for not outing trans kids to their parents LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2cxUl9fN1MtZFJrZndZWTNaT0Y2R2JkV28yRUU4d041ZTRRUHBlR2J1dE9VbXA1VHVGRUd1M0dzZTN6SFNlOWc2dzlaSnFseFhyUnhyb01GUktMbjdBLWtYSUlIYUt2Q1JMWmFDdW01X0wzeUpQYmxRS2R0ZWZsRWFOSGRJM1pZVnF2UklhdlZvMVlzZlJFNWZTMjFYaldiX2xZcjJTME5ELXZKS2tod29zS0NXUExfUWk4MWIxaHQ2WmZL?oc=5",
+      "published": "2026-11-28T14:00:00+00:00",
+      "beats": [
+        "Politics",
+        "Schools",
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
+      "summary": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTHFCOFQyZGVyTlZpV0pMYzR1RHUzNkJidjVlZFhnUFdxTFFtd2tEaklyLWQxcG1FOVBIRmxTVnBLVVRlMzJJeHUtUGl5MGJWZV9jRGlZYkpPWGROQlRHRGcwTEtONmp2eXNfbEVSdEVfOVFJQTlWOHBuVFlRSS15aVNsVloxelo2aW9DQU1TU0doUHhXcC04WGlMalBOejZ4NE82WDQ4elQ3WjBOOE9IZ2lmcDFfT1EtU3BJ?oc=5",
+      "published": "2026-11-28T13:56:15+00:00",
+      "beats": [
+        "Business"
       ]
     },
     {
@@ -44,61 +166,13 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "Preliminary tests show no lead in water bodies near Iowa detonation",
-      "summary": "Preliminary tests show no lead in water bodies near Iowa detonation CNN",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObk95dlFpQUhjT2FQS1BoVVhwelJOaVkwVGFiUnhNQWVrLWhnMUQ5bDhoOTczdkVabXo5Y3VCTDJ3M0hSTV9uRzRMTHdvNEwzZjBTUnN4RWoyeXNUcHBVbU9tWjB6TnVkUDdwZWpsb01UUW45QV9sQjhMNXl2d3c5ZGpvQXZZaENEa3RuZy1mWUZXUHR1Y0ZETER1THNqMXUyM05UQw?oc=5",
-      "published": "2026-11-28T13:37:44+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Streaming services are raising prices, but these 5+ are having sales for Black Friday",
-      "summary": "Streaming services are raising prices, but these 5+ are having sales for Black Friday NBC News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
-      "published": "2026-11-28T12:44:46+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
-      "summary": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPTW10OWRySDlzNlJkLTFFSS14cnJuM0tNZmlRU1FmQXRxazJEMzR2dUVoeVcwalhMVlVVeUg3MHlUZnNWZklNUmpFS1lTLWR0WE5rWnBpUE1kMlRQZG03M3dNeGNLekdZNEEzWUJ1c0NqRXJfbjZ1LQ?oc=5",
-      "published": "2026-11-28T12:23:52+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says",
-      "summary": "Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says CBS News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVNCemw4b21wZ042bE9wVF9GS0ROMzVueVNlVWNHd2xlQlR0NjU3bGJxWEYwZDRubTlTenVVS2RRTnRvTHdxY3RfWW9feXBBdHB5QlFGUVlaQVJJSTNQckhCZU93emRJZUJyOGp1S2hKNmNUbjJHQjZVcENNQTRJYw?oc=5",
-      "published": "2026-11-28T11:30:24+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "summary": "Musk says Google is interested in renting more computing capacity from SpaceX CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW43NnQ4b1RjWWJMaTR2Sm1uTGlJZFREQlNac0daSUJ1S2hKV1hTWTJwWWRzam9wN1lZdDR5dlQ1OG1uZl93V2xYenB1eDktWFJxakNoZnQta1JkeHpPSk5RaGlHOG41cW9QbzY3NE9UYTlvT1Z6ekZpM0FYcXZINXlWdWlOV25scUVwUHZoX3d5RW5mRlFpRVh2dENlTVZpTVdoT0p30gGrAUFVX3lxTE01aHBUMHB5SzRvWk5mMXgtNXNrM1JGTHNHMEl1YVVVVzFqcmoyT0xsaWdSMFNwNkhoeFFHcEtVRFdaZk0yZXdGUUVoTUVKQ01TLUtNMFpPbS1aWUxPMFhrZ3BoVVZ6dlZwZkRiT1lVcnE2U0l0bjdQdXZUZG9mUTVSVmQ1VndCVjdFTWlJV0hmV01yTU9RVkVFdzJQQXhZYmtYT050NFE0ekpVSQ?oc=5",
-      "published": "2026-11-28T10:50:44+00:00",
+      "title": "Perspective: A hero's name lives on",
+      "summary": "Perspective: A hero's name lives on NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG44YW1YdVUyajlnMkFPT09rMV90VXA4Y2thT2doVzQ5TXBMQ3I4YlUzZWtXaE1jTldYZkZrUXJFSFh3eDFCVUR3a0lyR3VfaGR0a3owWUtxVEpfUWF0YnYwa2FkYUNoV2ZEQ0s2ZkdJMklRQno5bWJUR3lmOUhSN18zSmY?oc=5",
+      "published": "2026-11-28T13:00:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -107,22 +181,34 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of.",
-      "summary": "How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2lLcUVIbmVPU1hyaVh1WUFaX2tCbXNrb0ZhUEYzeHFvZjFhVnBETUhmSUdKTFBWMmR6VkhPOThSUXZOQzRiREF4dThrWHZVV1JabE1WRTBlV0p2NDUtdFFwTHV6U2VsYVRSX0NmZzlVREhOb01Dbm9Zc0YtOVVKRWVwRGNVWjBaUmg3R0FyQ28yZlU?oc=5",
-      "published": "2026-11-28T10:00:32+00:00",
+      "title": "Opinion | What the World’s Richest Man Did to the World’s Poorest Children",
+      "summary": "Opinion | What the World’s Richest Man Did to the World’s Poorest Children The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeTRidS0wbl9mczhXZnFYZEtTcEs0T2ZWbGtCaUJ6TEt2VnJ2eWk5QVEyeEhxLW42Q1lBUjF1Um9ueFhsNXM1MWdVRzg2d2ExSFd1d3lUMUhxU1FhbDZweGVjNDEtaE1naTFQSm5IZ0hyV1cwTlNXcnFQZF9mb1dZdw?oc=5",
+      "published": "2026-11-28T12:00:08+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "What voters who backed Democrats want from the next Congress, according to the data",
-      "summary": "What voters who backed Democrats want from the next Congress, according to the data CNN",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkdPZ0V6cC05Z1czNlEyMHE1SkJ4cFpVb2pEaGdnMXk2NkJ2SUpvcFNQSWRpeGV6eDVlWmpoREpnU2RuN1dzTEF2cVJaZ2YxcEhLei1Rb096RVRaNlNFQUZUajdwZHFGTU51Mm15NjZ0WmNhejdVSGcxZVI2cDd1ZGxSdEtUM3FjOF85d2xR?oc=5",
-      "published": "2026-11-28T10:00:15+00:00",
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "summary": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2lfOUpaaXlaa1NDcDdSaGNROEROVTFsMWU0Tmxhc3hReDBpR0xyRlJNa1RZTEFqcXYzQXZkaWxiVnNBSFlfMVBPVUs3SGdxNkt4M1BlVlhza294N2lvNzVfa0c3X1hpVjhPS240M2xqdk05b3ZsQ3RFOVQzdGY4TmhEZ0ZNejFa?oc=5",
+      "published": "2026-11-28T11:32:37+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.",
+      "summary": "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2lLcUVIbmVPU1hyaVh1WUFaX2tCbXNrb0ZhUEYzeHFvZjFhVnBETUhmSUdKTFBWMmR6VkhPOThSUXZOQzRiREF4dThrWHZVV1JabE1WRTBlV0p2NDUtdFFwTHV6U2VsYVRSX0NmZzlVREhOb01Dbm9Zc0YtOVVKRWVwRGNVWjBaUmg3R0FyQ28yZlU?oc=5",
+      "published": "2026-11-28T10:00:32+00:00",
       "beats": [
         "Politics"
       ]
@@ -134,9 +220,33 @@
       "title": "San Francisco Police Department vehicle crashes into front of Mission District restaurant",
       "summary": "San Francisco Police Department vehicle crashes into front of Mission District restaurant CBS News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjNXeWZLaW1yZ2NZdXFQZDBSRG9vTVhWN2JzRmFBVlVuSzh5Wm1hdnA3dHgyTFktZ2hRajM5WXRyOE5ZRDNPQktuT2ZWTElkdWZFLXNmYTg3SjZ6S3NlRC0yd0VqYkJSdmRPTEgyQW90QzJfOGQxQkdHd0t2Rk51ZWlFOTB1X05rVEYtUUNtSURaYkxsX0FZTTM1bG5zV3hacUE?oc=5",
-      "published": "2026-11-27T23:33:42+00:00",
+      "published": "2026-11-27T23:33:00+00:00",
       "beats": [
         "Schools",
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "A funeral home asked for pallbearers for a Georgia Army veteran. Hundreds came to say goodbye.",
+      "summary": "A funeral home asked for pallbearers for a Georgia Army veteran. Hundreds came to say goodbye. CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2F4ckZvREZkdEhveHVGQzVqTmtaSlZ5UEpZY3JkTTI4endnZDlEdGM3WXNkZWVGRWZ5ZWR4T19ETWM4TnlWZ2N3Q1hFVzJFeEVMMW5yLW5kVUtEdHpCSHJiNzNOVV9JUnBIdXVzT0U1dWROQXFZVVVtNkpVZm5SV1dzTlNvelAwXzlqRUVES3p6NFhnZjdhc3BXS19LMGxySWlXSGRxRUxMVFU3UGhjQWxwQmROanlweGlLWHBPcWlteXdKYjVpYXl3?oc=5",
+      "published": "2026-11-27T22:46:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Bay Area, Central Coast high tide threat remains; coastal flood advisory extended",
+      "summary": "Bay Area, Central Coast high tide threat remains; coastal flood advisory extended CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUtfT0hCV04yZkVDSHBRTDRHQTFVOXdBQjByTTRXRTBvRkNiUnV5YjdpeFF0UU5pWGpqbDhSX3lLclNibTBxeTJLc0Ewb0JsYXo0Uk02UUMzQ2lBYmJWblh1VEJNdzBIREhfM3VaSWtLMEtPb2w4Q2Z6YWt1aGFpcHQzd0xidzRpZHpGbUI5WXRvcmxuNnM4RENvZ18zdWFpTkZvbDlvUHN1dw?oc=5",
+      "published": "2026-11-27T21:08:00+00:00",
+      "beats": [
         "LGBTQ+"
       ]
     },
@@ -149,6 +259,19 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWndWbFhIdndLT0dsd0duTUxlZ0FaaUExclRVVUlYWVUzZlhMUDc3Ni1lMlREOHNoRjZYY3NPaUhWNE5mVHg1bzNsNS1BZFFkdkJlaXFlenV1OHRnQXkyeUdOZklPWVczYVdXNW4tVThmNUhlNUNKZC1hNm9LS0pvVF93c05zYW13TEE?oc=5",
       "published": "2026-11-27T21:00:00+00:00",
       "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Social media & AI are making it even more dangerous to be a trans sex worker",
+      "summary": "Social media & AI are making it even more dangerous to be a trans sex worker LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOazVQN3VfVmt1dkRQdTJST2FXLXRiODgzblRpVWdDX05ZSzQ4amZLYVdwV2lnVlNRZ0ROTFp3bTBaUGdVY3Q3SGZNWDYyV2ZZLXdRQWtvUEQzdERuRVRUaTA5SG9zNURMeTBXVzJvX01qZ0kzR0U1T1pTNXBvX3BiM2tLdFlpWEhzVG5HMjk5V3Q2YThHd3IxUkQ3VWxOMXRzTmlDWXBxcTY1QXNtMFh2cmtVcw?oc=5",
+      "published": "2026-11-27T20:00:00+00:00",
+      "beats": [
+        "Business",
         "LGBTQ+"
       ]
     },
@@ -177,51 +300,27 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Inside a Nestlé test kitchen as chefs make meals targeting GLP-1 users: \"Every bite matters more\"",
-      "summary": "Inside a Nestlé test kitchen as chefs make meals targeting GLP-1 users: \"Every bite matters more\" CBS News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tTklFdVllMFp5XzVvRHphU1paQWk5QXJXYVpueGdIM1YxTm5QenFFaWkxbDNrRU1OZk5fSEtUbzJvdmhiTDNEcEFEakZJTVcydlZka2x0Vk1zODdreTQ1MGU0ejlaVDBadXVqcFNB?oc=5",
-      "published": "2026-11-27T15:25:13+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "lets go washington",
+      "summary": "lets go washington Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nTGNOMkgwQjRhWkFzOC1HOUhzMTdPT0g0c01ENEpnUm9BeGNmTjhPUmNieXhvNVM1YnU2NVBKdDJteFFBTlM3dGpobjRhbFh3cXZYbmp6LVNHYjA?oc=5",
+      "published": "2026-11-27T05:12:11+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Can luxury save Macy’s?",
-      "summary": "Can luxury save Macy’s? NPR",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUtUZU9nb1hxR21YYXlfcHlDOGNuR0gtZUg2WHY4MnE2a0VvQ2N0eEhsbF8wbERNZzJJeEV1aVlZVmRwZTN4VWEydXA5MjUxSElzcDIxYkhtVjV3Ty1HS3E4OTlzRGJtWnIwQ212dlI1bzZlbnp4Rm9FdkptMmtwWDJKYXB6VGc?oc=5",
-      "published": "2026-11-27T10:01:00+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "david von storch",
+      "summary": "david von storch Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQlVIYzlyRldDM2dTMzFtUXpzb0s1Z2lwUjVnODhncW4xTTBscFdXN2Q2NkFyS3ZwVGkzTlNBMENnUHJ6d1puU3c0UFRrMXFoRDl0U2p0aXI?oc=5",
+      "published": "2026-11-27T05:12:10+00:00",
       "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | Jobs Are Too Messy for A.I. to Take Them All",
-      "summary": "Opinion | Jobs Are Too Messy for A.I. to Take Them All The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeURqenNzVkNtMmhRMDVaQmJrY1l6UEM0eDU0V3FxdUtnc2ZBVVdkQm9TLWlaclQ2TjVkWThBdC1MYS1XVFMwVFo5c1ZIeThFcnFHV2h0RWdKUFZSNGg3d050b3dSUQ?oc=5",
-      "published": "2026-11-27T10:00:54+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Strobe Talbott, former deputy secretary of state, has died",
-      "summary": "Strobe Talbott, former deputy secretary of state, has died NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFdrTXlzS3I2YTBMMWtRN094dlk5V3RIbHpfazdKazZyVTU3bnRHR2trUFlzbk1QNHM5aTZYRkY5WTRHaE44cld1REd6TVliekRIaS1fT1hKN0pVbFlFenE4SlhmSWpHNkQzeFpvYVhHUHo1aGJJWEhPSmM5VkJlUDlZbW1VTW1EajVENm54LUNqNDN5YWFvQw?oc=5",
-      "published": "2026-11-27T08:06:32+00:00",
-      "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -237,37 +336,25 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "The case for data centers",
-      "summary": "The case for data centers NPR",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GTVp2bTAxUG8zd2IyUXhiZTdUNloyektueHJKQTh0dVNzNFpRQzBicGZld0liQUlhZ01sblk2S0tXdnVBeXNqTEFibWhVS25SZUMxSTBHVjFJZDNnZ1FNVVJvNjVrTkdTUFFXbzE5dlNCa3RveGlvQnVn?oc=5",
-      "published": "2026-11-26T22:24:00+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Here’s the United States I wish to be thankful for…",
+      "summary": "Here’s the United States I wish to be thankful for… LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDdTUExwMTRaQ0VWUFB1OHdNN3pjZFNHX3FyTkt3WnpYWEhsd0hrLXpnWllZaDcxX0lva0dheHVFaDVSb2NNUzdRLWJ6TmJ5RHVOaHNUN1I0X3R3dU1UX0c3OWJCdUNBN0F4QmNIeW9OUUNjd24ycWFkTFZvZ1pQa3p1YXU4Mmc5NFFBbEk0OA?oc=5",
+      "published": "2026-11-26T18:00:00+00:00",
       "beats": [
-        "Business"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Pregnant Inmate Escapes in New Mexico Prison Transport Vehicle",
-      "summary": "Pregnant Inmate Escapes in New Mexico Prison Transport Vehicle The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVml1U3ZjUDhGeFlRNmNzZThzVkNhMTI2alk0cmE4dFhGUzFLZXp0ckRVT1lYcEVSYVZQTTRmcHdUUkhvVmFSejdpamUyNmxuQXkwVU9TSkdZQURPTWdDNF9xTW5MbkNBLWtLVEVQZUUyQ1BZLUxoV0JhVG5NRzlqbktkSQ?oc=5",
-      "published": "2026-11-26T22:12:04+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Black and tan coonhound Rocker is top dog at the 2026 National Dog Show",
-      "summary": "Black and tan coonhound Rocker is top dog at the 2026 National Dog Show NPR",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1BjYmF3cDFGd0xiaVdrelBwYUNnanFJTU5MSWNMNkhYMEFEMF9WUnZsZ1A2V0ZpVFBodG45X0sxZ3hLMUpjOUFDVEtoVk1BMHJPLWdrb3JlUno5RnFMbWhkYVAwLUlLNGRUaFhNUlI5UC0zY3YzNTE3NThBZlFRUWYyTnZTR2VtbTBSZQ?oc=5",
-      "published": "2026-11-26T19:00:00+00:00",
+      "title": "ICE detains man in Massachusetts after he picked up lottery winnings",
+      "summary": "ICE detains man in Massachusetts after he picked up lottery winnings CBS News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzRW9lNXZMd2wwTzBjblJDQmNNekFscTlEWFBtYnA0Z0pIdVFqakNVd25oM0dLUFdPQ3VCVl9yOF9uZVRET0NoTHFCYWhhYnF1Ykp4SWJpVU5NYXg0cVVCSjJ1Qy1nVGdVNUNzdVlycnhfWW1peTRsanVmQQ?oc=5",
+      "published": "2026-11-26T16:45:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -285,101 +372,15 @@
       ]
     },
     {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "What We’re Reading",
-      "summary": "What We’re Reading K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBONXlRcXNnVjgwV2xsRWtHcDlQTnBiYUVzV2l3NFVDQk03c1g0Q1VIOGIxal9KSkt5Ni1tNEN1ZVpqaWw0Mk9YcUtnb09jeUhQUGc1SEctWQ?oc=5",
-      "published": "2026-11-26T01:34:01+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "UPDATE: Newsom makes four appointments to California Commission on Teacher Credentialing",
-      "summary": "UPDATE: Newsom makes four appointments to California Commission on Teacher Credentialing EdSource",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaDdOUlVyRUFkd0R3Ri1sOVFXNmdYQXRxTTh6dnlORTVUbHFiMGwwZnRwVHJrVElraFdBRmZpcVZJcm1MajJ2RTV4YkZpdmthQ0FTUEtMelYwbTNNMU5td3BEM1AzSW1JUFBTQjBCdktXWmNyb0dNeFRNeGZwV1NZeE1DN1JzNnM0RWEyYm9zX3FDOVhTXzNkc2ZKSlR2NjZQYi1KWkNydlFuM0tBb3c?oc=5",
-      "published": "2026-11-25T23:47:14+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Macy’s Thanksgiving Day Parade is pushed back to Saturday due to weather",
-      "summary": "Macy’s Thanksgiving Day Parade is pushed back to Saturday due to weather NBC News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkNBMUJzMEdFclZIMEIzQl9hYWdXcXVGcEFXOUllODdDM2xNS09DcE1qazVWdGdjeGZXZzhEcHNBa1pNdGlobmRlMkdreFlCRHdBVXNtU1RKRUV1eVNWT0dTSXdva0VjNEtoZUpuek5CMzVzUHhxdkFkc2NQVE56WjdFNEh2aEVpaUNCOGRKVmZTVmVWVUE?oc=5",
-      "published": "2026-11-25T20:53:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "Portion of Pacifica Pier collapses in high surf; waves flood coastal neighborhoods",
-      "summary": "Portion of Pacifica Pier collapses in high surf; waves flood coastal neighborhoods CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWtDV0FHc1Q2aHkyS3EycTN1SlFSdm9KZEhpeHd5RzZvODkwcWZ3UnVxNE5iOGg5emZiS0dGSEQ2eFNmLTJzRFBwdC11NWhLci14cFY2ODJWN2xPM2o3cFJoTzJaWHZUdmctU01SbjFweG1BcmRyMExPcXdVeThtMnJIX1FLTGxNTUljR19oeGFEM3pQN2c?oc=5",
-      "published": "2026-11-25T20:47:00+00:00",
+      "title": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says",
+      "summary": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEY2TnNJTVlaLU1rRl9ZQW1uTnpsYVc4OXZUTU9yYnFqTEdCRzczU1QwS0QxVlZLYVgxOWZlcU9Ib3FIYUFDZjVOMkt5bkhFMzFXNHlRZTdleFFXdEpKb1pDYzZ6ZzZaR2RBa1l3TU1IZHhZcERvblhqRTEyemNMbkcxMGlxb0EyM2c2ZDZPN3JnWXZpNU1CRzlGcXZhYWVadVhRTF80VEk?oc=5",
+      "published": "2026-11-26T01:47:18+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "December 1, 2026",
-      "summary": "December 1, 2026 Education Week",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11UXpuank5VzBvXzdLNlJHYnF3SVhKRnQwdkdxbWJnUGhLSHYzMHFJN3dmdGVzaHh3WnJKNTZ5Y1dSbjZNdXJjZmh5M3lSczk0?oc=5",
-      "published": "2026-11-25T20:13:36+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "School board member unveiled as owner of hateful anti-LGBTQ+ social media account",
-      "summary": "School board member unveiled as owner of hateful anti-LGBTQ+ social media account LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlNmUEpzd3BHSWg2R1g3eWNoSkZDVThjLUxYenlFQVJGdUpFeEdBS1N3cjRrNGJ2VUR4SkIyYnZUdndWOWowQVhWLWdGYkRSZVdqcW1pdkwtMDdKaTZqYnZlV0JCM09CTWgwMGNnbTRWN1JfOUJjdDdqS3VPWHBHRVA1cFZSbS1DTG1IM2lFTHBJNVpjc2NEcm5mUzBFZU5xWTlRMmhNem5scWg2YTF2X3JGSzd6SU05?oc=5",
-      "published": "2026-11-25T20:00:00+00:00",
-      "beats": [
-        "Schools",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "How to build an ‘attitude of gratitude’ across grade levels",
-      "summary": "How to build an ‘attitude of gratitude’ across grade levels K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3ZKbWpQWUlBb3hMN0EyaTduQkVCZ0l5Y3RYTy10TmtZNUxKLXU0RGdGSFJYaE5La1ZodUZqTndMN1VpMlNRT1RQM1JPWmV5QzlzcFluQzBsaFM0NFR4MEEzTG5xWTE0WThydjhIakk2VGp5cXF0MG95bkpaUDRXUmlPdW9mVkUwbEZKd3gxT0tZVXR2NWdJcEFn?oc=5",
-      "published": "2026-11-25T19:48:23+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "UPDATE: California teacher pension fund vulnerable to stock market’s Nvidia-fueled AI turmoil",
-      "summary": "UPDATE: California teacher pension fund vulnerable to stock market’s Nvidia-fueled AI turmoil EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWtrQjRIVThOZDczS0hNZVlKUWtBRzk5T002Q1Z0NW9HdmRBS0FWbE5LQWhiZEpHbUZNcTlKTnpKVXllSWZBN19mdXBqWkhwUkx5VFpwaVNEc2JZTmV1RWpaQUJhWlFOVnNYRWNhYlFhLW5ZWnpQUHItTzJZa2ppaERXNU1Xb1lHdnN6dXdrVjNEMUpwd3A2alY1WmNWcFc4NThYWGF1U2VON1J1d3FqbllXYw?oc=5",
-      "published": "2026-11-25T19:37:11+00:00",
-      "beats": [
-        "Business",
-        "Schools"
       ]
     }
   ]
