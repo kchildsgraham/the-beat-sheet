@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T22:27:34.079540+00:00",
+  "updated_at": "2026-11-29T03:11:11.624005+00:00",
   "lookback_hours": 72,
-  "story_count": 30,
+  "story_count": 27,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,8 +17,70 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "CNN: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says",
+      "summary": "Iowa detonation testing results show no increase in levels of lead in drinking water, EPA says CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVNCemw4b21wZ042bE9wVF9GS0ROMzVueVNlVWNHd2xlQlR0NjU3bGJxWEYwZDRubTlTenVVS2RRTnRvTHdxY3RfWW9feXBBdHB5QlFGUVlaQVJJSTNQckhCZU93emRJZUJyOGp1S2hKNmNUbjJHQjZVcENNQTRJYw?oc=5",
+      "published": "2026-11-29T02:06:48+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+      "summary": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
+      "published": "2026-11-28T23:25:57+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "summary": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York NPR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5",
+      "published": "2026-11-28T22:30:32+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+      "summary": "United Fidelity Bank seized in biggest U.S. bank failure since 2024 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5",
+      "published": "2026-11-28T22:28:03+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "summary": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
+      "published": "2026-11-28T21:25:53+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
     {
       "source": "NBC News",
       "source_feed": "NBC News",
@@ -32,27 +94,27 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta",
-      "summary": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREpJTzhXcFFjUVdQbnlaaEZreFY1VzVTZklCX3d0WWZjOFBtNmVxUl9rQ2xWa041aFN3Mzc3MXJHVFphcjlIUXRBdU1rTFptdklMZjM2eEZwWE92N2tUY0szMmR6Mk1LajNZS1plZDNwdUg4WG1iLWU3WmFaeEFId1FvSXpmVmRSaGVz?oc=5",
-      "published": "2026-11-28T19:11:21+00:00",
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Connor Storrie’s spread, Heath Thorpe’s dip & Johnny Sibilly’s beach day",
+      "summary": "Connor Storrie’s spread, Heath Thorpe’s dip & Johnny Sibilly’s beach day Queerty",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2M4NkUwUlZIY1JUVGU4SVQxNy1CWkNPVmNGWTFlZ1N4cWVRNWxMTldSU1REREdxU3hYSDM5c0NJWVJ1R1ZPY0FXclRxQnhMZkljNVpVMWRDOG5PSFdaaU5TQk1GeHdwR3JJN25OUlNqYmdSeHBUVE00TTlfQWVJcHdLWG5CZjJvX2tUellEQUU5dmYzWGZSX1hTVTFRVU5TNGc?oc=5",
+      "published": "2026-11-28T19:00:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "Trump highlights flooding to make case for golf course renovation",
-      "summary": "Trump highlights flooding to make case for golf course renovation CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTS3pHb3VnbnN6OHdZSWE2Y3pBbGZheXlaR00yOHJ1cTFTNGwxa3JLa3djU1g5OVdXVDVzNUE4VjdDTGVDc0oxdlQtcGVyb2Jld0tzTXBqeGpOUnFLWkVVMzIzckg0aXRwWV9aWjR1VjV0QVVMLWtDa3VuR1Y?oc=5",
-      "published": "2026-11-28T18:48:24+00:00",
+      "title": "San Francisco Zoo staff find 15-year-old bison dead in Golden Gate Park",
+      "summary": "San Francisco Zoo staff find 15-year-old bison dead in Golden Gate Park CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVk80THJzRTdhTkNCRkVsc0poZlJTc3doQTY2VkxwOGZnSWQ0blBMRmFlX3lKaklHbmRQcXJDQWdqVFQxOXJ1YlBpWlB4YTZJdnBpWXE1M2piMDBEMmZDOFRVMGRBZmhmdmdtWWFiaEhTc01lWFhPb3pPTTNDdGNVLVF0c3AtakhPLVpEUTdOeEdDRW9DejYwOS1n?oc=5",
+      "published": "2026-11-28T17:56:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -63,18 +125,6 @@
       "summary": "Streaming services are raising prices, but these 5+ are having sales for Black Friday NBC News",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
       "published": "2026-11-28T17:50:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-      "summary": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
-      "published": "2026-11-28T17:47:44+00:00",
       "beats": [
         "Politics"
       ]
@@ -104,30 +154,6 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
-      "summary": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw?oc=5",
-      "published": "2026-11-28T16:51:59+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "summary": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls CNBC",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5",
-      "published": "2026-11-28T14:06:43+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
@@ -142,39 +168,15 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
-      "summary": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTHFCOFQyZGVyTlZpV0pMYzR1RHUzNkJidjVlZFhnUFdxTFFtd2tEaklyLWQxcG1FOVBIRmxTVnBLVVRlMzJJeHUtUGl5MGJWZV9jRGlZYkpPWGROQlRHRGcwTEtONmp2eXNfbEVSdEVfOVFJQTlWOHBuVFlRSS15aVNsVloxelo2aW9DQU1TU0doUHhXcC04WGlMalBOejZ4NE82WDQ4elQ3WjBOOE9IZ2lmcDFfT1EtU3BJ?oc=5",
-      "published": "2026-11-28T13:56:15+00:00",
+      "title": "A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor.",
+      "summary": "A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor. CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5",
+      "published": "2026-11-28T13:00:08+00:00",
       "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "summary": "The Iran war could shatter rising expectations of surplus oil supply in coming months CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-      "published": "2026-11-28T13:50:51+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Perspective: A hero's name lives on",
-      "summary": "Perspective: A hero's name lives on NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG44YW1YdVUyajlnMkFPT09rMV90VXA4Y2thT2doVzQ5TXBMQ3I4YlUzZWtXaE1jTldYZkZrUXJFSFh3eDFCVUR3a0lyR3VfaGR0a3owWUtxVEpfUWF0YnYwa2FkYUNoV2ZEQ0s2ZkdJMklRQno5bWJUR3lmOUhSN18zSmY?oc=5",
-      "published": "2026-11-28T13:00:00+00:00",
-      "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
@@ -202,18 +204,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.",
-      "summary": "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2lLcUVIbmVPU1hyaVh1WUFaX2tCbXNrb0ZhUEYzeHFvZjFhVnBETUhmSUdKTFBWMmR6VkhPOThSUXZOQzRiREF4dThrWHZVV1JabE1WRTBlV0p2NDUtdFFwTHV6U2VsYVRSX0NmZzlVREhOb01Dbm9Zc0YtOVVKRWVwRGNVWjBaUmg3R0FyQ28yZlU?oc=5",
-      "published": "2026-11-28T10:00:32+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
@@ -224,6 +214,18 @@
       "beats": [
         "Schools",
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
+      "summary": "NBC Pulls an Ad That Some Described as Antisemitic The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DQWVpNG4xcnI0WHdKcHkwNU1WRDRlNzIwbVIxdFYzSUgyY1hPRDg2QjdtLXNGYXllRWxpTG1Tb0ZDQ0RxZHdxQzNla3A1WDM1TXk0UDRrNVZIODlBVklwN1BiUno2cE1BaEhMd1E3ZlROc00?oc=5",
+      "published": "2026-11-27T23:29:54+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -246,18 +248,6 @@
       "summary": "Bay Area, Central Coast high tide threat remains; coastal flood advisory extended CBS News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUtfT0hCV04yZkVDSHBRTDRHQTFVOXdBQjByTTRXRTBvRkNiUnV5YjdpeFF0UU5pWGpqbDhSX3lLclNibTBxeTJLc0Ewb0JsYXo0Uk02UUMzQ2lBYmJWblh1VEJNdzBIREhfM3VaSWtLMEtPb2w4Q2Z6YWt1aGFpcHQzd0xidzRpZHpGbUI5WXRvcmxuNnM4RENvZ18zdWFpTkZvbDlvUHN1dw?oc=5",
       "published": "2026-11-27T21:08:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "What gay sports moment will you never forget & why?",
-      "summary": "What gay sports moment will you never forget & why? Queerty",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWndWbFhIdndLT0dsd0duTUxlZ0FaaUExclRVVUlYWVUzZlhMUDc3Ni1lMlREOHNoRjZYY3NPaUhWNE5mVHg1bzNsNS1BZFFkdkJlaXFlenV1OHRnQXkyeUdOZklPWVczYVdXNW4tVThmNUhlNUNKZC1hNm9LS0pvVF93c05zYW13TEE?oc=5",
-      "published": "2026-11-27T21:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -300,6 +290,18 @@
       ]
     },
     {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Opinion | Jobs Are Too Messy for A.I. to Take Them All",
+      "summary": "Opinion | Jobs Are Too Messy for A.I. to Take Them All The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeURqenNzVkNtMmhRMDVaQmJrY1l6UEM0eDU0V3FxdUtnc2ZBVVdkQm9TLWlaclQ2TjVkWThBdC1MYS1XVFMwVFo5c1ZIeThFcnFHV2h0RWdKUFZSNGg3d050b3dSUQ?oc=5",
+      "published": "2026-11-27T10:00:54+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -324,18 +326,6 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest",
-      "summary": "Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXhYaUN4QWFnVk1TWERzVlJGenZmeHRLNElybDFJNk9qY3kxdHZYZWYxWmF2eTdCdUo4emlHWVdpRUhQbGlFM3BrNzl2dGxvRW1jd2syUTlJYUhYaXl1bGE1Z2tvWml4R3Z5Z0JtWFZVZnhQcVZvZEx2c09Oeld4UG95aWJIcjlGUnVEOWthZ3duanJtWmF6Ng?oc=5",
-      "published": "2026-11-26T23:50:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
@@ -348,18 +338,6 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "ICE detains man in Massachusetts after he picked up lottery winnings",
-      "summary": "ICE detains man in Massachusetts after he picked up lottery winnings CBS News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzRW9lNXZMd2wwTzBjblJDQmNNekFscTlEWFBtYnA0Z0pIdVFqakNVd25oM0dLUFdPQ3VCVl9yOF9uZVRET0NoTHFCYWhhYnF1Ykp4SWJpVU5NYXg0cVVCSjJ1Qy1nVGdVNUNzdVlycnhfWW1peTRsanVmQQ?oc=5",
-      "published": "2026-11-26T16:45:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -367,18 +345,6 @@
       "summary": "The Hunting Wives’ Brittany Snow and Malin Åkerman talk the ‘beauty’ of ‘those crazy sexual moments’ Advocate.com",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PLXRMWHhVZTl3QkprVENkaHlELUU4eEZxckZoVmRCNG9zUWhKZHl6b1RabHc0YmlJQm5jNms5Y2ZQZ2lONHRoTXo1UVNJZEtST3RLaVdic1RGRndkZGdSckVQMngyRHhGekxmYzNXTnl2NEwyM3AwMkZrNVVhUGs?oc=5",
       "published": "2026-11-26T15:00:52+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says",
-      "summary": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEY2TnNJTVlaLU1rRl9ZQW1uTnpsYVc4OXZUTU9yYnFqTEdCRzczU1QwS0QxVlZLYVgxOWZlcU9Ib3FIYUFDZjVOMkt5bkhFMzFXNHlRZTdleFFXdEpKb1pDYzZ6ZzZaR2RBa1l3TU1IZHhZcERvblhqRTEyemNMbkcxMGlxb0EyM2c2ZDZPN3JnWXZpNU1CRzlGcXZhYWVadVhRTF80VEk?oc=5",
-      "published": "2026-11-26T01:47:18+00:00",
       "beats": [
         "LGBTQ+"
       ]
