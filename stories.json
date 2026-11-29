@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T03:11:11.624005+00:00",
+  "updated_at": "2026-11-29T12:23:30.493359+00:00",
   "lookback_hours": 72,
-  "story_count": 27,
+  "story_count": 30,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,10 +17,92 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "CNN: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+      "summary": "Will AI kill the stop-motion star? This director says it’s up to you CNN",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5",
+      "published": "2026-11-29T10:00:15+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Inside the Smithsonian's oldest (and newest) museum",
+      "summary": "Inside the Smithsonian's oldest (and newest) museum NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONDVrSjU0UlRJZDc4RG5mMFh4WE9fQVdqMDFfLUFxYVNRX1F0Nkx6NzJHRlg0RHhzd3FZdC1PYzVQRjVkbUloMWZBV25VVzQ4UU9SRUJLZEdOdjVaNEVHQlBoNTZlczBXN0RpV3Q1TXB4SWVaZWR0OXpTVnFNSktCeEx2bDd3ZXVrRTZ6RVhOOV9FajVxTUdKWg?oc=5",
+      "published": "2026-11-29T10:00:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "5 ways states could expand voting access after Democrats' election gains",
+      "summary": "5 ways states could expand voting access after Democrats' election gains NPR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0xjdXJvSXhhb01SbjlqRGR6TE4zYXp4a3RTMkd1cUVHS1EySzNUS1VueE5XYWpQUDVQazZjeWZEN1JtdnNWTDlvSFdzODRtbDZnaU5QRmEwbTJtU0lfUDNJdkNxU3A4ME9iS096WDJSa3BvOUpDUGhNUkh5eXJuZg?oc=5",
+      "published": "2026-11-29T10:00:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "summary": "Spaniards vote in contentious election that could see far-right gains NPR",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUc5UXNaT21FV0NSN3FLa28yWUVobVR3SzdRb2laSUJWRGpoSUJNVHg3LUFhdGtzR2VMR20yX1pKeFBtOWZNeXotUFJrNVhBLXkySkh3Sk10UWFxSV9qbGxrMU9hS3V6YllnMVJHTE5sLTBrUDhfVm5RQTNiTEpqWHE1Nk1VQ0Y5Q3FyVkUwU3NPQQ?oc=5",
+      "published": "2026-11-29T09:38:16+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "What Are the Fastest-Growing Career- and Work-Based Education Programs?",
+      "summary": "What Are the Fastest-Growing Career- and Work-Based Education Programs? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkhHZnVvbnhGZHpZLUc3UmV5bUh3V3J5ek5qUnBndU10RTI3SDJiSnktTklFeDR3OVRBRUJ0MUluc0dvVUs0OHlkWEFlODV2Vnp4ZjZwY1BUejNUOEYwVm1fTE9SVlZZVmozU2RkWjVxcGFzdHZaSVpuZmltS2lWV2Y2YjN6eTlDNVFaMFFRNDNrbGdCYmpzWVlOZ0tUOUx2MFJJbktVLTVQbkE?oc=5",
+      "published": "2026-11-29T09:33:14+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Somali American Uber driver attacked near Minneapolis has died",
+      "summary": "Somali American Uber driver attacked near Minneapolis has died CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYjJJczFuN3pjYkVHOU1EUmIxSFFNaHhZX0RQY1ZYdjJ4RzNONHlKZ0NpNG02eVVSX1RzN3VRMk10UGtOS25NTzVmVGZMSUNHVWtrVFNsc2duTVI3dWJqTXRhSDFIb1VSc2RpUHh6bEhyRW9KRGNsSXNGZFZ6WTB3cFZWYkc0Tm5JTnc?oc=5",
+      "published": "2026-11-29T07:32:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
+      "summary": "Mike Love, Beach Boys’ co-founder and singer, dies at 85 CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NFBrRnpaUjdWNUVSazZWV1Blb1RNNHFJMzNfaHhQNmROMnVhNVJMTjRMQUhqMms2eTFyTEJvTXpaSm90WUdiRHJmVDdHUVFTck5zeXRPLUpOS0RodkYwNXVwampfYVJJY0hPMHVRc2d4dDRJZkxfZGF6bUR0X28?oc=5",
+      "published": "2026-11-29T05:15:58+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
     {
       "source": "CBS News",
       "source_feed": "CBS News",
@@ -41,18 +123,6 @@
       "summary": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports CNBC",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
       "published": "2026-11-28T23:25:57+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-      "summary": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York NPR",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT1Q4RXlOT0lPZGFJZDBxeVg2dURvb3NaMmxyakRSd2JQbXVyemVLVUFJRjJUQlVxUV85dkM5SWZhRWZ2aHI5bFhTclEyN2dmcVdSQUNYZExJX0xheHBjTG9CbDdCdzBhRzgyVEJyaC04cnJMOHF1cExRNGRid0tmbTJtalQzSmVJbjZ4dThXMnRMRVhxTGc?oc=5",
-      "published": "2026-11-28T22:30:32+00:00",
       "beats": [
         "Politics"
       ]
@@ -82,13 +152,13 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Multiple aftershocks follow 5-magnitude earthquake near L.A.",
-      "summary": "Multiple aftershocks follow 5-magnitude earthquake near L.A. NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
-      "published": "2026-11-28T20:37:22+00:00",
+      "title": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta",
+      "summary": "Falcons release QB Tua Tagovailoa after 12 weeks, 3 snaps in Atlanta The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREpJTzhXcFFjUVdQbnlaaEZreFY1VzVTZklCX3d0WWZjOFBtNmVxUl9rQ2xWa041aFN3Mzc3MXJHVFphcjlIUXRBdU1rTFptdklMZjM2eEZwWE92N2tUY0szMmR6Mk1LajNZS1plZDNwdUg4WG1iLWU3WmFaeEFId1FvSXpmVmRSaGVz?oc=5",
+      "published": "2026-11-28T19:11:21+00:00",
       "beats": [
         "Politics"
       ]
@@ -106,6 +176,18 @@
       ]
     },
     {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+      "summary": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3M2M2dqUjVPSHQxLURQSHJPZHFpUC1MQjR5VFRpMGhTb2JDeGVaQnZvUlhyODRlQlU3Z3JublNQQ0R1RENudmttSy11MWg0bWhHSXoxQzRLMEhibU1IZ05vZUw3RTRKSU9sWF96T3hLTVRWa3BDc21RUzEtc1lldzFQS0lVaGU3UFotYnUyLUgxSUp5cXB4Q0E4MkpBVnQtOHhndXVpRnRfQnUtcG94eTJHNkcwZEw0?oc=5",
+      "published": "2026-11-28T18:20:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
@@ -118,37 +200,25 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Streaming services are raising prices, but these 5+ are having sales for Black Friday",
-      "summary": "Streaming services are raising prices, but these 5+ are having sales for Black Friday NBC News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
-      "published": "2026-11-28T17:50:21+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Tom of Finland Foundation in peril as its artists clash over Nazi scandal & financial mismanagement",
+      "summary": "Tom of Finland Foundation in peril as its artists clash over Nazi scandal & financial mismanagement LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeGFsNzZNUUhBNGtnN2FydFJjdF9EY3RyZlVMR2dzckNLNzNYWlNYM2djYnZPYzVjTFVLaldOb2hpQWw3Z3dodjJZbjN0bHlockdyQzNxdGQ4UEs1MGxsazZVdnhWN2x1NTN2eGlpbFBJdnR1djZfbHZfSnhnd3VPY1B2MlB6VVhvZWJ5Z3dFeGxSZENiZ2gwWTJEaG1xQVUyTTUybm14WGRiWnVVYjZfNXlnMWZqYWpnVXU2dlp3?oc=5",
+      "published": "2026-11-28T16:00:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "summary": "EPA says initial tests show no toxic lead contamination in Iowa following detonation NPR",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUGZkR19xYVV5bWRjWWF2aTVOWjJENy1MenBCTVRsS2c5cWJLNHZtTkFwMm5VNkJDcklHX1FMME1uNjVZNjBTSmRXUmlCYkpscE10TGhiUnBLYU53anBIYkVBS0x0UXNtdE5tYmZsMHo4WXY1VWJTdm1CUVJGd3c?oc=5",
-      "published": "2026-11-28T17:32:26+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Walmart Black Friday deals are live: 45+ that are worth buying right now",
-      "summary": "Walmart Black Friday deals are live: 45+ that are worth buying right now NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3JueGwySWxtZUNpQ05pWTBLNTlQS2RsWHNKZzBUNmpUemRhMGFGYlI2QkUzT2pXNzRPLVhseEVQazQ1WkFnRlV3aV9nLTdLLURiTUJrSFlpNzREVTZjSHVSWUJTQ0x4ZDUzdDFjOWFLeTVEdzRFalozcktuWGZfR3NneEJHeXZmT0E?oc=5",
-      "published": "2026-11-28T17:15:46+00:00",
+      "title": "As Afghans in U.S. face threat of deportation back to Taliban rule, women carry much of the burden: \"We are afraid\"",
+      "summary": "As Afghans in U.S. face threat of deportation back to Taliban rule, women carry much of the burden: \"We are afraid\" CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCOUZuVENTMjZBZ1JOeWlzeHlGVkZ2ZGhESk4zbkppRks4Nmh3ekhza3dmVjk0RWlFTWVkb2F1ck9DTlJ6aDlfMnp1eUxJVDZVNVNRdkpyTDJjeUhuXzdmZkwzWFVZZUZ1dlJXSl9FbzhmcTFSZFFnSEN5bWI?oc=5",
+      "published": "2026-11-28T14:42:42+00:00",
       "beats": [
         "Politics"
       ]
@@ -168,18 +238,6 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor.",
-      "summary": "A college student was exhausted and losing weight. Doctors found a golf ball-sized brain tumor. CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmIxdUJ6VjVWeDVMdnNENndPZzJMMkktTjVCWWFidndsRjR4VUstdVF3RHZ1SE9HaXotbTlTdlNScTlQVXNnampFYkY1Q0c2Y3pZVFFyR2xyMy1GYVZoR2pja19PeWlLSGFQR1NiZTUtSFVMMUJ4VjdOdjYxb2Fpdmo1ZW1PSkVuSU1aZlJUc1Y0SUdxOFVB?oc=5",
-      "published": "2026-11-28T13:00:08+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
@@ -192,15 +250,15 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "summary": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2lfOUpaaXlaa1NDcDdSaGNROEROVTFsMWU0Tmxhc3hReDBpR0xyRlJNa1RZTEFqcXYzQXZkaWxiVnNBSFlfMVBPVUs3SGdxNkt4M1BlVlhza294N2lvNzVfa0c3X1hpVjhPS240M2xqdk05b3ZsQ3RFOVQzdGY4TmhEZ0ZNejFa?oc=5",
-      "published": "2026-11-28T11:32:37+00:00",
+      "title": "WWE wrestler Bronson Reed dies at 38",
+      "summary": "WWE wrestler Bronson Reed dies at 38 NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ3B3OU94NldWQnpsOExGSGhKVHZGbUxhVS1wUEJwMWFzeDdRQ1EyOWtRVEdxZFBZaTBTZVVwTDVONG9qbnJpVk90bWJjS3hudFdNRXU5MGppaDBVZXJDcm9Bel92UUN6UDI4UEFCYjBSX3c3M19zNTZsU1djVmpiNGJOMnJtb2hoWGc?oc=5",
+      "published": "2026-11-28T09:59:56+00:00",
       "beats": [
-        "Schools"
+        "Politics"
       ]
     },
     {
@@ -230,24 +288,12 @@
     },
     {
       "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "A funeral home asked for pallbearers for a Georgia Army veteran. Hundreds came to say goodbye.",
-      "summary": "A funeral home asked for pallbearers for a Georgia Army veteran. Hundreds came to say goodbye. CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2F4ckZvREZkdEhveHVGQzVqTmtaSlZ5UEpZY3JkTTI4endnZDlEdGM3WXNkZWVGRWZ5ZWR4T19ETWM4TnlWZ2N3Q1hFVzJFeEVMMW5yLW5kVUtEdHpCSHJiNzNOVV9JUnBIdXVzT0U1dWROQXFZVVVtNkpVZm5SV1dzTlNvelAwXzlqRUVES3p6NFhnZjdhc3BXS19LMGxySWlXSGRxRUxMVFU3UGhjQWxwQmROanlweGlLWHBPcWlteXdKYjVpYXl3?oc=5",
-      "published": "2026-11-27T22:46:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "Bay Area, Central Coast high tide threat remains; coastal flood advisory extended",
-      "summary": "Bay Area, Central Coast high tide threat remains; coastal flood advisory extended CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUtfT0hCV04yZkVDSHBRTDRHQTFVOXdBQjByTTRXRTBvRkNiUnV5YjdpeFF0UU5pWGpqbDhSX3lLclNibTBxeTJLc0Ewb0JsYXo0Uk02UUMzQ2lBYmJWblh1VEJNdzBIREhfM3VaSWtLMEtPb2w4Q2Z6YWt1aGFpcHQzd0xidzRpZHpGbUI5WXRvcmxuNnM4RENvZ18zdWFpTkZvbDlvUHN1dw?oc=5",
-      "published": "2026-11-27T21:08:00+00:00",
+      "title": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says",
+      "summary": "Driver in San Jose crash that killed motorcyclist charged with vehicular manslaughter, DA says CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEY2TnNJTVlaLU1rRl9ZQW1uTnpsYVc4OXZUTU9yYnFqTEdCRzczU1QwS0QxVlZLYVgxOWZlcU9Ib3FIYUFDZjVOMkt5bkhFMzFXNHlRZTdleFFXdEpKb1pDYzZ6ZzZaR2RBa1l3TU1IZHhZcERvblhqRTEyemNMbkcxMGlxb0EyM2c2ZDZPN3JnWXZpNU1CRzlGcXZhYWVadVhRTF80VEk?oc=5",
+      "published": "2026-11-27T21:44:02+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -290,15 +336,27 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Opinion | Jobs Are Too Messy for A.I. to Take Them All",
-      "summary": "Opinion | Jobs Are Too Messy for A.I. to Take Them All The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeURqenNzVkNtMmhRMDVaQmJrY1l6UEM0eDU0V3FxdUtnc2ZBVVdkQm9TLWlaclQ2TjVkWThBdC1MYS1XVFMwVFo5c1ZIeThFcnFHV2h0RWdKUFZSNGg3d050b3dSUQ?oc=5",
-      "published": "2026-11-27T10:00:54+00:00",
+      "title": "Inside a Nestlé test kitchen as chefs make meals targeting GLP-1 users: \"Every bite matters more\"",
+      "summary": "Inside a Nestlé test kitchen as chefs make meals targeting GLP-1 users: \"Every bite matters more\" CBS News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tTklFdVllMFp5XzVvRHphU1paQWk5QXJXYVpueGdIM1YxTm5QenFFaWkxbDNrRU1OZk5fSEtUbzJvdmhiTDNEcEFEakZJTVcydlZka2x0Vk1zODdreTQ1MGU0ejlaVDBadXVqcFNB?oc=5",
+      "published": "2026-11-27T15:25:13+00:00",
       "beats": [
-        "Business"
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Streaming services are raising prices, but these 5+ are having sales for Black Friday",
+      "summary": "Streaming services are raising prices, but these 5+ are having sales for Black Friday NBC News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
+      "published": "2026-11-27T13:26:44+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -321,30 +379,6 @@
       "summary": "david von storch Advocate.com",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QQlVIYzlyRldDM2dTMzFtUXpzb0s1Z2lwUjVnODhncW4xTTBscFdXN2Q2NkFyS3ZwVGkzTlNBMENnUHJ6d1puU3c0UFRrMXFoRDl0U2p0aXI?oc=5",
       "published": "2026-11-27T05:12:10+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Here’s the United States I wish to be thankful for…",
-      "summary": "Here’s the United States I wish to be thankful for… LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDdTUExwMTRaQ0VWUFB1OHdNN3pjZFNHX3FyTkt3WnpYWEhsd0hrLXpnWllZaDcxX0lva0dheHVFaDVSb2NNUzdRLWJ6TmJ5RHVOaHNUN1I0X3R3dU1UX0c3OWJCdUNBN0F4QmNIeW9OUUNjd24ycWFkTFZvZ1pQa3p1YXU4Mmc5NFFBbEk0OA?oc=5",
-      "published": "2026-11-26T18:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "The Hunting Wives’ Brittany Snow and Malin Åkerman talk the ‘beauty’ of ‘those crazy sexual moments’",
-      "summary": "The Hunting Wives’ Brittany Snow and Malin Åkerman talk the ‘beauty’ of ‘those crazy sexual moments’ Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PLXRMWHhVZTl3QkprVENkaHlELUU4eEZxckZoVmRCNG9zUWhKZHl6b1RabHc0YmlJQm5jNms5Y2ZQZ2lONHRoTXo1UVNJZEtST3RLaVdic1RGRndkZGdSckVQMngyRHhGekxmYzNXTnl2NEwyM3AwMkZrNVVhUGs?oc=5",
-      "published": "2026-11-26T15:00:52+00:00",
       "beats": [
         "LGBTQ+"
       ]
