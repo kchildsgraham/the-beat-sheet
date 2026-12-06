@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:06:20.544566+00:00",
+  "updated_at": "2026-12-06T09:16:20.513737+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,13 +20,73 @@
   "errors": [],
   "stories": [
     {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "summary": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LTW44RlNhVnBSM3g3LWJhZmtOZVZJeEVDU1FMbzVpV2o4Zm5NWC01UUUtTDM0TWtOMDM0YTl3Q0RVeWNiQmQzUlVITjUyb2g5eXFEbzV6UG4xNEdKZ0VGWkJmbG9DOENJeWJ0ZzhDdWQ5cXkwLW8ta1FYVTZQZ9IBgwFBVV95cUxQQ2FOU1dfcWdTSGlQZVpUamd6bmVvbXlpYk50SVU4WlY4TnlSeUV5clpWclp2dFIyWGdqdnlqSFFVa19iU0wzWVBQTWJYaFJYNE0tU2Z2SEM2MmZoNEhhM3loSFpEOWIwMjJRNVlrMGhNTEZLUlhTVXZ4cmQybFdfOUpJZw?oc=5",
+      "published": "2026-12-06T06:00:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Ukraine finds a weak spot in Russia’s military presence in Africa",
+      "summary": "Ukraine finds a weak spot in Russia’s military presence in Africa CNN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+      "published": "2026-12-06T05:00:32+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Jaina Spagis, who offers a lifeline to San Bernardino’s cats suffering on the streets, is the 2026 CNN Hero of the Year",
+      "summary": "Jaina Spagis, who offers a lifeline to San Bernardino’s cats suffering on the streets, is the 2026 CNN Hero of the Year CNN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0d6Zkt6RlJHVDF0d2czTjI5MjVzOWJTeHVPZDhVX0I0aGxBUncxMWNyRmlDYVludUhqVkJJeWNLalZPWFFFa0xQcjZyeURZdWNVR3pyTHNXMUlhVEVQODd0QXNPRnc0S0N3eTE3eW0xVTNKZGZMOWF3M20zTnVUTXp2VnJ1T0lYbVdpN1pQS0hPSUJOSk5FNnRmS3FGR1MxR1VhaDhB?oc=5",
+      "published": "2026-12-06T02:00:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Trump seems to forget the midterms happened",
+      "summary": "Trump seems to forget the midterms happened CNN",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXo2bUI4MUIta1dneE85VnlYaS1USGpYQkYtNnR5WFlocnlLd2F1YkpIbXBiS3ZBUWJrbkpocXFQbXFWVzR0cnJfM0pGMXVYbG4zeGJCUVFJMzFSN3pUQkZRbUVOUmtFZlhmcmRiZWxCclhBcnFZNGVvOGZJMU5nNDhQNlpCcENXazlnVjc1ekd2Y0p1LUlVR19vZlJORlEtcl9IZzdKSlJiSW1UcU5qNmo0OA?oc=5",
+      "published": "2026-12-06T00:53:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "summary": "Trump renames 2 California landmarks in honor of John Wayne after airport name change NPR",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUl3SGZxUHktNk45TWpiVENhOXVHQi1tWEl2bUZZUl9Qa0RIUXFpRDVvanRJWjlBQ2NOak5yaDM0MW52WnBqaXhUcTB2SGhXYWJDQ0NQMkFyVlJIcFBCUXZ6QUNYVGdUaUFjamY3bXZYUG1hUWYtZmpoWHFIYjF4YjF5eWx6dGJ2bnQ3WGpZc0d0LUtHUkl1TXctSEl5ZW1jWXI1bnZmOEw4djZ3dDBDSlFtXzF6SG5VVmFuWW9HbGhtM3pXWnA4RjhR?oc=5",
+      "published": "2026-12-06T00:28:49+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
       "title": "Man Dies A Week After Subway Attack, Family Says",
       "summary": "Man Dies A Week After Subway Attack, Family Says The New York Times",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZ0tPNHhnUkVObTA5eXoxVFBOdWtfaHcyZ2FJVC1OV19yWnZxZXFwYTM2TFBnT2Q2bnVkTnBWUUQ1b1ZsNDJzOEhObGVjR3o1V1FVcUNXLV8yeFlsUHl5VVBaYXVCSFpyM3QxaWZZZVFOZ2NaTXVF?oc=5",
-      "published": "2026-12-05T22:15:00+00:00",
+      "published": "2026-12-05T23:29:04+00:00",
       "beats": [
         "Politics"
       ]
@@ -39,18 +99,6 @@
       "summary": "What you need to know about new White House press secretary Mike Waltz NPR",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU41aXF5MDVqb1F2bUp6dDFjdWZYQXU4cVRvRjFZa0RfUF83M1RBbFBDUS1CcnJuSnZGNFBHc25jMkdBRUJlRnBWVktQandsa0xpdV85WEpxSTJ5Q19XNkJHTkVBT1NlYmhlTUZaWVY2cFA4a29COEt6dWJUZHQ2VDFJSnhQUTBQVUZz?oc=5",
       "published": "2026-12-05T22:01:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Bodies of people who died in Paris ‘human zoo’ arrive home in French Guiana 134 years later",
-      "summary": "Bodies of people who died in Paris ‘human zoo’ arrive home in French Guiana 134 years later CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkZLc0ZINFgtc1R1d185Mld0ekRCMjgtREpnY0hiYll3SS1FN0xxWDA1YXRzbmpMRW1qNFRheTZ6bGxaRGZoUlRrSi16MzdrMUlRTUZ4VkxIRTBOR0N3OUpKc2pNdTBQRmFkSTV5QktLN1ZlVXBLS08yNkxPYW1QVHVfSVFJbERaMkE?oc=5",
-      "published": "2026-12-05T20:45:28+00:00",
       "beats": [
         "Politics"
       ]
@@ -80,6 +128,18 @@
       ]
     },
     {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "summary": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress CNBC",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
+      "published": "2026-12-05T19:16:29+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
@@ -89,42 +149,6 @@
       "published": "2026-12-05T19:00:00+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-      "summary": "Trump pardons jazz singer Billie Holiday, dozens of others NPR",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBydUVxMmZ3WEpfdEFlTkJoQUVPT2hpWU5UUXBUaExNbEdhNkdNZURKZjc4blBnRGo1TTd1Qk9Md2N6c0dJQ1Fza3ktQ0VxaEIzMVBDM1NxMkFWdDJSQUVPUkpQdFcxRkVEV2VJZU9yR1IwdzJ5Q3FLZTNTUU5GQQ?oc=5",
-      "published": "2026-12-05T18:25:34+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "What Mike Waltz gains with his new role as press secretary",
-      "summary": "What Mike Waltz gains with his new role as press secretary CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFh0UnNvdWhXUmppTU1sNmIxU3kxblZGV3Bvc3FOaG5kTmVndU04WnJSU2dzTUZPSUJpTC1aaE1DTGlzak5WT0ZzRHNkQWU4UjJ5d19YdE90Zmd6MEdLTjd1eTRBemViOWN1d1JEZXlXNHZJSUdFbkliOV9SY1F2N1lqbDRjd3Bo?oc=5",
-      "published": "2026-12-05T17:54:40+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Is Taylor Swift pregnant? Mind your own business",
-      "summary": "Is Taylor Swift pregnant? Mind your own business CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yNU9EZ25pRnVOYU0zVnBzNWpxVS1iMXFPRnhUUXlzc3UydWZTbnB4NXNsTWhNVEtQbWxReV8yWE4wZzZvVC1UNjg1NlBHWWpIS2lkY2EyWEY3aHZUSU5QQnNSV3NweDk3TlpyN29zeUJhUkx3?oc=5",
-      "published": "2026-12-05T17:30:15+00:00",
-      "beats": [
-        "Business"
       ]
     },
     {
@@ -140,25 +164,13 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "summary": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
-      "published": "2026-12-05T15:23:35+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-      "summary": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQThhRVlNVjZBa2xWUmtmcURoQVdwcXhhWE5STW9lTzNRR2p1c3NIUW8yS1h0Ui1TRzFFNVFnNWhUQnZ0RGNlQjVvZDNNcndjdXBJRzhtT1U5akN5c0NpaTQ3Ykc2eXFBajNoMkNxS1lPbmVoZ0JDUTEtcWZSQTBtaEREbS1HamhEb1BGanVtME1hM1lMWFJTMjdMbWExandwNVRHM0Fmc9IBrAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh?oc=5",
-      "published": "2026-12-05T13:50:37+00:00",
+      "title": "Opinion | What Life Isn’t Worth 8 Cents?",
+      "summary": "Opinion | What Life Isn’t Worth 8 Cents? The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaHZhcnpnUWs2TVl6eTVhTTlJNGhaMGFQRXB5RDhHUkYwSGM5TWRpT0tEbDVLRkgwMmU4U1JlclRSdU0ybldCb3dGb3oxc2EzX0loNENPbjBlMldIbFhjVnZtVHdSS1JsMFBtTmtjR19FYzk0U1R4MGRVU3IwYjQ2d0FQZw?oc=5",
+      "published": "2026-12-05T12:00:11+00:00",
       "beats": [
         "Politics"
       ]
@@ -170,7 +182,7 @@
       "title": "Congress explores two paths to prevent a government shutdown as deadline nears",
       "summary": "Congress explores two paths to prevent a government shutdown as deadline nears NBC News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDg0ZllWV3FpQ0hFZlMyaUlPVkJQbmVTX3l1OV84YjdJdmRibEVJaWNBS3gzb1JxR2t4Nl94U09qTnYzUVY3bVZaVnF1VVBNenNXU1Y2U3dVdUF0LW5aaWJfTE9UN1MyVzNCbWljcDVDbjBZTkllbHFkTThVZWQ0R2Q1TFpBWjNaeDRRRXlwMll2VXYwTGl5bEw2OFRTWFV5cHZsVk44NW9hSHA5aUV4bmhTRnU4UQ?oc=5",
-      "published": "2026-12-05T11:00:00+00:00",
+      "published": "2026-12-05T11:00:40+00:00",
       "beats": [
         "Politics"
       ]
@@ -224,6 +236,18 @@
       ]
     },
     {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Fire contained at historic Audiffred Building on San Francisco's waterfront; survived 1906 earthquake",
+      "summary": "Fire contained at historic Audiffred Building on San Francisco's waterfront; survived 1906 earthquake CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE5TdGlWWlkwd1VPblR0ZkxfYlNhNE43N0xOQ3pvTTFDelljcjJjdEd0NFctNjJHbWczUXNNNmh4LXNFMnRDV0lWT0o5d3V0ejNiUW43RVhZNmZfU1ZUM2N0UGRFYUsxaVVEbzQzcm5iRmFCWjI5anhEd20wSFdrNlY3V0JJOHFpUlNYTG1qbTduN2NJdGNMNTVkbHF4cTkxUGpHZmp3?oc=5",
+      "published": "2026-12-04T21:58:24+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -236,25 +260,13 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit",
-      "summary": "GameStop’s Game Informer Auction Hits eBay’s $100 Million Limit The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON05mRE1RODFDcGcxUnN2SUM5SjltTXFYTzhzbnZxR294dUJRWmVHUUJQOWNDbTBpcUNjZDdoOVVpWFVYN05Oa3Voa3pGNDJJZnk0Z2NsLVVVUHRkOXN2OV9oT3VLUDY1T2ZPMl9MaDFhNDlMR2FMZjJKWEc4UVZkbG43ZzRFaTFZMm81Yg?oc=5",
-      "published": "2026-12-04T21:36:42+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
-      "title": "Judge rules Trump can shutter Kennedy Center’s main building — but he can’t put his name on it",
-      "summary": "Judge rules Trump can shutter Kennedy Center’s main building — but he can’t put his name on it Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclAzeXVnTFZjbkh2dFA1akU4M1hERmx4R3JGZUdTNEhWTWllM3NnX2lsNUR0M2hreGQ4aGFnWGhuTjJ3bEhMdGEyYkZPQS1zUG5FN1N4OV9nMHhhZG51aTFqd2g5eTBWZ2g3NzZ2aVYydmFKNGxUbGRQaFY4MENnTHI5a1BvX0I0?oc=5",
-      "published": "2026-12-04T20:40:36+00:00",
+      "title": "A transgender woman in ICE detention says she skips meals so she can shower while the men eat",
+      "summary": "A transgender woman in ICE detention says she skips meals so she can shower while the men eat Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclVlZFAzeV93djBidkx6MGdUMWFIbWg1dDEwRWxwTWl1Ynd5VTMtYmZLbzAzS0NaeV9zR3lHZ0dncWxaVWhJaDM5S0poaTEyQmlyMGJEcGRkOFlTbWJzMExxUVV0VGNIXzh4YlpiNF9MUFlUS0pacm81OWFYTWhkQkYzbw?oc=5",
+      "published": "2026-12-04T20:58:36+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -303,7 +315,7 @@
       "lane": "General",
       "title": "At UCLA, this popular course gets first-year students to care about math",
       "summary": "At UCLA, this popular course gets first-year students to care about math EdSource",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lYjN0dWNOSkxiZFJjcHE1TG5sRDhRZHNYaUlBRkpZME5mNm80OFh1TTduSzVYU3JIaE9nekZSNlBHX1VhRTg0UTc3YXExajF6LU0tdmc4a3VNOVJGYWJOQXFxdlBJZ1V3anZOVHRYQ2rSAb8DQVVfeXFMTWdBR3ZyUlhwOEF0WWd5YWdBYnFReVRKU1cyUzFLLXBOU1RBakhFb3RxQkFERzNjWmJCd0VZc2NJWjdvampBV1BVOHFQNnN2UDNnN0NHV3hkLVpSX0FmN0ZMbEFvbmJNa056WlI0WENQbE1STEhVREtlM1pnU2doaFViSVNZLUgtc0JmRHpubUVuYmQ3bTRkWWtsWlBZek5USVNJVjB5cklLN2xPemVDeVdjZXYzZF91QXNfWEZESWRWX3ZNVE9iYmI3SmZraUtuNE1PMmFMSi1tbE5FUEtIa0dtWUI2cVVuTTBQVUVNdXh1SWwwV1c3S3V0dW5RV1JENTU0c0VOOG5QNkVZM2RVRnFZRWY1NGdQZGdrRF9BVUd2dmxMNlVZYmVJb0Nwd01adG9rMVpsVkttMUFJdHppTFc0ajkycFdwU3BvZzZRNi04ZFVtSEQ0ZFpqQmVLc3U2OG5PNzJJQjZZbWlta195VDZQY19IWTNSZW1ZQTRpSFJFeS1IbEFXQ2U5X1VCTHBFVjI2NXUtQW96OUpmdTAwRDhvVzlkOVJXSXhBX1RGbDNlUkRCZVdpYlNoakJ1ZGV3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lYjN0dWNOSkxiZFJjcHE1TG5sRDhRZHNYaUlBRkpZME5mNm80OFh1TTduSzVYU3JIaE9nekZSNlBHX1VhRTg0UTc3YXExajF6LU0tdmc4a3VNOVJGYWJOQXFxdlBJZ1V3anZOVHRYQ2rSAe8DQVVfeXFMTnVGTnRUZm5iS0kybllad0J0aVJUZmxUcklLdFAyUVBENDFZWUFVMjZBcC1qd25LSHBLZDNEd0lqeVF4TkRlN0lJWnJWaWhwVF95NmRsbUg2RlVCTUluTk96WmlKemVKMjc5dDFMaUpDNkRyZE9FUHhrc1h3U3ZWOEM5cWhTUHloSjFNZlRUcWdkcVNJa0Y1b1ZndTRnRFdkRVNtYmNrYVlhLUdnbVZpbmp4OFZMdi1qRll0ZEp5NHVlRWtRR0FxcFhZU0xJc0ptc2hGd1kxM1VJNkFBMlEyNEE0YXZycVhQYXZBa2lUYlZGdkp4b09WVS1qajVpZzFjcmx6ZkRzZUtCMXN4UDY2RjU2RU1iS3ZPaWZHV3JTRGlaVDhJM0xsaV9rUXJ5Z2ZROHlHSDBCcUlHZ012ZVdHMnhFclduaVRRSkExLWdUcGVwWXNJamRINFFhSjViWmdpVExENGxVNzFmR1pLaWpXUks3U0Jnb3Q1UnFPZzdUTG1qWU9PRGhfMzI5ZjQ0NUY4clBtTDBUZlowQS1DaDY0RlVMa0p2cjJDNEhhazkwYlc5YkQ0TTlGeEQyZEIzdWhWQXcyMGZXVk9nM2x1NTZHQm95MFJpNVZHQ09McnNQRzNUZkxjRmo3bVA5NW52ejFR?oc=5",
       "published": "2026-12-04T17:08:29+00:00",
       "beats": [
         "Schools"
@@ -319,18 +331,6 @@
       "published": "2026-12-04T15:47:00+00:00",
       "beats": [
         "Politics"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "These Curricula Aim to Build Knowledge. Teachers Find Them Hard to Use",
-      "summary": "These Curricula Aim to Build Knowledge. Teachers Find Them Hard to Use Education Week",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSHB1SFZFNDJRZGs4OTEwNVotUl9LRGFZcFBHY2ZmTGJFZTYycXNPb3RRTWFnWFpNTE83SENkZHZvSTVMVGJkd0o0Mmw0MG1kM1FVOFNJcGJwcnFGa19jNTA0bGxCbVlUZ0hSSGNVaW9abl96QkJsOS1SY1NPQ2JkalpFb1hHOHctMUlRQ3ByZ09hcEctNmU1UVZHZkZRYjQxZElHT3JYNjUyMEVkcVB1TWFQcHhvMWdVZFE?oc=5",
-      "published": "2026-12-04T12:00:30+00:00",
-      "beats": [
-        "Schools"
       ]
     },
     {
