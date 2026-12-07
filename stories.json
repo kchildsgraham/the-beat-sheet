@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:32:04.849788+00:00",
+  "updated_at": "2026-12-07T23:38:51.629046+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,188 +17,41 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "CNBC: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
       "lane": "General",
-      "title": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know",
-      "summary": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzVYWTlhcGZ2VVZKOTd0V1VadUdfZjEtVXUtTnM3TU53TF9QNXMtS3Q1Y1lJUDI0RXV0Y0dveEtvdmFGWkxIRW9KcERhb0FlVk52blVwdzl4ai1OYW91YW1nUFZYMHlZaDRaYzdySHl4eTgy?oc=5",
-      "published": "2026-12-07T08:00:15+00:00",
+      "title": "Tackling teacher shortages with ‘1,000 different solutions’",
+      "summary": "Tackling teacher shortages with ‘1,000 different solutions’ K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN09tbzBXcU5UakRkd05XWTI3V0pfUDRoMTV5bTBoZ3AyNm93dFhqS2R5TEt5S015M1J5SW02MWtxUUFJU0QtaC1WSmNMb0wxUHMtak9vb2VKMUNJemZhakhSbFhGSUc3UDNhUlRSSlJENDRJRUx5c1lXTzE2MEF4NXNHTEpsSGU4TklNQjJ1SnZ1aWVMWGhzZA?oc=5",
+      "published": "2026-12-07T23:16:08+00:00",
       "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
-      "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkN1d05RcnhZQm1kSHduUFhMV0swLUhJSlhGN0VtZHp3d1hrNm1lRWZnTF9ITlpPdUFtMzdPLUlxd0hDNUtXa2hyckpsZWVZNHJCWVFUOVJzR2otTjNBVGVnQ2RpcTZwYWdYbDAzcXVxWkJFSHBuNEpPbkxEVFdXdVkxQXo3MjFO?oc=5",
-      "published": "2026-12-07T07:28:30+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "NFL playoff picture, Week 13: Patriots upset Bills, keep Buffalo from running away with AFC",
-      "summary": "NFL playoff picture, Week 13: Patriots upset Bills, keep Buffalo from running away with AFC The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFhibzBKVVVmQVVOZ1JsdVJSSnZFSU9JVnRaaTRCVnFjZmZkRk52aFlzcEhKWjd3dDU2M18yMjFBWFV3WEJFOXA2cTJEbzdfbVJfWWFTYkwtT0tlWGd3aVNRb0UxQ2Y5S1EzeDR5V2JZV3VVWUJoSTJSODcwZUxqRlpkT0RxUlV0MS1QWHBOSXU1RnlEWFJNUWl5QQ?oc=5",
-      "published": "2026-12-07T05:26:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Schumer’s move pushes AOC into 2028 choice",
-      "summary": "Schumer’s move pushes AOC into 2028 choice CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vMmZtZVFxMXJXenBLVjhUazhDN2Q2eTZTUEhfQjhsRVdGckVPMEtyYzdTZ0ZjWGhyLXRNWDJBMXdWU0VmMWVtc2VmNEozcWZSQ0Y5ZDNlQXhhaU5ySFJpU1dydnBlX0xJclhXeWZZVUVaNS1DaTR6N2MwZw?oc=5",
-      "published": "2026-12-07T05:01:15+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious",
-      "summary": "A Russian firm claims it has turned pigeons into drones. The science – and ethics – are dubious CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96V0F3LXB2N0lEQlZKNUI2YVo0MFU3WkJPWWE2bjFyTHRPcmZ4Vm9oTVNoSmtQUXJoanlWZW9lVFFndHdFR2o2M19ubl80R093SUdjLW1kdEdOWkdubkp3WlIwTjI2em5rd3RwaE9OdW42MTJkUWxlYw?oc=5",
-      "published": "2026-12-07T05:00:15+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Tommy DeVito and the Patriots stun the Bills again. Can they still make noise in the AFC?",
-      "summary": "Tommy DeVito and the Patriots stun the Bills again. Can they still make noise in the AFC? The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlpoaXVVbmJfQWllckhEcEhodm95cVkySVA4VTFuVkM4YlZRV1dVRFpwT24tLTg0MUphalpBRXpERGtuOWZobGhHcDBaWGwwbUk1SkdHNUs5dlYwQzFNTlc5TTJFSV9ZNjdkc3B4a1F6emloSzNFWGFsSkl1aXBEWDlSNnpnYU1GMU9ZWVJ6dnJ4SDNmMDUwZWg3bUV5VUd1RHpVZg?oc=5",
-      "published": "2026-12-07T03:57:28+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says",
-      "summary": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjQ1V3lYYXlGV1cxR0RHM0ZlOVJPSEtQY3hPQkt6cURzY2o1ZG1nalhoQ1lubDNubnFWbEtoTWl5ZWVqWXFOVnRxU3lSQTBDU1hlUHFIT3drY0E2ZUZ3OTRlSjhNMGo5cU9KNXF5RkJzcEQxY1lmRWYzVWg4WGRId2dKNmhhQTU4MjRIajZRVUxGQU1QSjgw?oc=5",
-      "published": "2026-12-07T00:37:07+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
-      "summary": "DOJ investigating Alice Huang for potential foreign agent violations, sources say CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0laelRiamZqYnZqWVRJaEFmMW04TE5lT29EN3RlcVM0WnZJc1pGRlo0YTF0VlJhTGZrZFFmT2tobk5ER3d3b1IwSG9rUHVBUTVzZURnR3JXODgyS2JnTGJQdnpBODNqNXVaSktfOVlaV2dSbVk1a1hqTTZhVzEwNjV5ZkNYOWQ3eklXNXlTOTRsc1VTcnJjc1hhUUJENWl3YjZyQ3hxVWR3QQ?oc=5",
-      "published": "2026-12-06T23:30:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Sen. Chris Van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal",
-      "summary": "Sen. Chris Van Hollen says he’s prepared to withhold Commerce funding over Nvidia scandal NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHkyZGtQWlp1Ym1sNDFYLUtPeWZYckxDbVVQRzZjVzdGY2Z2STFPa0FJMVY1TTQzcTFmYWJfTkdnY3Z5dU1zcTRZYjQ3YTZ6MkIxaU5QOGZfLWdYdS1vamdmX0lmU0JyUEJxcTNVSnQtZ29vVmFCc0Rra0hLNHVWR1RLa3A3WXQtSDVmRktSN0hBSTFxU2FGUWZmU3F3SmpwVVlhRi0zOF9pU1E?oc=5",
-      "published": "2026-12-06T23:27:30+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "summary": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know NPR",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5",
-      "published": "2026-12-06T20:46:57+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Supreme Court to hear parental rights dispute involving Washington notification laws for runaway youth",
-      "summary": "Supreme Court to hear parental rights dispute involving Washington notification laws for runaway youth CBS News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGtxUVFVM1Jud0U1OFE2YmlHRkFqVlVZb21PUk45MkttdkdiRFlvWnFhQll6bkZnZ3lva3lIR0JYSXVKSGEzbTNCRXRBVGliVDJydDdkNUdjOXJyWDB6UDZrNDM2RklqU2NWTk9zZkZSd2ZwY2p6Y1phY1JlOHNhckhaR3BSS1pveG9FMTZidHRnMVhtbV9FbS1seTJlOW1lRTVRV0Zia1hFTzF6?oc=5",
-      "published": "2026-12-06T20:41:43+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "It’s giving season: 10 gifts for the gays in your life",
-      "summary": "It’s giving season: 10 gifts for the gays in your life Queerty",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcFpFR1oyRXRyWElrQWE0NmNKeFNqb2Z5bkR4TzM1WVdMY2g3Z1hudGVZRUlub3UtUDVpemRHOGRoUUE5Qk5UYno2cWQyQWR5QzI5WlB4TGt5ZzdaVWNFb2xKLTR3RHJsVWl1cGtKV3VzVXRiUUlkNDlhTVV3U1dDVmlPSUZ0SjI1a0M1YVpzbw?oc=5",
-      "published": "2026-12-06T18:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91",
-      "summary": "La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91 The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Rc2FaLURjaWQzcWd5VVRBeFZ1d1oyYml2UUJBMy1WNGtDaGVoNmhlVWJ6dVNJemozbmh3ZU1HZ21QdW9nanRBUXhpUk5Ea0stOWNKamhPSVJOMExVOUhtWWpPRkN3dHozbzFISF9GdEFhSEt6R2thS0V3?oc=5",
-      "published": "2026-12-06T15:53:05+00:00",
-      "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "Judges block anti-trans laws while GOP politician makes cartoon to show he’s not gay",
-      "summary": "Judges block anti-trans laws while GOP politician makes cartoon to show he’s not gay LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPckNESzdjdlhFS3VJNTFtQmdrMHFMME1jektXVUxXbVpSd2NiZVF0a1pxVENsQjZ1Z2hMOERyOExRNnVlOWdHMi02bUNpVTUwYTFwdGlHaFV1dW5YT19QZERSMXZwYV9lY3ZobTlPY1A0eENBT05wWjc2ZGs2clZ6dnRrTk5qQ0VsbDVxd3J5US1yOXNRNFF3N1hmZHVhd0t1bEVoNndQZXJmbDBSZFJfMkZCQm1wQ2w5SWViVA?oc=5",
-      "published": "2026-12-06T14:00:00+00:00",
+      "title": "I'm profoundly disabled. Without sex workers, I'd have a life without touch or physical intimacy.",
+      "summary": "I'm profoundly disabled. Without sex workers, I'd have a life without touch or physical intimacy. LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1BkenZrTU5ka3pIZk5VckljRVAxVjNzdzF3cTBLMEZJSnZnMUdfMHZPeVFMUmRuZnRMd1Z3ZTNmV0Ewd1ZxS3NQelBucHJUbVh4VHNSb0I3N3lhdEkwVmpjTWkzX2J4dk5ISm9HdVo4Q3JEWV91eDJfWktsYzE2RjVNN0oxcHoyVXctOGZ1SGUzTEFORFdGbVJ2TFM5SkwwWkhoUmZmdUpuczBPTHBxd0pzdTlUeWFEWTJyemhqVFhGOHM?oc=5",
+      "published": "2026-12-07T23:01:33+00:00",
       "beats": [
-        "Politics",
+        "Business",
         "LGBTQ+"
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "At 2028 dress rehearsal, Democratic governors unite on this point: One of them should be president",
-      "summary": "At 2028 dress rehearsal, Democratic governors unite on this point: One of them should be president NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUtSaWtHTl92dlh1eVFfTndaQmc3aXRoQTZ2Um5aWTFONkk1R1M2NThtemozTHZyS0ZqVlFiYUozNnFiQkdDTjg2aUNET0Q1TW9HTEgxcVpKc1hSS19iblRwLVdlaHRiVVp2NFNKRk1meXRiZWt0dW5pbzJMLXFaVGJrOWhYSVRHRDNDZ1Fya1RJc1I5TnBKS3JoWmp4VlMxM0VYb1ZJSjdQeDJ4MDNFQXNzOVFfa0IwVGJiV2FIbWRmVXc?oc=5",
-      "published": "2026-12-06T10:00:00+00:00",
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "summary": "CNBC's The China Connection newsletter: The rising dilemma for global companies CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUE9SMHhwb3VOaXRQX0lhZm1WdEV0V2VZZ1BSS3JXUXJXaGZOOHhMbjZQaU9CcVBkZXRVcDJxaFdXZWE3T3RwSGRvQzBfV2EtWVBWZnVBRVk0LW1SMUtaa2VIN2dpOFFfMFd2a1JsQXN2UkR3TVlvQ2VjeHRfQXA5OFpB0gGHAUFVX3lxTE5ud2lOWERCTjJSeHozdFRNYTRvZFdsNFhoN0hrdG5EcDMyM1NWLWVTM1doYUt6SXpDeGxLSXV3aWlJTmp5aWk3ZnFySTlaUkZuV185cmxmWUdvZkVKTWs4TTBjVEIzY2xZSFhhUUFvUUE4SFpaemNRUDZZZXBnRVhhUHZRbnl1NA?oc=5",
+      "published": "2026-12-07T23:00:02+00:00",
       "beats": [
         "Politics"
       ]
@@ -207,10 +60,192 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-      "summary": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack NPR",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVd2QWZHUWEyTjFGUG9hM3NONXdGdXI5WFlNQ2kxS1UzSk0ySnVzLVZ0M0lQTVYwd0YxUER3cmhvUHdUbElocnFDVWxqek51UnpySGRfWGt4Unh2N0xYUE5NZ3dMN1pxY2JUaW04Q3hnZzEtUGl5WlE5Q0ppQXprelc3cDNiU0hFNlpOMFlvTDdtRE14M0RVUzgxNlVkczdaUS1mV2Z0aTlyTEVvclJVckNCQQ?oc=5",
-      "published": "2026-12-06T08:53:14+00:00",
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "summary": "Federal court blocks Trump administration's posting of unredacted 'USAID files' NPR",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zRDNCVWFGazRfR2VCMFBacldOb0VWZkNYVF9JaW10empnMWNJcUpNVTZtcl9RU1EzRUVUakEtMXdNUlI5SlBWaXdnYmNfaG1LVE1WQmxNT0VjNVZTVS01V3lKaEdyQjJXRERHRjFEMnJ3eEllRHdNcA?oc=5",
+      "published": "2026-12-07T22:59:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "summary": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ekpNaWZpdHpJTFNFUEM1WlpOT0s4aGY2S0l5MTBtUG4yLVpXczgzUVNqYjZkSmVnOEdjR09ZRkNiX0QtcFk3VV9TaEZua01yZDJmT2ZXdWljNDJXaW9jUnJoakxZbXI5Z1dCV1VBTm1LVmljb0JiUU40MTbSAYIBQVVfeXFMTk1BMlFsaW1GUDBQNWpfSllDUWh2QXZRbU1TNGtWSTFxZXBZZXRkZjFIQ2dWcFVLVGpfSkp6Z3RwajZjWVdPV2pFMWJWX3JrcUhldVh5MkF1aDBQMkhKOGcyN1VsSzNrQ21rR0MxQ1R2eWFGVGdVdUdHOWVRQlBmQ1p5UQ?oc=5",
+      "published": "2026-12-07T22:27:44+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "First images from NASA’s Roman Space Telescope capture the universe like never before",
+      "summary": "First images from NASA’s Roman Space Telescope capture the universe like never before NPR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlVZeVRydlFleTdfMnhfcFIzM2pYdVpwV3dzQkhuZWNqeUtpRWVTdkdwMWFiMm9YTkFJaGJVU1FIVDJUUno2RXJ4N3gxTENseDJGbkdaWElWUDN5bkE3TDVMY2FHWkt3SjR5SjFtdzZrMzdrbzQ3aGx4djhlZWdha3BTQ3dWUmlTdVczWWxoOExmNjBsNHdfRHNCNkZfZw?oc=5",
+      "published": "2026-12-07T21:57:52+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "summary": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjJQa2Zoc1lHOU1nRFRHRkxIOXU5dVQ4N3V6aWUxSmZhQ1RnTVJNMTJpbzk1WTJTQU5UVXBmT2VwRzRGcFR1cEtYRmE4TXhFQW1RNHpvMWMtNHJGM29rY2VTSDZaaXVyVmxXcS15bG9VWElrTWhKQ1FSeHhUQWJJMEVyVzFFdw?oc=5",
+      "published": "2026-12-07T21:50:53+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Knicks owner gifts Trump an NBA championship ring and jersey — without the players",
+      "summary": "Knicks owner gifts Trump an NBA championship ring and jersey — without the players CNN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXZ2VZQUNTMnRNRFVpR1dSNUVJMWRMTW02ZG4wVnJsOFZscUJCZElaUVlwTndaanE4dXh1eG5ZZVVvamlrTzJCbEo2VjRTQ1U4ZXExcnc0dWdnY09aT2pMbG9RS3p2bWR2aVN0Z1F3?oc=5",
+      "published": "2026-12-07T21:26:31+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Federal School Choice Is Almost Here. How It’s Shaping Up So Far",
+      "summary": "Federal School Choice Is Almost Here. How It’s Shaping Up So Far Education Week",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmQ2anVkVS11NVBwcWJzdmJMczdoY1BWV2FCdmZ2dXhtWWZ6dkxzUUV0cjhTUHFfbzlsUHU5TVdoY05BSEdfZEVHRnFLSWJTNXJGSDdkdjRHTTg4WGZrcGRpLXVYUnhuaUhKSWEtX2xKRThfbFBab3UwLUFxalBFUkNZQ0ozTFJER0EyWnJNdEFIMUxFU2FUcWFJbmNIcFZTc3hIRzlkRkJ4bDJUOVE?oc=5",
+      "published": "2026-12-07T21:15:01+00:00",
+      "beats": [
+        "Politics",
+        "Schools"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+      "summary": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
+      "published": "2026-12-07T21:14:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "summary": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5",
+      "published": "2026-12-07T21:00:26+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
+      "summary": "NASA releases Roman telescope’s first images of the ‘invisible universe’ CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamgtZmdJWE1Fc05YRDhQLW96UlVYcmpTbllTN2F6OXlub19HM2tIQXRGb2M2RFpFVTBweGpWQUY4WENFUHdNY293aFpsQzhlSFJiSkNvWFR0VFFBbGdjLWxtV2gxc3BreDVnZjhqdk1ZaEFCTjBxVjFQRDJZOGhaaWdHRWc?oc=5",
+      "published": "2026-12-07T20:49:37+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "New York gunman showed ‘no mercy’ in killing 10 Black people, prosecutor says in death penalty case",
+      "summary": "New York gunman showed ‘no mercy’ in killing 10 Black people, prosecutor says in death penalty case NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSl8tbnF4YTRjeGJDM0Y3YUczZ2ZjN2ZNNWlCSFgxeE44Y2tTQUI0QTRJaHI1Q3NCXzhsNjJLYkpCZlpGQVNBTmQtVS0yemNwajRaZmFiMFlWN1pVejBlSmYwcHBxM0xwTXhUSlE0WHp1dmdKRmJGSmNJbzFQZTBvU3U1R1V1NmlrY2RJaGpKNmdPS1NRVzRMRVl4V190V3JQV1FnOF9YQ29LWUZRaHZ1aA?oc=5",
+      "published": "2026-12-07T20:32:38+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "'Heated Rivalry' has 'finished filming' seasons 2 and 3",
+      "summary": "'Heated Rivalry' has 'finished filming' seasons 2 and 3 Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95NEZnU1oxSXVwZmhVZXI1NFhRZVJielgzVU9HOHhPaU5YaFIycGpPdFZpNVotZWZPYVB2d3lwdldWWEI0VnBuOG5DbHNnWWtHQnZxUVg5MzlGVmtqQlp5VlNIWHluZGc?oc=5",
+      "published": "2026-12-07T19:44:48+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Supreme Court wrestles with whether parents can challenge Washington laws on runaway youth",
+      "summary": "Supreme Court wrestles with whether parents can challenge Washington laws on runaway youth CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnRtUjBsWDVlbzl6TC1SS1NSTm9qTF82ZDQ1Y193M2RWUndNRWN3cU5oSjRLdWF1WmdLdGQ0U1N6OVVvd0hKSGVYSjZoalBZODAxMm1oZVRZWFR1LVBlZEFkR3JmeGFVcW9WQTBybmpiYmE1VnBnZmxJMlBxTjVqYWFNNnA0aTR6?oc=5",
+      "published": "2026-12-07T19:44:00+00:00",
+      "beats": [
+        "Politics",
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "New Jersey family fights anti-trans policies through visibility",
+      "summary": "New Jersey family fights anti-trans policies through visibility Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pcXRrUjdTdUJpZ1VKbzBURmhYbHJUeVNxVG14Tnp4bnNDLW9PS2JoUGQyam9EZ1ExaGRqdHZpMzVLNGk2dmEyZVl6ZS13dUlEOHNsV3ZSM2tJNFBV?oc=5",
+      "published": "2026-12-07T19:40:48+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "Pardon our dust: Cal State Long Beach students consider construction as investment, disruption",
+      "summary": "Pardon our dust: Cal State Long Beach students consider construction as investment, disruption EdSource",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NaEJ6eENKZWVvU3ZwZi1uRFprS0FqeEQ4Uk1jMzY4bmpCaFlhN25xRFNBLVJNWUl3Y2hyeE9UeEh0eWM2OVpneVdjZFNseFlWem10U1FjMjVTNXFTZlJSQWZFbHVOdGZyczNzMXRFRjBHdVBXTnZKUHQ3TF9VbXfSAYsDQVVfeXFMUFFqSmtSSmkyX2hRNUJhWGdCUHNjZl9rczRaWWNjUGFfVXZWTVh5cGhib0hkX0I0WkIyMzFIX2lwU2RncEFIMjNqUW8wYWhock5pUmZmbkZBVGVmT2ZSVTN2SDZHUEZnSXRBOG9NSEFiVUktSmlmTjhMWjliQ2NmeXpUMzhBeHVrNENmUDB5b0ladnhacks1aTF0NmdqeHR3VmNIU2tKR1RxRkFMUnBTLV9EWGNBTlRseHVaeTNRYWgwRWtZVWFCem9aaDBJRUVrTV80M1FnelR0VFJfd1VieDgxOU9tVHlqZGU3LU8yYlF3RXZxcUZ6c1ZOS1c2TnV4bTFrbl84SUpsay10RXNKU3hBNVloRm1TWjlueDBIaUNyRm4wN2FWUTA3eV80Q19jbHJkbXh5WERDbDhCNndrZGNsdTZJS1FqR2l3bU5PY3kxOENZVzdLeHVIUFNpQWxqVUNBZzA0ZUxyTTFJT0F2dEZJd0lZZ0loY1pkMEVYcHp3Rzl0aF9ndV92NEk?oc=5",
+      "published": "2026-12-07T17:43:37+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "As Gadi Eisenkot gets closer to ousting Netanyahu, here's what to know about Israel's aspiring prime minister",
+      "summary": "As Gadi Eisenkot gets closer to ousting Netanyahu, here's what to know about Israel's aspiring prime minister CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzNrZzJveG4wdlZrZFpPZFNEOVhUbGhOeDlwckdjb29fb2NJazJHMFpOcG1KYjQySGFyWFlrMS0tUHdNSUxKRHhJUWVjVVZMdHZiZFZMRXpZR1ZYNnBDSERjUlhmODNPNkZQQmR1b2ZmZ25GMTFuODVOWjdUQnY5UWhnckRkcENQTzRWeFFET2JNdjZSZGVB?oc=5",
+      "published": "2026-12-07T17:37:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+      "summary": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
+      "published": "2026-12-07T16:22:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -219,10 +254,10 @@
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "3 people hospitalized in San Francisco after oven fire spreads, fire officials say",
-      "summary": "3 people hospitalized in San Francisco after oven fire spreads, fire officials say CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmJ0QmVub19yRUdSQnMweGk3eWdTZ2VLUXdTV0FLRGR5cmUwX2ZMMWNTT29PemFyUmpZRG5VOGMtcXJhNXAzQlZKa1d5M3YyUVdRX1labmowYzRqQnFlMXpZYTRQQWRZdkhaMEdSS2p3WkN5TF9iRzZiZU1Kei1xeTZpTU5QaGlU?oc=5",
-      "published": "2026-12-06T05:31:22+00:00",
+      "title": "Online predator dubbed \"White Tiger\" convicted of murder over U.S. teen's livestreamed suicide",
+      "summary": "Online predator dubbed \"White Tiger\" convicted of murder over U.S. teen's livestreamed suicide CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUF1UU8zdHhFLXdkTHNPV1VYclFvYlRDTThUWkVQRno1eUdXRXNoeV9OWFZhS0VLSjlfTHRvVXdWVU9ya3NMamVNRXdPb1FaUk1kbUtWdXFNUFI1N0FnenR4N05QQkh2MTVCOUFEVi1fSmFsWjJUM2QzYzRFRVFpdHU4dnlFSFJYQTVtZ1VPUXM0NGI0Q1ZCcUlpeEpvOUF0UjFzLWJIdDhZeU0?oc=5",
+      "published": "2026-12-07T16:09:18+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -231,22 +266,106 @@
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
-      "title": "Bad Bunny’s boxers, Matteo Lane’s shower, & Gus Kenworthy’s stache",
-      "summary": "Bad Bunny’s boxers, Matteo Lane’s shower, & Gus Kenworthy’s stache Queerty",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3VxYTlrUlhaX29ScVY0MEpaMkRrTUFWUFZoTFh0VEppWGN4Y2JMRmVmQ0dEaU1sRTdmbzQyM2c4ZXNkZkpfakZDek9VbEFIZmo3S0F5elNEYWJHTmREWV9FR0E3REVITWJMRkRUT2I0ZG5idWtlU1Z3YXQ3Zmw3TVdKczZMUjJaV1RxV2NROU03TkNLZkhSTA?oc=5",
-      "published": "2026-12-05T19:00:00+00:00",
+      "title": "The 2027 Golden Globe nominations are in & it’s officially a VERY queer awards season",
+      "summary": "The 2027 Golden Globe nominations are in & it’s officially a VERY queer awards season Queerty",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2ZyNngzaml4WW92UTh1YVZ2VjBOU1JTaTZOTWtMdnM1NUZlSERVUGN4MEs3Tm55TUVjRF80NE1XZlFUUERxUEpSNVNwNExRRE9SRi1EcllISk5hQkR2RmZmZWZBb0hVN0NsLU5BNEZFUmdXTl9zMjEwRWF0U19FcEdKc1BoaldnNWtSZk9JcFcyeVBUeUNUeXM3LVB1RHNfMFBKNllOckNYcjZvVmN3OHc4b3k3VEE?oc=5",
+      "published": "2026-12-07T16:00:00+00:00",
       "beats": [
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "summary": "As Germany's far-right AfD prepares to govern its first state, resistance is growing NPR",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VXRnZtUlpXUTVpNEphb1kxdFV4dnRJQmhXeG85eHVsY1l6M2kxa1MxTUhBOGkxNi1ES0UxblNXY1VXamppLU1qVElidkZIelBVQWNXend4LVRKbmt5QjRoVnozcFFiaVVsUHk2YWtNMTFpandDVGc3SngtSnNhQ2l6cUZ6R1Y0OXdBUQ?oc=5",
+      "published": "2026-12-07T15:38:13+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+      "summary": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
+      "published": "2026-12-07T15:16:42+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "LGBTQ+ Victory Fund’s next chair backs embattled CEO Evan Low",
+      "summary": "LGBTQ+ Victory Fund’s next chair backs embattled CEO Evan Low Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWdPZWJtZmh3TzF3QVFKYTgwT2EtdnZwNU1HeV94OHdqT29rMlV0eElOd2NuckpuNkotOHh3THEzY1ZKX2pmNDI0N0V4cG5aMFZvWDB2YXY5bEdiUUpnN1Z6ZFNUUmZUel9rV1FTejRpMkhiZ2lxV3NIa2lzVlgteTl3?oc=5",
+      "published": "2026-12-07T15:14:48+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Is your procurement process holding your CTE programs back?",
+      "summary": "Is your procurement process holding your CTE programs back? K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHlpczBPTWhNc0lQcUhDdTlWd0U4MVQ4c1VDZWdoeTdnYmVPTk5FRTlvUkFnUlBzbmxJUWxrTGZPUzlzRFNWTzJRZmFrbjgxd0E4N2Z0aGUyc1cxSlhISkU0dXlFa2VsUU9tU3VnMmtQbHozaTczX1R2bXJFdG13MEgtWWJDUWR0OHpTanVlRk1FY0V4V0pzUzhCcm8?oc=5",
+      "published": "2026-12-07T14:51:07+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming",
+      "summary": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5",
+      "published": "2026-12-07T14:42:48+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Week In Review: Districts’ scrutiny of Google, AI grows",
+      "summary": "Week In Review: Districts’ scrutiny of Google, AI grows K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OUlMyQkFtRkoweGRmclRyMDZhNGtyQWQyMWV3TF9Wb3FKbC1PVHRpT2hFU212ZGFtNzZGSWx1MDFJQU84cE5sNlZFU1ZGTlhHMU50aXpQTTJuR1hCQ0NkdDZzb0FxbFJWNHpjNVN1cTJ2bk1GZ0E?oc=5",
+      "published": "2026-12-07T14:31:07+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+      "summary": "New York Times Co. to Buy Letterboxd for $330 Million The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0Z4R0ZMMHd3ZWdCZ25sdFZYMVVPU2lRQm9pT3kzOWZiNU5lbnZLbUZsZkZYblFyLXc4ZDIxWEtHUUdBdDFHVnBLN0JqRi1fc29RTThuS3ZzZjNkMkpvQ0tFNkI3d0xKNnlMWkpyd1pCZERILWhBUTJ1cHRsOVJvRUN4Y1ZqcFdLY2VBV28tdw?oc=5",
+      "published": "2026-12-07T14:26:45+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
-      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
-      "summary": "Fort Hood gunman Nidal Hasan executed by firing squad CBS News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVW03MnBYenRicHBPdVRrTFVCOEY1WDdDYV9nVTJjekdGTEVFdkhpYVZmSlVDV3FuRldVclpBSTRlUHllQ3FRcUVfdENHTDFhSW1IcUZMWXNDNU5meWp3UEdieVlReUZhM0xOaFNqeTZxTlJoRk9WbU5La2ZLSHAxRw?oc=5",
-      "published": "2026-12-05T12:09:00+00:00",
+      "title": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says",
+      "summary": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zVHV2cUR5blE2RmZjNm5GSW93ZkxweUVqYzJoN0lsV2pDYmo1b094WnVYajhIbkEzd0NrRjM0Mm40M2dqS2RaTHVvR3ZVWWVqM3VYMFNjTjdEY0owVU1oM3hWdVF2R1g1eHZ1bjBybFFXYllWZnJJYVVB?oc=5",
+      "published": "2026-12-07T12:26:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -255,135 +374,12 @@
       "source": "EdSource",
       "source_feed": "EdSource",
       "lane": "General",
-      "title": "UPDATE: Chino Valley Unified prepares for legal challenge to transgender student athlete ban",
-      "summary": "UPDATE: Chino Valley Unified prepares for legal challenge to transgender student athlete ban EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMlYwU1NIQ25OWGNqdkZBNHBVRTVpVExNanEza016aWVlclRVMFk5VVJPdl9qTVhsVGdvS01JTmViVnFXZXp3aXBXZEs4WDV6QmVxZWFxUWN5NHNFQ2VGVDNJWjBKai1BVmkyNEg0VXRIRmF0S3pON1lTNlZHbWNmZE5tWS1aZjBqYjBiS1l0dWtleVpvdkRwX1RURGpuNEJUMEc3bGItcEtTd1FybWU3WHJMYw?oc=5",
-      "published": "2026-12-05T04:43:35+00:00",
-      "beats": [
-        "Schools",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "What would USDA’s proposed school meal standards cost?",
-      "summary": "What would USDA’s proposed school meal standards cost? K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnRvRUlBeXVUbVJCNmxvY0Y4QUFVdEZFOXREaXZ4am1BYm9fMC1wN0NNWDVXbF9tLWlqU21PSnZGNGNCSzM1VzZTa0pyTlVRLXc0WHJveXVKRWFvVk42eEhvVGQxSDVNR3FFbEVadjhzM2hoak9oV08xU0E5c2VxMERjYVl1TTVsQ3ZNanlmWlc4N2M?oc=5",
-      "published": "2026-12-04T22:40:28+00:00",
+      "title": "Community raises concerns as LAUSD prepares for school closures, consolidations",
+      "summary": "Community raises concerns as LAUSD prepares for school closures, consolidations EdSource",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NMmJoNzVSWGdMSUtfUEZsbTRCZ01zYTc5TVlpQmkwbVV3YjJ5R1FiSzFudmxUM09uZjhsTk92czNuRXAxUlppR05PeDYyWEtpTW1HMXlSU0dHNVo2SUFWb190NjFFTkZ2VjJhMVh3NXZzRlHSAXtBVV95cUxPWUZhdVp1dHBqMG5FZVRkZ3dqUzZfbWw5X1JJYWF1YmRRcFp3Y0xjTTNSNjhIVTlLanB4RGpWU0FTOU9BUWZ4eS1vMU9CU2t3SnRXbXJ3RFNBWDBua0doSGhBUVhSakRSWDY3N0M0S1h4THUydDRKNk5SSG8?oc=5",
+      "published": "2026-12-07T08:13:34+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "Education Department rescinds 118 guidance documents",
-      "summary": "Education Department rescinds 118 guidance documents K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVVBV2ppbkNkbDJXbE5tcklVVXYzYkVXdzFQQ01lM3NvMEV0akJ2UzRrSFYtd2dJNkNIazlybF9ETmN6UkgxV2VOVEthYmJKRlJ3eXExQ0NUT2NFOTdqYzBqVjcyZWVCaWxmMWJxX3dTa1pnR0RXSjZTQVktZ211NHdyWFFpQWd3ZFJsbWYtZnVQczhiNmM3VFlfamV0VGZfcmFVTW0zMA?oc=5",
-      "published": "2026-12-04T22:40:28+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "“I am always afraid”: Trans women in men’s ICE facilities describe sexual assaults & neglect",
-      "summary": "“I am always afraid”: Trans women in men’s ICE facilities describe sexual assaults & neglect LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFctMVlzLWppU1hVMGQ1bFRrWkRvdVRkTVMwcXVMRm9fN2xUXzl0RHd6akxhcGFXQlhnZlFfUG1JVElucmF4Nk1odkFhcFNfdFJrUHVtZTNjVFVZX0FfZE1qTk15SnR6bTFvazZ2OGFzZ2ZiV0poZkJ0T1kwTGtZaXBHOUlFdTU5b05aNFVkRC1oM2xTZXREVV9BSVFVSlpDcWNfZzFWU1FSUlhRd25XYk9KYV81T1k?oc=5",
-      "published": "2026-12-04T22:39:45+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Fire contained at historic Audiffred Building on San Francisco's waterfront; survived 1906 earthquake",
-      "summary": "Fire contained at historic Audiffred Building on San Francisco's waterfront; survived 1906 earthquake CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdE5TdGlWWlkwd1VPblR0ZkxfYlNhNE43N0xOQ3pvTTFDelljcjJjdEd0NFctNjJHbWczUXNNNmh4LXNFMnRDV0lWT0o5d3V0ejNiUW43RVhZNmZfU1ZUM2N0UGRFYUsxaVVEbzQzcm5iRmFCWjI5anhEd20wSFdrNlY3V0JJOHFpUlNYTG1qbTduN2NJdGNMNTVkbHF4cTkxUGpHZmp3?oc=5",
-      "published": "2026-12-04T21:58:24+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "The Troubling Trend Teachers’ Classroom Wish Lists Reveal",
-      "summary": "The Troubling Trend Teachers’ Classroom Wish Lists Reveal Education Week",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONHdfTjlRSjFzN2UyY3lDQUhrVUxQRTVWOWIwOEZub2NfbnNndGw1ZTduNm84SWVxSnpsSHVjOGxlT08xRFZsWTVQNXJJdnMzQ2N1WktiOERfMmxlYzdMYkxOR3g2d2pxWGpGMU5NSWowVnJacS1pYUxXenRSNGZvblJYWGtRbVBUdVpRcDAxTGhJX2hRTWFwbm5BVjN2Tmt3WWtPTTV3?oc=5",
-      "published": "2026-12-04T21:58:23+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "New York City subway rider dies after alleged brutal subway attack by 12-year-old and teens, sources say",
-      "summary": "New York City subway rider dies after alleged brutal subway attack by 12-year-old and teens, sources say NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOME5IYU5meUU4MjFlZzlMdVUwZlJKTWRhemRFRnk3SnpGc0F2a3EyZm1fQVpPblpKVU5QRTY2M1FXYUJaOXo4cTVIbHlWcDZYRWREanhUam9qZUdqalBpbUFIeFgycXlNMnc1OWV4SEdUTTFlVTBNWmhhRGhnaU1qZ09WWl9XZTMyR2ZpTFpvV3I3TnpEYUJWaXJEby01Rm5MRTMxbjBDT0NMUnpGV0c3R2xUNWIzbkpRTWc?oc=5",
-      "published": "2026-12-04T21:49:38+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "A transgender woman in ICE detention says she skips meals so she can shower while the men eat",
-      "summary": "A transgender woman in ICE detention says she skips meals so she can shower while the men eat Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclVlZFAzeV93djBidkx6MGdUMWFIbWg1dDEwRWxwTWl1Ynd5VTMtYmZLbzAzS0NaeV9zR3lHZ0dncWxaVWhJaDM5S0poaTEyQmlyMGJEcGRkOFlTbWJzMExxUVV0VGNIXzh4YlpiNF9MUFlUS0pacm81OWFYTWhkQkYzbw?oc=5",
-      "published": "2026-12-04T20:58:36+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Pete Hegseth’s chief of staff says he should resign for the good of the country",
-      "summary": "Pete Hegseth’s chief of staff says he should resign for the good of the country Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jZFdwWlVmLWg2bV9hYUNpYnBrT29UemcxR04xdEFiaHg0TnFxRUUycUhzTmItWmtsZWRXdjhLczFFNkNuV195c0tFb0ozZmxuSEdXUDhESXlYNFNzMTd4ZzlrSjlXTV9mcEZiVlRreGZ1RmY3V1JmVm5saVc5N2M?oc=5",
-      "published": "2026-12-04T19:14:35+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Full House actor Blake McIver Ewing says he felt “forced” out of the closet as a child star",
-      "summary": "Full House actor Blake McIver Ewing says he felt “forced” out of the closet as a child star Queerty",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmlkc3ZSRkJpVkpfQTg5eHFMUjZTMFlnYnJ0TjJGYVpaUTZkTExoX1V6THB6SnN2d1JYVGhDSHVoLUgtOHNWbVRGRWhwekNIRUF3VXBuQW9aWklOUTBGallyYVloYjRhYjRvR3FvZHRZWXJtVnZHMVBkcTIzWjEwemFuUVlyQVkweDdWT1pLV3I1VGVIRUN1a3ZZMDhnSlNLY0FCalVYRmhmVGhOMldXb0xXd0xYNTFzVW9IVThNZks?oc=5",
-      "published": "2026-12-04T19:00:00+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "U.S. Supreme Court to hear parents’ challenge to a trans youth shelter law their children never used",
-      "summary": "U.S. Supreme Court to hear parents’ challenge to a trans youth shelter law their children never used Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa25kLVBoOEFFaHhsNlBCUWxIb1NaN2FoaU9jWXFwS282SHlEd3VXWXJ4aVBHQzIyWUlGaVhhVGJtSGYtdFU3VEVHcGhfc1BlNWJwdGU4MWJoRmJrWWRGeV9aVUJ4eDFXTUVEX3hFMjR0NVk4R1ItdUVNQjlhMVV6NElud3VWelU?oc=5",
-      "published": "2026-12-04T18:58:36+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
       ]
     }
   ]
