@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:58:19.601794+00:00",
+  "updated_at": "2026-12-09T22:16:52.299903+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,40 +17,19 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "CNN: HTTP Error 429: Too Many Requests",
+    "K-12 Dive: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
     {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "summary": "Jamie Dimon, David Solomon to attend White House AI security meeting CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55X2s3bHZRQ0MyS2JHa2d2Rno1M3lSN01rbmNuUjd6UzZCMXZTbWs2aEVORmJ6UkR3c2JwMXNYS25qSTJEUkpLQTdKUEw4TWZ3a2tPb0V4eTMzTUhSRGZTbGlUeEYzcmF6U2VuVDJRVzBZb0ljNXMw0gF8QVVfeXFMTjZJeXNycHRvSnRHV1lkSXN1NVZpUFpUa1VNUl9ORHFmWHhNUjEydUlNa0hpYTVHajFKYUI5TDM0OGxKMFgxSDRkRkxsZ0V6VVNZTnptVUdlc0Jrdmp5LWdhTWZSRUgyaTE5S2QyRU1lZlpvS0JodG4tRDIzcQ?oc=5",
-      "published": "2026-12-09T06:03:11+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "America’s political future is happening now",
-      "summary": "America’s political future is happening now CNN",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONTN5Z0J5aE85TTBMcFlYX2k4UUZYajBBbHh5VllkdzRaWkdFaUZ1ZFRTUlZBV1QwblJRdW1BYnBJSjlIQ213dF9EUkxEQ2JMalhfbmYzTmwxTE9WQkxZVTU4NmM1V3dpZE9lQ3djWVNGUGdXRXB2bzI4UGRfaHdHLTdR?oc=5",
-      "published": "2026-12-09T05:01:15+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Trump aide emailed Fed’s board urging lower rates",
-      "summary": "Trump aide emailed Fed’s board urging lower rates CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
-      "published": "2026-12-09T04:48:00+00:00",
+      "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+      "summary": "Nvidia files delayed 10-Q report after missing last week’s deadline CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+      "published": "2026-12-09T21:42:59+00:00",
       "beats": [
         "Politics"
       ]
@@ -59,10 +38,70 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "summary": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
-      "published": "2026-12-09T02:55:00+00:00",
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "summary": "OpenAI announces ChatGPT interventions to limit potentially harmful situations CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
+      "published": "2026-12-09T20:03:32+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "These Documents Are Missing From the Epstein Files",
+      "summary": "These Documents Are Missing From the Epstein Files The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PSHE5U1FoVDVDU09DUGVPYXpqLWdSSjZlRFdxQVlYNmc3YnN3X3VvOXVvQjhWUGJwNFJwQUw0enA5TXNpYThWYlNFbHNzcUxxZGlvaTBqdk9hUXpadkVIYU4zb1FHSE5obEJKSndsYjhHeExRaERIX0MybEJsN0U?oc=5",
+      "published": "2026-12-09T19:34:56+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "summary": "The Federal Reserve raises key interest rate despite pressure from Trump to cut NPR",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
+      "published": "2026-12-09T19:05:41+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Here is what changed in the new Fed statement",
+      "summary": "Here is what changed in the new Fed statement CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBraS1faDNaSlBhTTM2dmhhMEhnMXFNX3ZsTlBGWGw3bXhLT0Ztb0puQ21BSXdXSnlkcmdsZFdWY2pGRlVvWEdHV2hqcG91YzNIdkthSG43el9rdW05bHl4OXRYMTdTWmJS0gFuQVVfeXFMTXdHeU1SQ3drb3hPWklKVnJ1elJQbFVnMmc4TWhLTmphYjN3Z3J5aWFMWFhjallHSDBnZTJNNWdrbWhZZGtNRlJfZzlYRGJnUGluTzZpTU5TR05HdHhWQlhzanEzTlluUTQ1Y3l1eXc?oc=5",
+      "published": "2026-12-09T19:04:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+      "summary": "Republicans are on divergent paths as they try to avoid another government shutdown NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUNuZFdBaTd6dzRhNlRjVmF0WWZaSEM5dUdib0lDblN6cVpncjRPMXhCRXd5Q3d1T1BCVEU3QzVtS2VGWFp3dlZFM283TTFrYmhjNHVlNW5OSlh4SExEVFNKNHVrU1g1Qjc1TGt1YTFEblA3OXg0SzZSTlVFYkZIRTU1QUNTV3hL?oc=5",
+      "published": "2026-12-09T18:20:36+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Princess Diana's iconic \"revenge dress\" sold at auction for nearly $7.2 million",
+      "summary": "Princess Diana's iconic \"revenge dress\" sold at auction for nearly $7.2 million CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXN5aWJiRzM1SFdDVlpQamhLYnVsUmNkd0ZnUGtJTW9kYWxQYkNRT2Z4X3RzektJcmw0dkhrcTkzVjBvNlMzYnRjdkNpWF9VcGFRWlBsUXQtQlJjbVRfRnNDWnlJZnlERURvUFFIWEhHcDVGcllUWXdNdFhGTkp4MFJFc2ZsOXM?oc=5",
+      "published": "2026-12-09T18:04:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -74,67 +113,56 @@
       "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
       "summary": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults The New York Times",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtTVFodFVOVWkyX0Y3eEtUNTkzNVNicG9GbkctWWZ4M1RyenlnYjNWT2RaalZQZHJkckRBTnFGMkdpeDJZSjZUakVscXp0MXVZaEwxeTdVaU9uYm1jYm9yZzdoMWxJeUtUWUZXSl9LNWREQjVxT0E?oc=5",
-      "published": "2026-12-09T01:41:47+00:00",
+      "published": "2026-12-09T16:50:00+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "summary": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection NPR",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0E3UGlfM1MwVTJnS0dIeTdCZzdUZ1FFcHBPLVZVU1NTekFWS1JOUkFqVTdBeFhSUlJCTDVsZ25Uc0dvdEFYZDBzS3o0b3VIYmlaWkhtSWhsVWVOSTVBTWZjaHozekR1NFFjZG5EREJSUk1uaktNS0Q4aDRiS2t1VDRRWUhva2tUSk1nZDdsNUg?oc=5",
-      "published": "2026-12-09T01:05:27+00:00",
+      "title": "Bay Area shaken by magnitude 3.6 earthquake centered near Colma",
+      "summary": "Bay Area shaken by magnitude 3.6 earthquake centered near Colma CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX094NzJYeFhFcmdwQUdCWFpMY3VVY0ZwZzUzSElFVTJUUDFaMk9rd2hVYkFOLXFiLVQzMjB3Njh6cmYwZzVWckdoSzlZMTROUEIyeUZ5Rnp1UDBGNDAxX2dxWkxUZWFPTWh5RXR6MTVNTDR0STVLQ3N1enRrVW9ySXYzNmFTU3JfU2c?oc=5",
+      "published": "2026-12-09T16:23:00+00:00",
       "beats": [
-        "Schools"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-      "summary": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc=5",
-      "published": "2026-12-09T01:04:00+00:00",
+      "title": "Senate Republican introducing bill to ban lawmakers and presidents from buying stocks",
+      "summary": "Senate Republican introducing bill to ban lawmakers and presidents from buying stocks CBS News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DcnlIOFBmd1d3TzdJSzF5TEN3WUlvekZLVllFUnRFMDQtbnpaZC13TW5uN3JMcUhvcXVsbEU1SWF4RGlMaGhqU0kyOFRuRWIxSUpTcTdRSk0tSU1SVk9MN211VkxZOE1YU0RFN0p4QnUxMkU?oc=5",
+      "published": "2026-12-09T13:00:00+00:00",
       "beats": [
-        "Politics"
+        "Politics",
+        "Business"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack",
-      "summary": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack CNN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
-      "published": "2026-12-09T01:03:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-      "summary": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts NPR",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HTHZ4Zl9zNzBDYllPNm9yWk1sYVAtcTBGcEtSWEhrcm9tZlduSDM4TXRPcXliZEtHMm8zbEc4aFJOV2ExdzFOQ2htZk9ybkdKVzg3RUR0aEZPT0swcGJMR2Y4Qm5PMXJMR3RpWk5WQzlSUQ?oc=5",
-      "published": "2026-12-09T00:00:54+00:00",
+      "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+      "summary": "K-Pop Group NewJeans to Return as a Duo After Feud With Label The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzdNWDVZZHU0OVNyeE1WRkMtZzRHRURjdlFwM3dxQTFIN2Zkb3VZeUtEXzJSalE3MHF0Q0pKZVZ5b3FFZWZWc3ptWXZnSjBpQlZkVEVwdUZhN1ZtTXJTUlhsYWJQM1M5clVfS3dJQ0NPM0czUkpnN0ZsY0RtQTQ0NXg2MGxKWC1hdmc?oc=5",
+      "published": "2026-12-09T08:23:00+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-      "summary": "Supreme Court heads toward possibly dismantling another federal voting law NPR",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk4xVU4zY1NPMDNWejg2cEV0eUtGTUlYVjlyT1ZpZHNDaXQxdXI0bWFRZ0tyVE1pcC03ZWRDVXhyY24zUnc1R01Vd2t4bDNFcWQ3NzJNcXh5cFpDUzBuUTl1MVYwT1M3SHJXdWhUMEZzeXF2RWxCWC04ZjJ3TmNSbi1SQlo2bnZQc0hOS3FxM2ZraTBjMlFqSC1JbU41Z3dhdGl1dUF4YVFyMWZ2cXNxUnVjVVEtVTZiWEFpVldRZUtKUVlpNGc?oc=5",
-      "published": "2026-12-08T22:56:49+00:00",
+      "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
+      "summary": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWNNX25jMUV1WTNwb2Y2WVdLNXlwQ3FPTy1BQlNjT2NkbzFzWjV3amFhNkhkLXNNQXl6eGlhZE9FUXVGQjUybXRIZTJUU0Y3OFN1WEFKbi05UmUyY2pWdjVSYi0tSVprLTQxWGZ2NndmS0c4SjU4WktmaUdkVnNSTEZpOTctNjdmbEVDTU40M1ZYd0VISnF6RmVKRGJLTW9tRE1tV2RORFY3Z0ZMYlFnTmNn?oc=5",
+      "published": "2026-12-09T01:50:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -155,10 +183,10 @@
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
-      "title": "James Taylor’s Massachusetts home burns down",
-      "summary": "James Taylor’s Massachusetts home burns down NBC News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVNSODZiY043Vi13cUdNREhGOURHZFRWdWFiTXRjUWo4eVpmU0I4eDI0NFlTUVJuZkZLczl4R2tRYXVIbTR1bWh0SjRYR0VxRWR2c1dsbUZjS0FiX3lfYkNlRm1yTGhZLWUwTTdSdkp2MEJ6UlBfUmEySlV4NDQzZG5vM2l0TFZWMXdJNDg0Sl85QzZPYjBDcU5B?oc=5",
-      "published": "2026-12-08T20:59:47+00:00",
+      "title": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping",
+      "summary": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWQ2SXRGa20wb2t6QzdDSWM5enNrWFY5Mk1LSTlmOUhHNUtERzZCVUxYUU1XU1p0SVByZTZUOVJaSHVsMFRudVltZW9YUFBKY0NkTTRCbU1SNjhMOWpIYmhOUlFjYXZLdjJMWEQ0SU5SX0FkZHVtTC16QmxrSjFzb19nYy1KbnVoNzBJYjdDa1A5Vm9fWF9Tb1Y2b3huNXBrVVJfNWpfNERJMnFSc0dnRVFGbDJLZkVEVHc?oc=5",
+      "published": "2026-12-08T21:02:33+00:00",
       "beats": [
         "Politics"
       ]
@@ -179,10 +207,34 @@
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
+      "title": "Throuple goes viral with beautiful commitment ceremony in Mexico",
+      "summary": "Throuple goes viral with beautiful commitment ceremony in Mexico Queerty",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzVSaXBzLS1xWnZuZU1pejFyLXpJSmFDanFQem8tckY2b3hDcF81WUZ3WTF3cEhkX0hmWFhNc193Z1g5d0p0Q3ljWHRzdDVKQXIxUDN6ek9QWWJhRWRNQVVUNkpHLUJLd1RyZG9rVXI5NTI0OWI1THZtQVBlcElKQVhwU2tpY2s4b1VmSGlpNmRSTHUzZjBvTnJGMV8xUGM?oc=5",
+      "published": "2026-12-08T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
       "title": "Champion diver Ford McLiney on coaching, cliff jumping & the ideal way to wear a speedo",
       "summary": "Champion diver Ford McLiney on coaching, cliff jumping & the ideal way to wear a speedo Queerty",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOXBPcXJyYVBFZi0ycFkxaTZqdFI3OHNrVm1nOGM4S3l0VDVoLUZTcF9iT09zUlVNeW5GVWFqMjRadGJrWU9ISWIxTDdlYXExLV9RREpvMEo5QmhkS2hrd1kyWWk0dGIyR0Q0TkpaeUdTR1NYWE96emxJbllFYlVPYUlYX1RFQ2owMF85aFc1aVI5bXhpMVJnVHdjSTZJWFp5ZjJ6YUp2S3dDSlRJNTVCOW9GQlNwbkZKLWc?oc=5",
       "published": "2026-12-08T18:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Have you heard the good word of The Gilded Age’s Broom Twink?",
+      "summary": "Have you heard the good word of The Gilded Age’s Broom Twink? Queerty",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3pYUG1Ea0otOFRlcHZBZUY0cEtYcHRQUEpCN2RHZk1jejlVRTVOZUktYnlMUlBSMzJSaGlDZ00wc09IVjRxZXJqZzE1Zk05bzJlczNyNkFIUXc4Wk56VWJ4VmJteXhqcWlKVmpmemcxemNxNFhraDFhY24zeTR3blFEdVZwS0JtdmVqWmJCMng?oc=5",
+      "published": "2026-12-08T16:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -200,27 +252,28 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-      "summary": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORml6UEo0S1BTUlRpQ19KYkFzN2JiLThVX2tfWkdrajlrSmlxTi11cFMxQzhwV2JiVXU3Vm9WaFVOWEdiMXozS1FsN1BMVGVnc0lyRXFlUXZXa0N1VWRhSmh0SWVxeHBtYTdvb0lNMnpYN2FfMmNrSHNQT29oT2V5bDhxcTYyQ3FRd3pHQg?oc=5",
-      "published": "2026-12-08T14:48:19+00:00",
+      "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
+      "summary": "Microsoft president calls for regulating advanced AI like nuclear technology NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXd5ZUtJRUpQY2M0SXhKRnFNOVRGS3JwdkdxS3hTSlB3ei1lWHFoQ1ZzbTdZZDM2d0EydmVMRE9JWU5JOUFYT0NGQmdqcVIzeDd4UElrTXN4dEc2TjJhVllMbUVMYXRlLUM2TEhvSjgxVVlpdXZxYlVqazRCMXFKU0gwZXl3Z1dTOVJNbk9sZ2VHenpDOG1tWFlZRk44WWczbzVXdWJ0c1doa3M?oc=5",
+      "published": "2026-12-08T15:13:39+00:00",
       "beats": [
-        "Politics"
+        "Politics",
+        "Business"
       ]
     },
     {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "AI in Schools in 2026: 6 Lessons for Principals on When to Hit the Brakes",
-      "summary": "AI in Schools in 2026: 6 Lessons for Principals on When to Hit the Brakes Education Week",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUc1MkN0N3ZyQ1lRei1RaW1mT3pxbkRzYjFneEc0eldoZlpUekFLVGE3SnJBXzFTdzM5Z0ExZWltbHlpeVNSaEtHWUdhdmxacUpnZUYxa0tDeThBTzZudHpZb3huRGlCOXlQanpzOTlfZVBUUDQ4RGh5dG5WcTJPdXc4bGNIMmJDRDFRaUVZbHBtRXlBYTMtMmFuem9NdHlhOUdzSEN6M3B0YkZUZHAtcXhkRWI?oc=5",
-      "published": "2026-12-08T13:06:40+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Used car dealership goes viral with lesbian Subaru ad",
+      "summary": "Used car dealership goes viral with lesbian Subaru ad LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWVXNC1SSTJGS2xaVndfREwwRXd2TEJFQjNXOElXdTBMUzRKM093UHZoVVl3Q0Y1am56c1k4MEtTSlhlczVxbFpPb3lLUmRmWG4tdWFKREZvd2NCZVFMSG13cEF2WjRLNDRkR2JHSmpNMzdwZGh1U2lDeUd3eWs5ZzR6bGV1UHlBUVVFVWMtT0l6dmhy?oc=5",
+      "published": "2026-12-08T13:00:00+00:00",
       "beats": [
-        "Schools"
+        "LGBTQ+"
       ]
     },
     {
@@ -236,49 +289,13 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "Opinion | Blame Howard Lutnick",
-      "summary": "Opinion | Blame Howard Lutnick The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TemFnSzRJSUNfbjh6aXdqSU4tTXRLdC1Bd28xMzBfYXV1YU9jNmJ0RXVGVVNLTUp4d0pqWEhfTnJSLUhxSWp5VU9jWGF1UkRUd2p1NlpmZ3dmQkRjanpwQjJoMTRNcUs3MHFvOE9tNVpyZ0FzLWFGaS1B?oc=5",
-      "published": "2026-12-08T10:03:53+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "China taps vice premier to lead Shanghai after shock purge of party chief",
-      "summary": "China taps vice premier to lead Shanghai after shock purge of party chief NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0U0MnFOSnEwR2k0Z05RUWoxMmVSZk5zeXFRNndfYkpWRjUwTDViLUJRZC1OSnVPaUN4azU3bm5ieEhOUllRMnlpR1MteTU3ZTBLQ19wUHRnS1VOVV9lYm8zWXMyX0JwMFQ3clA1THNZTU9Vb2g2akwxMmh6UFdjR1B2RU1NMDVBZnhuRUxnTmhoLTFpT1RnMmpKOVA3LS1lZjc1T3RBMDNtbWhPTnFIOVhhcFY5WlE?oc=5",
-      "published": "2026-12-08T09:37:23+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "The Best and Worst of 2026’s Education News (Opinion)",
-      "summary": "The Best and Worst of 2026’s Education News (Opinion) Education Week",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnRZOC0tQWNFUFJhVzZmVllpbE9YSUZDVXJQbTNEMDl0ZEpJc191dkJ4MWJGb3AzbGlYcHk3QTR4S2xNdmVnNWhMQmozSmdKYzZCS19XZHl5aXhvRGVDMDZzVnlHNkVkYWJiZzM4WmVQa0szNTAwYm9KekFScVh1YVRCcW5vQjFUMGJ2RkZwOWVNNmV2VTZ2Y1BfVGgyZw?oc=5",
-      "published": "2026-12-08T06:08:40+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Stadium seating and tallboys: A Kennedy Center Honors unlike any other",
-      "summary": "Stadium seating and tallboys: A Kennedy Center Honors unlike any other NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDViOEZYSEJJQ0xCUkF1WmhObWZBQ0hQUHhPSmN5YnJMT2VyY2ZFdE9WSTJ0SG5TWHVvRHpHOHJ2RTlhaXFrM3V6UUdxTU5TbmhkZlNWVXdMX3NWcmdEalpUdGFYZEJNUzFZOWlEQjJnNURrdEl1ZnFyUFFfZHdqRXRhV19GT243dUFxNmxzOV8tX0ppT083bk9WLVg2RWxOZW1fdWptVjdIbzU4UTg5cFRTWQ?oc=5",
-      "published": "2026-12-08T04:05:00+00:00",
+      "title": "Why The New York Times is betting $330 million on movie lovers",
+      "summary": "Why The New York Times is betting $330 million on movie lovers NPR",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX1NJUWNka1NuOUlnREg4R2tsazFJWXRLdWhsZWwySFhvWTJ4Qy1ScnhZTHZYR210RTU0MkZrUzhsR3ZfSlNPYllTZXpLdHlSUWtDcndkeEVXMUdBdlg2NW9teS1Ca3MzdFN4YlJieEdwZksxVm0xMWN6UEJFTGNWbEk1eUhsMGpJWjJJeE83a0s5Vkpr?oc=5",
+      "published": "2026-12-08T09:42:51+00:00",
       "beats": [
         "Politics"
       ]
@@ -296,25 +313,25 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "A viral post linked manscaping to a rare infection. Here’s what the data & doctors say…",
-      "summary": "A viral post linked manscaping to a rare infection. Here’s what the data & doctors say… Queerty",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVJ5UEZTdDZ2SnQ2ekxoVGIyY1g0NUxscUxJTHRvYWFQb0FlZEI1N1RZUHRGWUU4UjZhNFhWUm5RQ3dub1pjeDJrNzNHckM4NXhhTUVXUDZhOE5fZU5IUThjRDZaXzNqUU1zbVY0VjB5ZWRNLXkxOVRYRkhTdGpRQVZuV2ZERU01cS1PZ2RrREQ0OXlqQzJESWEwaklIZjhoMFNBb3VpTThEQQ?oc=5",
-      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Social Studies Demands Lots of Reading. Can Teachers Help Teens Who Struggle?",
+      "summary": "Social Studies Demands Lots of Reading. Can Teachers Help Teens Who Struggle? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVVVmek80Y295SThmZENYQkpTSXZCaUhGQktVQnBVanZGVTFpZWhLZV9odE04eFdONmctS1hkS3FXUXZkMzlOeVlIV09RUlBVS3duc1ZxN2luVHA4SjhyS2ZyQ2M2d2JjbTc2cE5EcUlNeGhsXzNtd2tIckMxRThMMFIwV1pCN2Vfck1QaXo2U2V4VDYzUks3dENhdzhMa3d6Q0MzZDVXZF85ZkZmcHZsakpSTElTY2U5RHBwbWNrTlFDdw?oc=5",
+      "published": "2026-12-07T23:46:39+00:00",
       "beats": [
-        "LGBTQ+"
+        "Schools"
       ]
     },
     {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
+      "source": "Education Week",
+      "source_feed": "Education Week",
       "lane": "General",
-      "title": "Tackling teacher shortages with ‘1,000 different solutions’",
-      "summary": "Tackling teacher shortages with ‘1,000 different solutions’ K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN09tbzBXcU5UakRkd05XWTI3V0pfUDRoMTV5bTBoZ3AyNm93dFhqS2R5TEt5S015M1J5SW02MWtxUUFJU0QtaC1WSmNMb0wxUHMtak9vb2VKMUNJemZhakhSbFhGSUc3UDNhUlRSSlJENDRJRUx5c1lXTzE2MEF4NXNHTEpsSGU4TklNQjJ1SnZ1aWVMWGhzZA?oc=5",
-      "published": "2026-12-07T23:16:08+00:00",
+      "title": "More Recess, More Problems? Lessons From One State’s 40-Minute Recess Law",
+      "summary": "More Recess, More Problems? Lessons From One State’s 40-Minute Recess Law Education Week",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUxLTzM5TDkxZ09TZ0pnRjFjc2h6a1F4TTlhN1ZKalZvSjVKdXkxenVMMFp2Z1Izekp2UFQwbExVdXBibDZzNUMwUUQzN3dhV3FSaWhCSzhYakxwdml0OTJzY1JVN3JYMjJ1SHNPLW90WGFnZVFBN0VGQnZpNzRaVW9UY2YxQ1VxU01qVnFxVlNkeWw0S1YtQ0Y2V213SVFudWhudEt3R09kN21Scnl5cGt3?oc=5",
+      "published": "2026-12-07T20:55:54+00:00",
       "beats": [
         "Schools"
       ]
@@ -349,10 +366,10 @@
       "source": "EdSource",
       "source_feed": "EdSource",
       "lane": "General",
-      "title": "UPDATE: Typical accommodations for students with ADHD may not be helping, research shows",
-      "summary": "UPDATE: Typical accommodations for students with ADHD may not be helping, research shows EdSource",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFpzcEwtZHp4c0E0b0ozdm9SYm5NdW9ER3c1bzU1LWtXLUJoblRCWE02MUhlTGxaZkhJc2dFMEl3VTZ5Zy1Md3dOa1V6bUt0T0RCR0d3TkRUT09BVXdiaWdLZmoxdGgyWG9HOFVoT1RJVWk0STdPd2t3ZE5EejFKc2dEcEcyaVVNQmpCMVI3alQtaEl5bzU4LUNma2owY1lTUUQxZlN3QzNtR3Np?oc=5",
-      "published": "2026-12-07T17:58:35+00:00",
+      "title": "Pardon our dust: Cal State Long Beach students consider construction as investment, disruption",
+      "summary": "Pardon our dust: Cal State Long Beach students consider construction as investment, disruption EdSource",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NaEJ6eENKZWVvU3ZwZi1uRFprS0FqeEQ4Uk1jMzY4bmpCaFlhN25xRFNBLVJNWUl3Y2hyeE9UeEh0eWM2OVpneVdjZFNseFlWem10U1FjMjVTNXFTZlJSQWZFbHVOdGZyczNzMXRFRjBHdVBXTnZKUHQ3TF9VbXfSAYsDQVVfeXFMUFFqSmtSSmkyX2hRNUJhWGdCUHNjZl9rczRaWWNjUGFfVXZWTVh5cGhib0hkX0I0WkIyMzFIX2lwU2RncEFIMjNqUW8wYWhock5pUmZmbkZBVGVmT2ZSVTN2SDZHUEZnSXRBOG9NSEFiVUktSmlmTjhMWjliQ2NmeXpUMzhBeHVrNENmUDB5b0ladnhacks1aTF0NmdqeHR3VmNIU2tKR1RxRkFMUnBTLV9EWGNBTlRseHVaeTNRYWgwRWtZVWFCem9aaDBJRUVrTV80M1FnelR0VFJfd1VieDgxOU9tVHlqZGU3LU8yYlF3RXZxcUZ6c1ZOS1c2TnV4bTFrbl84SUpsay10RXNKU3hBNVloRm1TWjlueDBIaUNyRm4wN2FWUTA3eV80Q19jbHJkbXh5WERDbDhCNndrZGNsdTZJS1FqR2l3bU5PY3kxOENZVzdLeHVIUFNpQWxqVUNBZzA0ZUxyTTFJT0F2dEZJd0lZZ0loY1pkMEVYcHp3Rzl0aF9ndV92NEk?oc=5",
+      "published": "2026-12-07T17:43:37+00:00",
       "beats": [
         "Schools"
       ]
@@ -361,23 +378,10 @@
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "I'm profoundly disabled. Without sex workers, I'd have a life without touch or physical intimacy.",
-      "summary": "I'm profoundly disabled. Without sex workers, I'd have a life without touch or physical intimacy. LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1BkenZrTU5ka3pIZk5VckljRVAxVjNzdzF3cTBLMEZJSnZnMUdfMHZPeVFMUmRuZnRMd1Z3ZTNmV0Ewd1ZxS3NQelBucHJUbVh4VHNSb0I3N3lhdEkwVmpjTWkzX2J4dk5ISm9HdVo4Q3JEWV91eDJfWktsYzE2RjVNN0oxcHoyVXctOGZ1SGUzTEFORFdGbVJ2TFM5SkwwWkhoUmZmdUpuczBPTHBxd0pzdTlUeWFEWTJyemhqVFhGOHM?oc=5",
-      "published": "2026-12-07T17:00:00+00:00",
-      "beats": [
-        "Business",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Was JFK’s gay bestie more than just a friend?",
-      "summary": "Was JFK’s gay bestie more than just a friend? Queerty",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnNzRDR0UWJ3d0plelprc1BNczdEbGVYV09kem40R291Q0U3Nlp5MHFFSkJtRFJZZk03eEVWOEwtWEJkWWsta2JQY2tvRHpSU3A0TUN2WmdiejN0WVZSQmw5Qk9OYW1ZN3gzalVKeDA1b0ZBSF96Z25xeHFNZXlkanBTQQ?oc=5",
-      "published": "2026-12-07T17:00:00+00:00",
+      "title": "\"I don't like homophones!\" Unhinged Republican lashes out after claiming he lowered gas prices",
+      "summary": "\"I don't like homophones!\" Unhinged Republican lashes out after claiming he lowered gas prices LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYjg5UWRyU08zUGpqUTNMMzJzQ19xbHdKcTE5bmh1M2Vjd3lvSkRXcU5INzUwcXQ1Wl9iTnpQbURCVFc1dDlueGxqMFhteXdoWl9hdFY2NnFOM2cxOTZJTlR5Q0FLU0N2SllZT1lrbXNLZmRNNGxOOFM1NHRHbVBXa2wyMW1WdnFnMU9yb1F4VFdnX2V2alJ4OHAwNTNJei1nTjB0YjM3b2lwMXNqTDdpOTRzS1dKVEc1TlZVRTBwUVR3T1NHQXc?oc=5",
+      "published": "2026-12-07T16:51:49+00:00",
       "beats": [
         "LGBTQ+"
       ]
