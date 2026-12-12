@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:14:09.252369+00:00",
+  "updated_at": "2026-12-12T11:21:12.828358+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,13 +20,61 @@
   "errors": [],
   "stories": [
     {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Around 700 injured, others killed in Serbian defense facility blast",
+      "summary": "Around 700 injured, others killed in Serbian defense facility blast CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTJ2RlJWZDVOT296TEpMVVEyOGs0WFNJSk5LWWp3OVJKSTdWQk5oMEwzcVRWZWxmNnlUcWhzRy1jWm1FX2oySV9Ndzc2UTRvbllLdUJxeW9WMnpBcVNoVWZxbG5PV2NsWFROQVdCRFVxcUZZbXVMeEJDUXJCT3ZwVWpXYUZVQmJzNDl1R0JDVWZRRFdoeDNYUWhaYWtJYk9fQlROTzZn0gGrAUFVX3lxTE03ZkZ5ZjVOdHZmWC01MTRMcUpOdU8xUzMtUDBHbDFiY1l6UWhGU1RPVl9LWWtrTC1Uc2dhbVF4XzFGQ2dfUklLRjRsUkdkYnJzU1FFRURST0E2MnRMZ3hVdW5jaks0M3ZZX2VKZ2pqbE1aR0k3NVdPSGgwZkNCNUdfbmFkV0hKQ0ZaTERJS0dPaHhpZEdleUc2LUJVS1JIUkNfNWdXVnJMWjBtWQ?oc=5",
+      "published": "2026-12-12T10:08:16+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+      "summary": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHM0TWxCVFpIRU5jeHVySGE0ZjlnaFppWHRhRTVoYk1hbkNZWjhVZk5STm9mY1IxdEVhVklsNFdJdGVTbTRVVVMwZXJlM1h0c3hzS3ZJNHdGUDI1REdvNm1UdXZiVUphdVdRWDFtZFRfb2swSnQ3WXliWlB0cFJBZkdPY0ZUWDNSOG5GTDhvY2x5OGRK0gGaAUFVX3lxTE1VanFkV3dYMXlBUHB0Nmd5MnhITHVvd01GMEE1WDQyREpOWjRHQTA2UTh3SFNxN2xITWNqbzg2YS1jQjJSREtla2xpbHhwTk00cW9UUEd0OGNlTWRoaktuY1RIMWlELW9HcjllR0pKN25EX2F4ajZNUi1KRDFRblJ3eG5iTzcxajFRaHI3aXlkdTFkNU0yakdwX2c?oc=5",
+      "published": "2026-12-12T08:13:03+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center",
-      "summary": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXN5N1RhWjkzSzRhV2trcE5aNENWMkZaVThpSFdZdmhYNVdiTHZSU0JkYWRSZVZEaDlRVXBZS1BQZFg0YVctRU1HaW5ITWlLaFFRV1R3SVR3Z1pNb1U5bVlCTzlJOGxBZnM5Z1RFRWJsNVRZQS0xcG93MEZfZDJ1X0trMm56Wml6?oc=5",
-      "published": "2026-12-11T20:05:51+00:00",
+      "title": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
+      "summary": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know CNN",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZYTluUEJWQ0ZaaWRGS0o4djlwRkUzOWFwZlZ1dUZzSE8yLXZrRFRCeGJDZGo2RlhoaTFSbEJPTHIwc0JYMUJ6Mm9mVjREN1VHZkhON1FGd3dYcUNEN2dLc3VwV2xvMFYyeWNLTXU3QXM?oc=5",
+      "published": "2026-12-12T06:42:04+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Massive blasts rip through Serbian explosives factory; ‘very many injured’",
+      "summary": "Massive blasts rip through Serbian explosives factory; ‘very many injured’ CNN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEM5QU00S0xPS0pCZFFiLW9GdGpqc3lPUXdNTzlyTjZ5Rlh5MzVIbWt5TEwyNEdJYmdqUUR3V0g4Q09ZQ1drNEZwU2xYRHRuLUFZMjl3V2RZWDdXdWJPdFRtRnNEY2dLTnNkQXFUVWNhME5UMFpHSXRMYWJjaDlOQ3NibEFETFRHbE5ic1hIN3ZodEdMblE?oc=5",
+      "published": "2026-12-12T06:41:15+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory",
+      "summary": "Hundreds injured and others killed after massive blasts rip through Serbian explosives factory CNN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
+      "published": "2026-12-12T06:41:15+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,72 +83,121 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-      "summary": "More inflation data, AI earnings next week as hopes of a year-end rally dim CNBC",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5",
-      "published": "2026-12-11T19:57:26+00:00",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "summary": "Europe is betting on homegrown energy startups to power its AI ambitions CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTNCTlprU2JLMXBRVklIQ2xRUzlyOG41aVF5SVpzQ3RzNnRxd3B0OVZ0QXhzYUdUNzhjRE9jUXkzYWRvblNPdFk4YjFYWU9xMmdrT3ZqMHp0eHhBUkNIdHUwQ3V6OHluM2w5QVBsY2wtX215a1BlTTFlZWxabHRJcHNR0gGHAUFVX3lxTFAwZXpRVlRXSVZTYmNoSTB1ZGl5NmtUNmM3cEoyaTNvMHVhdkszY1BHZlVOdGhiN094OFo4UGRsYXVqaHU2TmF0MHFuNGhLeWhwY1ZwVGRpVUpLUVVtWDh5VmdBTDJJRUVucFN0Qi1qdkVYUnl0cjdKa2RDRnE1RGZWSURSSkpNQQ?oc=5",
+      "published": "2026-12-12T06:00:01+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "Education Week",
+      "source_feed": "Education Week",
       "lane": "General",
-      "title": "Meta soars in a tough week for the market. What's going right there",
-      "summary": "Meta soars in a tough week for the market. What's going right there CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXlncXFTQ2RtdEZiX3BsR2g1c2xpNXRtQ0s3ZUp0ZGd3UHRvVlpiNmZpcUt5OGRxYnhQZXNyZ2lDckdzYm5Xc1NiZ01Sd0VwaTZvN0ozc0VLZGxxclBPeVFkUWtvTEUxMl9FLVZPdGpsOVd1Mm1JUEl4bWNDcEJSR29CRS1zWDlzVUk5TEVBVnV2dWRmZ3FaNVhpTUJBRUctLWRXcXllalJoUkoxNkJaREFVbEE0Wkk?oc=5",
-      "published": "2026-12-11T19:20:28+00:00",
+      "title": "Congress—Again—Delays Education Funding Decisions to Avert Shutdown",
+      "summary": "Congress—Again—Delays Education Funding Decisions to Avert Shutdown Education Week",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm4zVzhGTjRJdkdFOE1teW4xclNzby1WSW80ZUdhTC1DZmFldXdYTFEwczNCcVE2UV94aHRReDVzTWQ2RldHemI4Nkp6Z1FtdlVjbjRodTI2WE9ZbG5wN0lJWXB5WGoxRjJHNU80Q1FRRmozSkxaV0daRjRNNFZka3RWOVp2WmRiMmRhOUgxT2NydDlLdGJHWHlVc0M4bERiaVA4U3d1OWZFcGxOcUlTRnNneFE?oc=5",
+      "published": "2026-12-12T03:29:20+00:00",
       "beats": [
-        "Business"
+        "Politics",
+        "Schools"
       ]
     },
     {
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
-      "summary": "Sports romance is scoring big right now — and real-life teams are trying to cash in NPR",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95QTlWQUkxeW92bUxkVkl4Q3NXT0pWWUFkVkpMYkJ0cGhhOXdoOFRkeHpldkl1amVJZm9tQldqRXJQMDJ2bmswXzB4NzhBOWJJNzJ6V0daeThBeVBQNzBSUmFBdlhXZ25jcWhKVkFVU3J3dVE?oc=5",
-      "published": "2026-12-11T19:02:25+00:00",
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "summary": "For nine days, millions of Americans have been locked out of their retirement accounts NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVFoQ1Nmcjlic0ctdjZXVE03ZGNzazRiakdlYk5lQUdnbThFY3hKbjJsTm95c1BQa1dzRTBGRUJBeGxJLUdKUGh3cjktcmNYdmRweHRUQllkZzMzVEhranJGbUt2SUM3UXVCWjJwQTN6T2pmcUZNcUpyVk1JSDl3UGVfbnJZTVY1?oc=5",
+      "published": "2026-12-11T22:58:14+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "summary": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model CNBC",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-      "published": "2026-12-11T19:00:01+00:00",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "summary": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup NPR",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGExZGo1UVJUVThuOEUzVEJ5NnBoRGxSSWpuRlBoY0JDTlp1TjdwZFhlTC1XdGxVaFowX1RQNTh2bDlqZFZ6UFQtdlpPd2w2ZHEtRHAySVBfbS04VXltVlJKaTd1blUtWjh6VmxTNGpsTGxfNllwRndYSlJrWDluZmthYWFsTlhVRzFhTnVn?oc=5",
+      "published": "2026-12-11T22:05:31+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Exclusive: Architects are fleeing from Trump’s latest AI-fueled vision— the Lincoln promenade | CNN Politics",
-      "summary": "Exclusive: Architects are fleeing from Trump’s latest AI-fueled vision— the Lincoln promenade | CNN Politics CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUV2hjd0UwWmZhdHhYMkFfQ0dDU3gwUk00NnNWU2xKUDltTE5objJFeVpKdFdIOXVaTS1HNXQwcUFZaGVJLUtaV1FHUEF4ZXBSQXFVNHh5UkFHM2UtbDFPSk9ycjZLQ2VBZlBYdEJTejQtcXJR?oc=5",
-      "published": "2026-12-11T18:58:16+00:00",
+      "title": "A government hemp ban takes effect today. Here's what it means for THC products.",
+      "summary": "A government hemp ban takes effect today. Here's what it means for THC products. CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrdlhRMjFiQ2NkcXM3R2tsZXVjejVWaXNlcDVoZUsxUWxjM1paZkpZTGN0QlY0cUVJVEtBVEZjWnNyMjEycVhhTUN1TTRnaHpvaUthaXc2SkRyLUdlcTgtTmZ0WU45YllGMVFBdkwxWHBMSGJfTERiU3lB?oc=5",
+      "published": "2026-12-11T21:02:00+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "EdSource",
+      "source_feed": "EdSource",
       "lane": "General",
-      "title": "After months of conflict, CDC changes US measles death total",
-      "summary": "After months of conflict, CDC changes US measles death total CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNXhSdWxlcm1KWFdYMjdadGtpOGt5QWlFcnVIVkpLTXliVHplY2RiQ3NXc1VkekFjRnVlQ3gtY0IxQzJEWmFtYS1ncFlBMVI4QlRlenlVYl9oOFVXWC1WemZJX3FBM0U2TDVaeEJ3?oc=5",
-      "published": "2026-12-11T18:49:41+00:00",
+      "title": "Map: How many teachers in your California school district hold a clear credential?",
+      "summary": "Map: How many teachers in your California school district hold a clear credential? EdSource",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNXREV3d6eUVuVUhzS2hOdFlCdGJnbXo1TEZkTndaMnBFRkxVekRvbG1DRVI4TU5STFJmNERsT0ZsU1lCU2hMQzRqMU9PdDRHUlNzYlBjY2hMU2F6d3RDWWFXam1FSFBXN25v?oc=5",
+      "published": "2026-12-11T21:01:33+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "WATCH: A young Nico Greetham plays a closeted Catholic teen's crush in coming-of-age gem Dramarama",
+      "summary": "WATCH: A young Nico Greetham plays a closeted Catholic teen's crush in coming-of-age gem Dramarama Queerty",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOalAydkRYc1FQdkxLX0JlN0plUHlhYnRwOWJoMm5NNTFaMjFqMEFCdjlveDE3RFVOLUR1RHB4OEwtdXNCYmNtS2hNYjNaRHBPOG1RYS1QS1pWVS1mNW41Y0xZOUhHX0VoRWdZOHRkTXpBRlgwb3lEdU9EbHYxTlJWUnY3M1YwaV8xc3paNHlza0U4UW55OTBRYnJ2M1NPTmZTVV95alM1eTEydlRMUWJtY3NwSVZWZWkyd1ZuZFVpS3pQWUVBWk1kTF9B?oc=5",
+      "published": "2026-12-11T21:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+      "summary": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXhkRWRtTXRkb1h5NlVkcW5kSjlFZUpEb3oxTVFEN2dxYVktY3VmcFJxeWlubi1RRk5tcUpuT1BKZEN6MkhSTVF3VDgxVjFfR3E2dFFVS2kwSGY3Ym1lVmhfbDk2SHJsbExwT3lXenQ1TXlVUW9PVWNYWkxaMkg5VUlsWG8?oc=5",
+      "published": "2026-12-11T20:51:10+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Deadly shooting at Milwaukee Islamic center was \"targeted attack on Muslim community,\" police say; suspect dead",
+      "summary": "Deadly shooting at Milwaukee Islamic center was \"targeted attack on Muslim community,\" police say; suspect dead CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTYtbW5NZFMtRGJxNlJYb0lRcWVZS3ZWb2Z2bmNiamhlSXBlTTZ3TEIwQVhZbU41OFB0M21nYU1yd0tlWGdSZVkxWXpsT2hZeTJSeUgtZUExd0JpYUlsUDZVMHIwekRJb05yVVg3SUgyb3RSRThWNHJmWUhoSTk3aw?oc=5",
+      "published": "2026-12-11T20:20:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Did Mike Johnson’s phone leak really expose his Grindr account? An investigation.",
+      "summary": "Did Mike Johnson’s phone leak really expose his Grindr account? An investigation. Queerty",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVhzU2Mya0ZNajRpamFfeWFWbWpqQ0VLM1M3SnNFbU93alItSFUxOU1wZXpWdVo3Y0VtQzZJRDVyM3B6aUlBN09PZU5rMUxpUmJXMUtuZ1didEZ0WWloY3M5ZXh4OVlzWVdkNS1FNU95WFl0RlE0eFljU21oc2ljWWI3TEEwTUZkLV9XVVRhMF9YXzRMakdoRWlJWEg3OE5LdlhMS2FUazNuWFBkMjdoUTB3?oc=5",
+      "published": "2026-12-11T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -111,30 +208,6 @@
       "summary": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died The New York Times",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vZGlWTjRrNWkyaUktN2xiU3REenZUWHpnR2VMUWZNeVQ2RmVfc3NpdkJjWDk4Q3hsTERPMWkyaWhmbTBDSkZPcGNnRVlfOUE0YzFNcHJpR3c3cG0wN0N1YVkxcWRzZERacTlXbENMZzVCTDFF?oc=5",
       "published": "2026-12-11T18:27:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-      "summary": "Guggenheim Abu Dhabi opens, casting a light on global pop art NPR",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92ZnRKRlpTeTQ5TEhDRC02XzBvVV9pZml2V1RDR1ZOTlhTcmgwSThPSlY1aWhvNUdtV0NzUDU3UnR5WUdSSUdhekZyU3ZzSlRQNGVXYUN6V2prN0ZxRElwSVBlejI3WG5qLS1yaW5uclAwRG14M2hjVDBTdw?oc=5",
-      "published": "2026-12-11T18:26:52+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Arkansas man accused of murdering missing wife",
-      "summary": "Arkansas man accused of murdering missing wife NBC News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmhSQnpSeXc2dTFUNWZYd3FORlVRWnE0blFLc05GR1k3dDczUFRwNThXbE92OVdYRVdTaS1SY1VjMF9IV2MyV0RnMVRUYzhCNTdrY1ZLZDZNY3RzSmJNMGFhVVpOVENZajA0MkxRNHhNSm1RZUxFcmlZMGJ1WGNOcUZfTUZZdWtnYVVhbkhLMXZ2UGVEZGc?oc=5",
-      "published": "2026-12-11T17:41:51+00:00",
       "beats": [
         "Politics"
       ]
@@ -152,15 +225,15 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
+      "source": "EdSource",
+      "source_feed": "EdSource",
       "lane": "General",
-      "title": "Visitor discovers \"exceptionally rare\" Ice Age artifact at Utah national park",
-      "summary": "Visitor discovers \"exceptionally rare\" Ice Age artifact at Utah national park CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUZ4Y0lMeEhPYzBMeDJMZDVqWTBYeVpGZ0ZyZ3RTUXFWZzBnNWM3eDI1SXN6dHlTT1dwdkFVdUJyWjBCNkVXV3ZSc0VlSFRudmo5VU9DUjBHbVF0RGh6aGZCWGFVd3JSOG84aXdITmZHYzA2ZGh1RGdlcjFVS2F4cVFidnB5UXh1N0E?oc=5",
-      "published": "2026-12-11T16:43:00+00:00",
+      "title": "California schools still rely heavily on underprepared teachers despite $1.7B investment",
+      "summary": "California schools still rely heavily on underprepared teachers despite $1.7B investment EdSource",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzlMVGYtRkx5NUl2ZmNCbUF2V0Q5ajVjd2FvdUdTTHJmY0xrcDQzVmZPYUZCYVlQSXlfNzI1cjFCNUQtZU5OaEFhY1NfSnFaR19hRWxYclJhb21mZm5wbWZVV0RZVkFqME96amlfVHd4MVNEemNlUFNRc0pOTGIzNA?oc=5",
+      "published": "2026-12-11T17:05:44+00:00",
       "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
@@ -171,6 +244,18 @@
       "summary": "Luigi Mangione moved to special housing unit in federal lockup after being caught with flash drive, source says CBS News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWDlHMHhHcGdSWGdjWlNQaUxuaHBDUmVhUElWWlBXTlk0R2NsTXNSZG93NHgwaDZVUnpVc2poM2NkVTVrN3VkVUlvdE5jRFREY0VvZmVfN2NqSVhGYy0tMklKMVd1dmFzOFREUUlmdjZKcnhNbl92cjhlOWZyY3A0Ym9jLWJrb3oxdkthUGM3SVo1d3NY?oc=5",
       "published": "2026-12-11T16:38:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+      "summary": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORC0xX3MyUFgtaE9jX3ZIVi1ZNUtORnhSRHB0bWpOMnFlLWxMMDM2T1ZFd0pHeVZwLW1qVU55YVBmTUdzNnlhX1dObVFhTmtGRDBZa0dYWUtLLUZ4ZEVLeEdLclF0SVhWNzAzN29sejNyMk9fVDNvUkFSSDQxRkxOa2lUc2ZjeHhJcmljMjl1bzRTR0ZyZ3c?oc=5",
+      "published": "2026-12-11T16:22:36+00:00",
       "beats": [
         "Politics"
       ]
@@ -189,30 +274,6 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Josh Allen says he has \"vivid dreams\" of ending the Buffalo Bills' Super Bowl drought",
-      "summary": "Josh Allen says he has \"vivid dreams\" of ending the Buffalo Bills' Super Bowl drought CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGNUZVBUS3I2eWx6RkF2UHRPSTJsSHRoazBxdEF2aGpGMk5JVG85X19aLVJXYVhlOXZwUjNXZy10amxnRjZxaUNxWHZXVUJrc1lMcDFRNkdLbzRibmFBMVRzUkpMSlVtcHhqUWRDenY0azJqUkFma2tDZi1xZm1SQXREaHY0czQ?oc=5",
-      "published": "2026-12-11T15:40:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-      "summary": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81 NPR",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqM3NwaGNXZkhvZ2xFMThYaEJyc2lab18ycXJ4cUdVcHdwMXNxZnBXQUNHVG5ORnVJTWxxNjR3UnJMSEZ4bmI3UU53V1BaZWlNaTRZZVByajhUaVRDTUJzelRqdGxTdS13WGh6TmpiWnd5cVpZ?oc=5",
-      "published": "2026-12-11T11:39:40+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "K-12 Dive",
       "source_feed": "K-12 Dive",
       "lane": "General",
@@ -222,6 +283,18 @@
       "published": "2026-12-11T11:32:53+00:00",
       "beats": [
         "Schools"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump’s push to outsource veterans’ healthcare sends billions to private equity",
+      "summary": "Trump’s push to outsource veterans’ healthcare sends billions to private equity NBC News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONFMzVGFfbkN6YzN2M0xjWXNRc3JhR0FfempGcFJFaV9GeGJvV1hnUjlWVzJuQUxVTHM0NjVHUkI1MERrTDA3N3NHLW9CRHBOdUJrMkJfTjF6UTMweTF2aXN3NzJfd2RsOEpWX2I2cnRMZzFPWUNUYnNIakE4LWEyUHVITlFHV2JaeE1rOEduR1F6R1oyb2xMbTNGWU1BTmlvLWZoVHVDcnNpblVCSXRVY2RKLTdZRHA3cHpYano0ekpEQVczSDhB?oc=5",
+      "published": "2026-12-11T11:06:00+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -261,18 +334,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Federal Authorities Raid Headquarters of Shen Yun Dance Group",
-      "summary": "Federal Authorities Raid Headquarters of Shen Yun Dance Group The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUdMWEpJWnpSNGVqaXhGZW53R29hWHJzeWFJS3h3cENxTlYwTzFUMlBja3c4T1JCa3hUb0dfR3J2MTNFZlA0RVIzMjhOaFFKRjliMVJnWFJaaHB0amRzN0FRN3JYNnFndlZkeS05TkhROHZsdmRfTTVETXVMZVh4bk5WM0FaLVBzdlJsQw?oc=5",
-      "published": "2026-12-11T00:46:22+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "Education Week",
       "source_feed": "Education Week",
       "lane": "General",
@@ -298,6 +359,18 @@
       ]
     },
     {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Fox News made a guide to help parents avoid going 'no contact.' The irony is rich",
+      "summary": "Fox News made a guide to help parents avoid going 'no contact.' The irony is rich Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PNjU5b2pOTE55Q1l3SHlvenRpM0szbjVsMFlieGhoc1YyaER0endDYWdiSEpwQU13RFNTZFlLRmpQYmdxVmR0ZURtOTJaMHdTd1NjTFNyXy1HN3RNeEVXS1RreE9kUQ?oc=5",
+      "published": "2026-12-10T21:45:35+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
@@ -307,78 +380,6 @@
       "published": "2026-12-10T21:00:00+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "UPDATE: Former Northern California journalism teacher pleads no contest in child molestation case",
-      "summary": "UPDATE: Former Northern California journalism teacher pleads no contest in child molestation case EdSource",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0lJQnU2WjRJWk41THRiRzdmbmxwN3NTVkRLT1R4WmsxLVRlVDNuLUFJekJMYW85dkwxQTZzdW04S2FNVzB3VEtRSExIbmdUc3NWal9HU3Z2bFNuUHBqRWI0bzdvaXA3dHVvSDlnRTFlcG9Ocm9La0lsY3JYTU1fTDN6VHh2ems0dVVaeWtXaDFDYmZBdm5udXo1alB6ZGJ4Nk1IVDZ3?oc=5",
-      "published": "2026-12-10T19:17:51+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Dahveed on baring all for The Bay , the power of Pose & getting into Bad Bunny’s pants",
-      "summary": "Dahveed on baring all for The Bay , the power of Pose & getting into Bad Bunny’s pants Queerty",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2V6RnQ4Z1A5em5ld2lCOXFBSmZhYXp6LTNJMFZhQWMzTVRxNWxrNVFRWDdTcFdFODRHVnNGZjdGY2tuS1owblhoNVZsY3V5X0tXc3RRUEpCX1lSYmpyNlQ1QldsbzFwalJnTDNVeFIyeE5WQ2VLaTBMQUx2anlGSy1hWnBnUmIyb1pGRW1WdVB4SXQtN2w5SjFHNC0tUGtOSUNBelF5Z2RBbnJmNFhDWW1VeXhEZw?oc=5",
-      "published": "2026-12-10T17:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Lawmaker who defended cousin marriage wants Tennessee to legalize discrimination, ban Pride flags",
-      "summary": "Lawmaker who defended cousin marriage wants Tennessee to legalize discrimination, ban Pride flags Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LNFdoQ0FVVmhsaGJtWG5YUVkxRUp2cGpWX3FzaTRXTlZ1WW5EelV3eEphcmt1WnFBd3ROeVJweGgtZXpoMzMwT2k5bkxQYnhod01BZlk4dnhfbDM1UGVXZEc4aUpoV2djNERDTU1sWkRET0g2TXc?oc=5",
-      "published": "2026-12-10T16:08:01+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Cousin-marriage-supporting Republican wants to ban Pride Month & rainbow flags",
-      "summary": "Cousin-marriage-supporting Republican wants to ban Pride Month & rainbow flags LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZm1zM3VTcHdvbV9SMU02RGgxbkt6NHhVT0dtMW1jd0FjYzM4YzdjNkc1cnNvWHlqenlXLUxDeUZvSGI4R1JQQWVidDFGZ3dKUFdwT21RWXJvYy1kejF6WE5PV0dBYWdXZS11WHFBbkZBR21POGV6eU1KMl9vbDJZNkx1eTE5ZFo1YTN3VWlYWnhCalBCWUthanlrRlZmRXhlbFFscFAyX2k3U3J5aGMtcW9iQQ?oc=5",
-      "published": "2026-12-10T13:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "UPDATE: These prominent educators are advising Gov.-elect Xavier Becerra on TK-12 education issues",
-      "summary": "UPDATE: These prominent educators are advising Gov.-elect Xavier Becerra on TK-12 education issues EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGdwYnBDaU5HZ3BSdFR6dnJxazIyekNwUU5pM1U0ak8xeWxmRS1WX3E2QVJ2cmxHMEpXYkpvVTdadGlXMVJCVEdXTG1Kdm9JNWlHem9ER0laOGF2dlRnRm4xNjctMy1VdzJKWlppV0RUWmNsQkJWa29GX0dmVk9Jc3pxSC1zTFRva244Mjh6djluMV92eV9aMHJ5NFJBRkxfclZ4NmljQmg2V0VKTldLaWdYMDdmUFFsRmc?oc=5",
-      "published": "2026-12-10T04:42:40+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "These prominent educators are advising Gov.-elect Xavier Becerra on TK-12 education issues",
-      "summary": "These prominent educators are advising Gov.-elect Xavier Becerra on TK-12 education issues EdSource",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tdWZiYTR5dkNudllRSHRGZkU0am82a0l3c29SMXhzYmlNN2ItZXA4a1VZRTFubnJILVgzX0ZNQVYzNXdPN05IYmJLTDgyeVpSYmZUVGlnajVYN1VqcDNQNWRNeVZqbTM3TW1DNEU5NEVIYXNs0gF8QVVfeXFMTVQ1LVNZejhheHFBT2RUS0NQNlJ1ckJBX2NFd0hXZUczY2FlSlJXNzNzNVpoLW9LZW15WWNrbjJ1ZzBwUDFlNXh6VlZaVkhjZkRSRHhhR0NoMmlDOXE4WVg5eVg5WlVydFUxdjBscnkyZzhGNlZ0R29yUFNFbQ?oc=5",
-      "published": "2026-12-10T04:36:10+00:00",
-      "beats": [
-        "Schools"
       ]
     }
   ]
