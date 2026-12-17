@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:04:43.685396+00:00",
+  "updated_at": "2026-12-17T08:44:15.144015+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,13 +20,25 @@
   "errors": [],
   "stories": [
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
-      "summary": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet CNBC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkFmcEh3VU5sNmhKczB2VVNma0ROY1VkMHM4UTNzclo2WXlmU3V6eFFWYnhRQUNDVVdGZ1FkVnhBbXZkLUpGdjNBUmZ5WjdvdU9aYkdYOG05QTV0M3RlQXBjX0ttb2JLY3IyQ2lHWU9WZmQ1WEZKOTBsZ0lkczd6YWloQ2xtLXRtWF9OTk95MzZ1R0xiTzR4b2tqS0stWC0tenBvdmI2cTVRMjJITjJnRdIBtgFBVV95cUxQTHZQaWxwZkdrOW1NWDE2LVhBRG5ZN1hzWmN5RTRZTi0weXRsaTZjWUk3SmEzVnhwVnBveXJvOGR6ZEVZUjNkazZzTkQ2WWRjQVlDMjlOeG9LcDBRSDUyRzBndFNUNDhoZ2hEaGR5RTZZSTNudE5fWnlBOXIxZ3Z2bDFPMURXdVpMT3ZPWFBZQ3hHdWlsN0tCRk5Nc2dqeFE2blpKRTVCbUNWd2p5VTdHS212MDRQUQ?oc=5",
-      "published": "2026-12-17T00:27:00+00:00",
+      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "summary": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
+      "published": "2026-12-17T08:01:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics",
+      "summary": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVNhcTBpUG55SXpmem1ZaWgtSGZCQUZhV2VkNDRSRTVrOVdhS0Q2Z0lFWEV5eTJtY1NsaGpzUWh0V2JBUmN6dzNBUC1mN3dIWC1uYk5Ra09KbDBYTjJHREdhTm5wWWdEVW5OZndTMDVhWnBTd0todlQ4anZWZWc5NWtyZw?oc=5",
+      "published": "2026-12-17T06:00:23+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,22 +47,10 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "summary": "Senate passes bill banning Chinese automakers in U.S. through at least 2042 CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5",
-      "published": "2026-12-16T23:54:43+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-      "summary": "Thursday's big stock stories: What’s likely to move the market in the next trading session CNBC",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejdjbjJBTlhSQ1FwWGh5elAxaGctTzI1MGIwX2h6YkRtRXlzS052NkotY3c5d2hZRUowTkg5c25LQW9LYTNiVEFDQ1QwX2laN21OVEk2RUhwRFQ1MVBnVnFSNmtMT1RXeFgzNlNhaFRLYnd0VUJFYjZiTVpIdXg1YjItbDZfSnRxWkJaZnVBZFpleFhSTV91cW5wNDg?oc=5",
-      "published": "2026-12-16T23:45:38+00:00",
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "summary": "Wall Street is growing wary of AI debt. Here’s what it will still finance CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
+      "published": "2026-12-17T06:00:01+00:00",
       "beats": [
         "Business"
       ]
@@ -59,10 +59,70 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-      "summary": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHRSSER0VGlJU2pFX1ktTFJvWXNEcWV4VFRBR19nU29QYTVIRjRseE1sN1Flay1yNktsWFF6eFJHSGFIOHZ1WHhKV05GOTZOdVd3QlJQTkkzeWFXRkFrai1Qamh5TTV5NDFpLVRrSUhYeTBmMmtkcHhCSks0WGgzQlBWaTlURlNU?oc=5",
-      "published": "2026-12-16T22:52:15+00:00",
+      "title": "Trump vetoes second Epstein transparency bill",
+      "summary": "Trump vetoes second Epstein transparency bill NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
+      "published": "2026-12-17T05:26:09+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+      "summary": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5",
+      "published": "2026-12-17T03:47:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades",
+      "summary": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades CNN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlJWb2tndjAwRUN5M0xrNGQyQlQzeVV2d01zVzJRSUMyRGpHajQwalBLdFhiRFVsWEFQbXY5WlRKLW5Xcjc1dkcwLUhRSU1fanRxU1pVNEpSaTF1MjR0NTdNRk5fekVzUFV3MUpKNFlJWkg3SlVBS0dMcWRNOVIzbHVKSTdwODBCcTlUR0RjNjc?oc=5",
+      "published": "2026-12-17T03:29:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "summary": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VQmRKUlFwUGQxX2ZzanVxQkRPTWNvSmlheVhXOTRwU0pabkxEVmZTeUctZnh1NkdFeExtSUtKVFU5dHRIeFNLWjZFSVpJNFpZZ2RtdkZDc0hraEtocVRZOGRfVWZwSTFzd1YxelJYMUJEeVJM0gF6QVVfeXFMUDlyWjhORGYwUzV0X2dzTGY1SzIwSVd3amFBUWNYYjE3Y3htYkJlUzB1RG9aNk0xV0tRQmhYMUx4ejBzcTFxbGlWM0VYZUJkY1hxRVo3aXR1eHFhVENNeUpnU1RLX25xbGV3cEl0UGV0cW96azUzZU42aFE?oc=5",
+      "published": "2026-12-17T01:34:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "summary": "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
+      "published": "2026-12-17T01:22:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "summary": "A Trump order led to an English-only federal voter registration form and a lawsuit NPR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMy1VTGhtQWFXd3ZJQ2F1RW52dXpSZlFRRFphN0l3dzd3NXhLdllDTVdmTVp1cEM3a1ZkY0E5QmpINk45Q3ZBZU5xc3RxWHE5OXZqakVDdGl4NkhPV2h2bnpmU1BzY29rZ0p4VC1taXRiQ3NDMUNwMXF3cDVaR3RGM0RDMkh1eml0cEFKdGxiN2VBeXo5SS11bkRQVEZtQQ?oc=5",
+      "published": "2026-12-16T22:57:06+00:00",
       "beats": [
         "Politics"
       ]
@@ -77,42 +137,6 @@
       "published": "2026-12-16T22:01:42+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "summary": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict NPR",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlh0QWJrbkR5MDVLRWI1RGZ1a1hVN0NTV0hENkpkLUlpeEdweF9TTHo2VkVjaWphWjc1eExwMzlyVE1LZXpGT0xOdUJXczg3MVE2dElsYlhHVG5KdkxId3RxbEduOG11cnFGN2FZcWhRaDhZaDFaT1NoeDRicUROREUtaG80R3FrODhsOHVDZy1EaGtQ?oc=5",
-      "published": "2026-12-16T21:52:47+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-      "summary": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals CNN",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
-      "published": "2026-12-16T21:22:25+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-      "summary": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
-      "published": "2026-12-16T21:01:50+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -141,18 +165,6 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
-      "summary": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders CNN",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05OHg4WlN5NkZSNnRQV2lnRVhaZC1SaEV3QV9DNi1EUzVDMGk2RFRPMjVFMW1EQ0hCTUNPSTZKczZfZFp2dzJCeUpuTTVrY0NDZXVTUGhkYzEyZEstbUZIaW5tXy1VQThaUV9XeXh0SWpCRVhEVmkw?oc=5",
-      "published": "2026-12-16T19:26:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -174,18 +186,6 @@
       "published": "2026-12-16T18:32:56+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Four states sue to halt major tech companies from developing dangerous AI",
-      "summary": "Four states sue to halt major tech companies from developing dangerous AI NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcG56REN1RGN6czAyTjYwbFRpNklfWGJCYnBENDBkMU95SFZVVmxYUTNCRmVJYldUY0NMNXBjaUpGUXBReHFJa2dLU0RNbDlaUkVjX3NzcUhtclV4NGE4NTZqYkVSVzJVQmNwS3FDOXlRZFhoODhSb0lXeDgwdENuV1lkRm9lNzdSOU5CN2RQb2M1bnRqUkZBQW8xS0tXTF9iQXhLa0ZKYk5lZzJHYm5VWHowOWZKZw?oc=5",
-      "published": "2026-12-16T18:03:04+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -225,18 +225,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "How Georgia handled a coach’s online activity with minors: ‘This will never go public’ - The Athletic",
-      "summary": "How Georgia handled a coach’s online activity with minors: ‘This will never go public’ - The Athletic The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX0hlQnNoMm5FdFZzd1ZNWHI5dVY2bExFbWkyZ2c2d0d6YkxNUTJlaVBLRTJCZkdqdU1RUlJ6bHFfNmxIeGdzX3Bma3FldTc2X2VpdVVJWFd5WHR6TEMweWlsZ2JlajhMbFBfbFhJWjhQYjl6VWpfdk1aSnFRa01CRzFORURUU1hOU0VrdEtjb213RmE5cm94LU5FLTBnNGZt?oc=5",
-      "published": "2026-12-16T14:27:57+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "K-12 Dive",
       "source_feed": "K-12 Dive",
       "lane": "General",
@@ -247,18 +235,6 @@
       "beats": [
         "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "summary": "How Hackers Are Stealing Your Deepest Secrets The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
-      "published": "2026-12-16T14:15:31+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -281,6 +257,18 @@
       "summary": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings NBC News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTltbW5adjlSV2ZzVjFIYXRoMzFyMi1iY0tYRENPNno5ejJvbHhhOEVzN3l5U2NhQWVYWW1PSVJvc0Z6NDhDdy1Pb0puLUpoOUZUMWRCTkZrX1NudElnNGNDU3hoY1VObWx5LVREbjdRckxscTEwdnhYNjAtSnM2a3Fhb29pSENnY3lBRkpGTDQtYVFvTllDZWxrcEdnOTBiWmpTVGowa1hsMV9xc1c0YmplalNtUQ?oc=5",
       "published": "2026-12-16T10:37:30+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "How Hackers Are Stealing Your Deepest Secrets",
+      "summary": "How Hackers Are Stealing Your Deepest Secrets The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
+      "published": "2026-12-16T10:02:31+00:00",
       "beats": [
         "Politics"
       ]
@@ -326,12 +314,25 @@
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "FAA initiates ground stop at San Jose Mineta International Airport due to low ceilings",
-      "summary": "FAA initiates ground stop at San Jose Mineta International Airport due to low ceilings CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWZOeTUwVDBUbDlVMnJSZkFRTktFM3VjNXl0d1h6VndoU3djczhKUWdoUElNdlFMNVJIMWtlaEx0MmJNSHIxMzh5TVgyS1J1NEpmYmdXU3ZCcy1UR3VXOEdHMHN5SnE2UXFmSUt3VVdrcjNZRHlFcjU5VjRxYkFXWHJISWNEU1p6QUFEN2ZmNTBHSkFmMzlmdl8xb05Kdk1SYmVVa0QzLU1jVGFxRF9FVWNJWW1DTGhSMHdBY3JrRVZEYUFwemRPbA?oc=5",
-      "published": "2026-12-15T19:07:00+00:00",
+      "title": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say",
+      "summary": "Off-duty CBP officer feared for his and daughter's life before fatally shooting educator in San Francisco, police say CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWNEUTJ6NDQtaUVEN1NuT1RJckstRlpjZ1JTTmxhRkxwZlhUZmVQM0lSYVd3ZmFlMWQ0YTV5RDNGRWUwSjZEVHl1RkpXTDVHTGZVZVR6WkpQRTFIOWdyTEU1S3I5eV9MMmtEUVNTLVZNcU94NUhzaDVMMHoyMmYxR2pPRV8zV1FRcGVGN3htWnhvRjZyTXJpNWtLTl8zRzlTU0tVUDhROGpsTms?oc=5",
+      "published": "2026-12-15T19:26:00+00:00",
       "beats": [
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: LAUSD’s financial outlook worsens as union challenges planned cuts",
+      "summary": "UPDATE: LAUSD’s financial outlook worsens as union challenges planned cuts EdSource",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkdxRzlzVXpLalg2ZEFYSEwwM1JHUXVEenBzZl9wTXdoSGlJMnpXbHFGVnMwOTN0cGExYWY4ckpyckJ2NS1aQTBLOTVPQTE5aWktZk9CNF9Ia19ud21fVDNIMlhKcExlQmJJMTJZQ3BQUkdqeFNnSk1WNGw4M1dYQVNSampnNHpvTWExRlNrR3NncHdlSy14bnlB?oc=5",
+      "published": "2026-12-15T19:17:02+00:00",
+      "beats": [
+        "Business",
+        "Schools"
       ]
     },
     {
@@ -344,18 +345,6 @@
       "published": "2026-12-15T19:00:00+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Investigators reveal how a K-9 named Nala helped lead to an arrest in a cold case murder in South Carolina",
-      "summary": "Investigators reveal how a K-9 named Nala helped lead to an arrest in a cold case murder in South Carolina CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUXAzOWJlbkhENnN2d05fbEk1Q2h3NHkySE56cFRFbjh3TnRYb1VoNW9tN1ZWbWc2a1N5X3JtalJESEFKY1VTSi1yRm1hWFM2a21MdEpDNDg3VG5ZSlYzcjFoTU1lb01nZ1dVNmtMdXgydkNWRlNtMkdSbkxqZFlla1p2akk?oc=5",
-      "published": "2026-12-15T18:17:00+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -380,6 +369,18 @@
       "published": "2026-12-15T17:32:05+00:00",
       "beats": [
         "Schools"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
+      "summary": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’ NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE1mTWM3NEhXQ05kTWtTM0ZyMWlYcWtIQmd6XzRLcnIwaldORHYtRjlxY0g3WWd5MHpUSFBtNU5QOGp1MnFVLTBjaDBJOHRZVFVUckpqeWdkSnU5bW5sUFh6MG5qNmpDRFd2VkJ6eTE2VzMwRUdOY01QbHJGRlRKclI0al9ENWd2RmtwMFRpclh2Tkc5UE44N1FYeVkwb3I2LVJGMmFmc0k4Q0hWcmE2eHNwZUc1azdiRFpJ?oc=5",
+      "published": "2026-12-15T16:35:50+00:00",
+      "beats": [
+        "Politics"
       ]
     }
   ]
