@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:44:15.144015+00:00",
+  "updated_at": "2026-12-17T15:39:18.018681+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,97 +20,37 @@
   "errors": [],
   "stories": [
     {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "summary": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal NPR",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb29yTXNyOWJwY3VmNTBQQmNORVducDhNUVdxYnB1Z3hQT1BZMHp1bjhtY1hnVUtSNFZmY2l4UjlBZlpUUmJaVE5qQmlwRHBOcU1BWnl5TGZDaktvNzExQWt0eVJHUVk5aC01eXpiSDdqdnQ4QUZBTE1QMDVvbklwYTdMS242MDNXQzFYZERaYXk4U3RP?oc=5",
+      "published": "2026-12-17T14:23:52+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
+      "summary": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHhIYUoxYlJ2UmUzcmZIQ2M2eEhya25LSWdWRGZYNXc0Q2FIdkliYnpuekVIRjd5d2Z6b3ZCWmV4SkM2NlBXcGlXZ0ZRbjVvTlV4Q1BaMTdnOEtwS05GalFRU01jMGV1akFhbWVoWU9LRkJJXy1VQVlxY0cyTm92aUI2NHQ1SEJKeEZ4WGh3bm5UaWtoUnNHM2NneTVjRkFubDFpaXQ1aUdPRlJ0WlNDVUNZYUhLOXdIS2fSAb8BQVVfeXFMUHE1Z3lBNGlBRi1DYzFVQmJsUTdaSWpMWFpIdWJIWWJpVklNbVNNdW5ienh3Wm44Q0FFRy1qZTlrdndWVzNUeFUxVGdQSG96aE12VHk2YUg1ZlVxbGtCc3EtTzVKVXBvbURmSWhiTThvcDY2aThSRGVQWDYtWlhCcVJpUW9LSzBRcV9xM0Q4X0xldXZqRkJCcmJLMXhybUNyVERsUUk2Yjc1QXVkZXJRSnEzRVNRdlVFNTJoV2VnVDg?oc=5",
+      "published": "2026-12-17T12:48:02+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "summary": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
-      "published": "2026-12-17T08:01:54+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics",
-      "summary": "Trump vetoes new Epstein files bill, setting up override vote Thursday | CNN Politics CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVNhcTBpUG55SXpmem1ZaWgtSGZCQUZhV2VkNDRSRTVrOVdhS0Q2Z0lFWEV5eTJtY1NsaGpzUWh0V2JBUmN6dzNBUC1mN3dIWC1uYk5Ra09KbDBYTjJHREdhTm5wWWdEVW5OZndTMDVhWnBTd0todlQ4anZWZWc5NWtyZw?oc=5",
-      "published": "2026-12-17T06:00:23+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-      "summary": "Wall Street is growing wary of AI debt. Here’s what it will still finance CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
-      "published": "2026-12-17T06:00:01+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Trump vetoes second Epstein transparency bill",
-      "summary": "Trump vetoes second Epstein transparency bill NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
-      "published": "2026-12-17T05:26:09+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
-      "summary": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5",
-      "published": "2026-12-17T03:47:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades",
-      "summary": "Judge grills DOJ on why it’s just now trying to deport alleged terrorist who’s lived in Kentucky for nearly two decades CNN",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlJWb2tndjAwRUN5M0xrNGQyQlQzeVV2d01zVzJRSUMyRGpHajQwalBLdFhiRFVsWEFQbXY5WlRKLW5Xcjc1dkcwLUhRSU1fanRxU1pVNEpSaTF1MjR0NTdNRk5fekVzUFV3MUpKNFlJWkg3SlVBS0dMcWRNOVIzbHVKSTdwODBCcTlUR0RjNjc?oc=5",
-      "published": "2026-12-17T03:29:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "summary": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VQmRKUlFwUGQxX2ZzanVxQkRPTWNvSmlheVhXOTRwU0pabkxEVmZTeUctZnh1NkdFeExtSUtKVFU5dHRIeFNLWjZFSVpJNFpZZ2RtdkZDc0hraEtocVRZOGRfVWZwSTFzd1YxelJYMUJEeVJM0gF6QVVfeXFMUDlyWjhORGYwUzV0X2dzTGY1SzIwSVd3amFBUWNYYjE3Y3htYkJlUzB1RG9aNk0xV0tRQmhYMUx4ejBzcTFxbGlWM0VYZUJkY1hxRVo3aXR1eHFhVENNeUpnU1RLX25xbGV3cEl0UGV0cW96azUzZU42aFE?oc=5",
-      "published": "2026-12-17T01:34:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "summary": "Microsoft and Amazon join Trump's voluntary AI safety pact CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
-      "published": "2026-12-17T01:22:00+00:00",
+      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+      "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
+      "published": "2026-12-17T12:33:15+00:00",
       "beats": [
         "Politics"
       ]
@@ -119,10 +59,46 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "summary": "A Trump order led to an English-only federal voter registration form and a lawsuit NPR",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMy1VTGhtQWFXd3ZJQ2F1RW52dXpSZlFRRFphN0l3dzd3NXhLdllDTVdmTVp1cEM3a1ZkY0E5QmpINk45Q3ZBZU5xc3RxWHE5OXZqakVDdGl4NkhPV2h2bnpmU1BzY29rZ0p4VC1taXRiQ3NDMUNwMXF3cDVaR3RGM0RDMkh1eml0cEFKdGxiN2VBeXo5SS11bkRQVEZtQQ?oc=5",
-      "published": "2026-12-16T22:57:06+00:00",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "summary": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case NPR",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmhVUGd3ckVaNzAySm12bHpyejAtZUVyVmxxMkRyN0VOd3ZIcy1FaWlfRjAwZF9tQktWeHFQZWlDUkZHMWdPa0ptYUlBVVVHWXdsV3R3cUYyLVpyZU9HOWs2VlVDc3JkRG5JblNNWFhhRjNMVlk1aEZZaUxIdDFwTzZqcWpmQTF1ZzMzZWRHTzNVTXc0anBFZzJudDB4OG9xNkV0YVZERXplN0IwNTRBb0FlTUlPMU1ndlQ3NERvVV9jeFNDV1pieU5fTUg?oc=5",
+      "published": "2026-12-17T12:13:24+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+      "summary": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUVhcXJDZlNjeGJqZ09XLWE2dE5STkpJUk1KeWwxWDZnZlNTYVdxVkp4XzZheG1PLVducW9MQWxLSnBGTHpxZWlBU09yNUI1R3Z6QTBFeDBSMjVrc1c5OVJBc0dxbk03b0o2WmV2bF8zaEZRZWpRWS1KRkNielpZcGFjRDdpc2wtaF8xdVV5d3lMSnBVWjUteUxBVERqaVhvWVhSYtIBqgFBVV95cUxOaHF2a2k3Z2sxTGh4RWlaVk5NM0tnWk5KMDY2MmVYbUZxRHRDYlJNY0dsRklNMzV6SFQ2LUdVYmtGQ2RBWUlyS2E1NUlBd05kWmxsN01CclhaeWlvZ3BoR1FUUW40dVJKTEJyUWt5Z0t5NWhFMFFVcTN3Q3VoT2VpY1g5TWgtV2wxOWxVQWgycVNyVWtjZWpXLVlSS19vTlFJZlpQWFhiemgtZw?oc=5",
+      "published": "2026-12-17T11:48:39+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Europe slaps TikTok with record $2 billion fine over addictive design",
+      "summary": "Europe slaps TikTok with record $2 billion fine over addictive design CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVkJzUURUVF91bHBHOFlKcWtYM1U3Q200UldaNDA5dmlfWUdIMFFuUjhFSlVjcENnVHo0ZHVtVlVCSHNsdF9uYkxCM24wVkRvUEtZeExzcjVScGp1Snc1SDRYc1EwZTNEdnp2UkR2LXI5ajE1VE1RUklPYTkyY2s3NHhEbw?oc=5",
+      "published": "2026-12-17T11:36:45+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "summary": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWHZ4ZEktRTI5YjRSMURZYjdFcU9CWDZLUE92Sm5lZkdDUWNLQlRxZkpob3NKUXhqWVU0M1ZFOHZ1dGJGX1RVUHJXWWN6aGw0Zm9MSEZ0R3NIODdVdDZ6bGZLbkVJWVpuMmpURUZhbUlIZVZhZlhR0gF8QVVfeXFMTTZzOXpRZ3U4TTh6VW13UnZBOUVaLXZySnJlVGVRYzJwU2JJYjZEbXlvZ2MyYWJycHBjSnBjbU40WVBPZ3lENDhNNEtxdXlEd2JIUnQ2WlhSbGUwZ3Zld2Vud1laS3ZTbldPX19RckowR0h0eFFCMm8yNGNWXw?oc=5",
+      "published": "2026-12-17T11:18:03+00:00",
       "beats": [
         "Politics"
       ]
@@ -131,12 +107,60 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-      "summary": "Google says it will let schools turn off its AI features following a $1B settlement NPR",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGUxeFR1UmViVGl4cVVPZ3p3ZUJZLVJPX3BFelBkdFJLMWJjTk9mVFRydXdzODZQeEQya1pPVzluRkZpeU90TzZyRS14WmtMY3JwUW5RT0txTDVQSktYdXY3dkpPT2tIbWRQS3RKWmgySmVra2NUcXFNYk1xSlVFNng3QTNZUl90NXBSYUJoWlZHTEVrQ1hnUWhPMUc3NHNZRG96ZjZyMklBVE1wb1BFM21YcVZUME91UXBZS0dpYTJvb25TVFE?oc=5",
-      "published": "2026-12-16T22:01:42+00:00",
+      "title": "‘Walking soccer’ keeps athletes on the field into old age",
+      "summary": "‘Walking soccer’ keeps athletes on the field into old age NPR",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdTlXQktFaHBhSlEtQklnMDNWRl9oUEJ1Mnh2eGlXN3FpcWgyMDZ0Ym51a09qYTBXVlRDYWp4OGc2Vl9SOVRVS3p4VFZCLW5oWlFWRlc0NkxOU19OQ0ltaDJHcWVVN25OWVozRzRYb3ltR1V0MWVnTXhROHVMTU02YjJpelMtQTNSd0xRTktta1M4cGJlREszRVBJdWJmbHc?oc=5",
+      "published": "2026-12-17T10:06:00+00:00",
       "beats": [
-        "Schools"
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda",
+      "summary": "RNC chair boosted wealth while investing in companies benefiting from Trump’s agenda CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmdMRUNMOHEzZ0M5bHZDNTIwdVF6eF9laV9ISzdBc1dBRmdyZ1YtMXNzd0V4UmdfekVlOHVPT2k0c0NBc1hUck51d1VBN0JhdnVFZXpyUnBNaXlXTTdZelBoNjJPMXMxQUotMU5ZUVhzWVlEMjA5RUZsVG5CWnRxdkVB?oc=5",
+      "published": "2026-12-17T10:00:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Man’s headless body found on rural road in 1970 posed a mystery for decades. Now his 86-year-old widow faces a murder charge",
+      "summary": "Man’s headless body found on rural road in 1970 posed a mystery for decades. Now his 86-year-old widow faces a murder charge CNN",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fZGtScjBXTUp0bHZ1S3dzaDFjVU1Hem1idDZaVkQ4bVBLTEFYd3RkTzBtNG9Id1NFU0FxQ0lFRGNrNGcwOHNvX3gxbWYxaFdOcUtIMWFkcTdJOExwNUNrblJ6UQ?oc=5",
+      "published": "2026-12-17T09:00:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
+      "summary": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5",
+      "published": "2026-12-16T22:05:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too",
+      "summary": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
+      "published": "2026-12-16T20:59:34+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -183,7 +207,7 @@
       "title": "Google agrees to record $1 billion FTC settlement and allows schools to opt out of AI search",
       "summary": "Google agrees to record $1 billion FTC settlement and allows schools to opt out of AI search CBS News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFRXcXpKaHZNMzltcjZqeXhuQTViTzM4b0tIb0QtRnN1VXQtTDVGaWRyOHZwMTNIckFwZkFteEs4d0lMOExTMGtmbnhyakhtZlgybnRGUFZuRi1Hd2Zac3lfX0lNQ0dVcE1WTlowZm1TV05xUnctanJzdDdwZlkycTJhZXZVZ0pFaHZLaXh6aWZOc2E2SWVv?oc=5",
-      "published": "2026-12-16T18:32:56+00:00",
+      "published": "2026-12-16T18:32:00+00:00",
       "beats": [
         "Schools"
       ]
@@ -225,26 +249,26 @@
       ]
     },
     {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "Supreme Court turns away handful of education cases",
-      "summary": "Supreme Court turns away handful of education cases K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzdSbXh1bkZwc2kzdTlpdXloSnlYT1Bvc1pSY01iUnI5WF9heXV2dWF3NGx3QzBXWVRQRFpxMU1DemFJTHpRdXdhX2tIN1oyY1dEMm5SVUhzMG9iVDBhYTYxVGFtdWEzSEcwNHFXWjVDOVJkczEyaFZIZENYYlE2WGNmcWxBVk9lRDRBem5uekpGZw?oc=5",
-      "published": "2026-12-16T14:23:52+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Trump administration removes yet another discrimination protection for trans people",
+      "summary": "Trump administration removes yet another discrimination protection for trans people LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUp3RXVOazJyVl8weTZIczVIajZUdktvU0NJb2ladjduaGhCUXNMVllrdk5aNFVBa2dtUHJxRDJ0cU15clZZQl9YNWh0X0xLTmxvVWRDZVprV1pwZjMycG5ncEl1M0dYNmVYWjZKN2JoTGdEQ0hmTlA4ZkRuRTJNU3YzQWpHUHR0WkdVVHZIY2RBdmxrbEd5ZXhHZHV6VHMxYWQwM3ZJUXNPN1FqNUtfbVVybnM?oc=5",
+      "published": "2026-12-16T16:52:37+00:00",
       "beats": [
         "Politics",
-        "Schools"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "Gov. Mike DeWine signs Ohio’s public drag ban into law",
-      "summary": "Gov. Mike DeWine signs Ohio’s public drag ban into law Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40LXh1cy1saE1POEFXeTNOUWgwdEViVEJ5T1A0NFlMcnd3TlFLa2pyNVR3enVtNjFMbkFYdF93Uk5yNkdCX0xnRzRhVW9aS1hMTzF4VlUtN0o4UmY3QmxicUdRQVFqYTJZMmd4anQxNTVkRVBJelcySVBn?oc=5",
-      "published": "2026-12-16T11:41:05+00:00",
+      "title": "Trump signs executive order to ban trans rights supporters from getting visas to enter US",
+      "summary": "Trump signs executive order to ban trans rights supporters from getting visas to enter US LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTRrWFRLYmZZMWNKQmExOFk4M2hvVnlsUHBIb3owdDFydFNsbjJnYWNKU1d1dHZiSG5HaGwtbmhpMUdmYl84NVdTWm5qa1dmaVZOZ3NtYjAydjRPVTRoVURuTFIzODI4NzVvdEpZTWFQS1VWaDQ2Yko1UWVWLU15ZExFRU9vSVVpODNVcEVIUUVzRWxaQXpwT1AwbnFfTG9SVU5QS1ZIOEw2TWVWSGtZWUVXcExRcm95RGtLRg?oc=5",
+      "published": "2026-12-16T14:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -265,10 +289,10 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "summary": "How Hackers Are Stealing Your Deepest Secrets The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
-      "published": "2026-12-16T10:02:31+00:00",
+      "title": "The Inside Story of How AIPAC Lost Washington",
+      "summary": "The Inside Story of How AIPAC Lost Washington The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGRTeVZfN1oyLVItbDBodk9RT1l0by0zWWhuNExwa1FNaWctVEFxUTl4VjdtTlBmZE9lbkt5TnRnV0ljeVAwdjJkNXBxdVVhZjN0amlGZE5iZE5rTzE4OVF5X214blB6amtqVmE0MEM5MDNkX3o4WWlZQ21veF9FR2dtUlZBWVE?oc=5",
+      "published": "2026-12-16T10:02:43+00:00",
       "beats": [
         "Politics"
       ]
@@ -355,30 +379,6 @@
       "summary": "St. John's Hospital under investigation after allegations of experimenting on pregnant women in Queens CBS News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZWg2RWEtZnZwaWRRQ2YyWVZRRXhSMnVEQ2cySFI0bWFyOElXVy1hS0Vsa19PZjdyVTZHZGVqNEkyQUxoQkZOQWo5Xy1xVExjWFZDM1BwMmVxQXpVejNZNUtnQ3dDaHptUlItWlVWczJ6TFp0WkJNcGQwbWNoWkZjOFZsbHlNMHZoYWlGWkZZdzlmWmVFUDd4cE9ydHhGaWRGNlNheEVZRlNndWc?oc=5",
       "published": "2026-12-15T18:04:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "From UC to community colleges, student math preparation was under scrutiny in 2026",
-      "summary": "From UC to community colleges, student math preparation was under scrutiny in 2026 EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNVgzSUxabk9qcU5SQWZtOFBqbXh2NHNxb19SM1luZnBuRlNFbWtHWkQ5V3RRWEVPU3J3Sno3WnA2a0FiWGlCWXlFNF8tdTVHa2hRWHBMdVpoYWJYcGpNaU9qMGpmWGFZ0gFwQVVfeXFMTkJvVDk1ZkpJQmc4eEpVZnUxQ0J3UDJvRXZCTEtMdGZKeXRSUzNvTzZPNjdPejU0YWxJM1dXY1NUSUlwaWVYY2hic2FtLXNsRHZvbmU4V2U1Vm5NRVFJSEZuUlZxZXlhS0RJY1FpZ20zYw?oc=5",
-      "published": "2026-12-15T17:32:05+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’",
-      "summary": "DOJ argues if Trump’s arch isn’t built, the public is at risk of ‘harm and death’ NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE1mTWM3NEhXQ05kTWtTM0ZyMWlYcWtIQmd6XzRLcnIwaldORHYtRjlxY0g3WWd5MHpUSFBtNU5QOGp1MnFVLTBjaDBJOHRZVFVUckpqeWdkSnU5bW5sUFh6MG5qNmpDRFd2VkJ6eTE2VzMwRUdOY01QbHJGRlRKclI0al9ENWd2RmtwMFRpclh2Tkc5UE44N1FYeVkwb3I2LVJGMmFmc0k4Q0hWcmE2eHNwZUc1azdiRFpJ?oc=5",
-      "published": "2026-12-15T16:35:50+00:00",
       "beats": [
         "Politics"
       ]
