@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:43:46.816895+00:00",
+  "updated_at": "2026-12-18T16:38:07.399306+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,16 +17,30 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "Queerty: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "American marijuana is illegally invading Europe",
-      "summary": "American marijuana is illegally invading Europe CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2p1eGRMdmo1bHU4bnFrZ3lDbEllNHQxekpDM0Z1UWtIUWVUR1J3VEFoWTFHR1RSODFnYm5MY0tFZHRMbHFWNkFUZHlkTmF3S2pnTVphd081QUdaeFZWbmlObWM1LXBhV09QR3NmOHVYTEZQaVEyTUhDeE9UeTVPMHN2cHR3a1lC?oc=5",
-      "published": "2026-12-18T05:01:21+00:00",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "summary": "Google launches Gemini Helium AI model that can cut coding costs CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+      "published": "2026-12-18T16:00:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "summary": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM25aUGpRYkhYOU1PdUZSSkltZXVZUTEwZHBYTFE5TnR3S1hpY2lTMnItbXdKNGN0YWI5Rm5IRUNmNFRKNHoxOXlfMFRUd1NMeFBnNjNSaVZFM1dKc2F2Zk1EYVBHbjRqZktmMldJaWdTczJTa0oyNGJRbWhjUDg4VWJJTzlfZ0FwaEVF?oc=5",
+      "published": "2026-12-18T15:52:14+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,22 +49,10 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Trump’s authority in the GOP splinters as scandals consume his presidency",
-      "summary": "Trump’s authority in the GOP splinters as scandals consume his presidency CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVko3aVJySW5waXE2RFZhWXN5dWtnTGRvR04xOTR0ZUZFMmN0ZDJBRkE4NFd6c1Q5SDVpMXJkUkZFamdiYjJLNDNMNHMzTW53UDByTE10RDJPNVNuTmdaZnM5QkpJQnJkaHdhckNQMG45MW1GekJDY2JRcFdUUQ?oc=5",
-      "published": "2026-12-18T05:01:20+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
-      "summary": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday CNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEcVBWUnZVZlhndmtlUXZwWGU0TnY1S1NQSUM0Qlc0U05POWs0a1daZTFIUy1Ia0c3b1VOaXVKNG5KNWs2WVF2VVRNNFEwT2hSOU81bkJBdGVaakhtRVN2RWFya3RxWXE0c21IV280dy02M3M2MFBpYXc5dWdmR1k?oc=5",
-      "published": "2026-12-18T03:20:00+00:00",
+      "title": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation",
+      "summary": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation CNN",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQ2w0UFUtcEJTZlM3Um1tb25aTFVMaTZBdDVJb2NaXzUtZURsREdjYUhISEtxdzZEUEdtYjE4M0hlZTJKN0R5Q1RIUWRSUW1EaVNaanR3TklIc25hNFpFNlNTVXZRQWpVaTZnekQ2VDkwWk50eG54Vg?oc=5",
+      "published": "2026-12-18T15:28:51+00:00",
       "beats": [
         "Politics"
       ]
@@ -59,24 +61,84 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
-      "published": "2026-12-17T23:38:20+00:00",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
+      "published": "2026-12-18T14:32:22+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk",
+      "summary": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk NPR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFN3amV4ZmNnWVZjQjhZM0ctYjJ3ZUVrSGhwU0FMZU1LS2NheG9xYmFZOXhBTWwzNEFyZHB5YzFGOXVRUXFselV4VlllT1IwaU5QUjdtVXlZblFrMDcxVmtSQk9xMnQwaDFFOHVFQTV0ejIyLXBmcE5LaWl4YVVQNE1mcw?oc=5",
+      "published": "2026-12-18T14:15:36+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "summary": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy NPR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6QWRhX3VVTFl2TEdyVnZvUlVsUVk4Zl8wbVJ0M2g0OFFaNkRXVmpiQWdpMFJKM2ZBUjBMRVJUNGU5SGZjekVUN1lFZjJSOE50U2FSeDNFWVdVd0dQTmlmcUY5Z0ZvUlJobjQ2THZZSlZoMXlpX2M1emRoSGZmdw?oc=5",
+      "published": "2026-12-18T14:01:47+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+      "summary": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void CNN",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
+      "published": "2026-12-18T14:00:38+00:00",
+      "beats": [
+        "Schools"
       ]
     },
     {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "summary": "FDA approves Novo's next-generation obesity injection, Glemway CNBC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5",
-      "published": "2026-12-17T23:15:12+00:00",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "summary": "Nvidia is making AI cloud providers police their customers’ customers, documents show CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
+      "published": "2026-12-18T13:21:41+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Why was a second Epstein law needed, and what’s inside?",
+      "summary": "Why was a second Epstein law needed, and what’s inside? CNN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhUeEtaLXhWaG1wR3BDXzhPaDltU0w0d2FtVm5XRmVWVFNBRUdFVzA2cmdCMmgyWUktQTdzQ0xCQUc4NUhPSjNUUzM2d0RxVE9GRWxsSGJCc185VjR2NE40cUptLW10RHBzck5xZm9WYzQ4LTBKSnRNM0t1M1BsSDBR?oc=5",
+      "published": "2026-12-18T11:00:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members",
+      "summary": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members EdSource",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkRDa0hYQUxYTlZMNUVTdXBERDdNa2tCcFc2cmIzM0lSWnphS1ZvMl9BRlpUSENzTDgydEpQQnRSaU8wRm9xa3UtV2dpYlZBZGhfcDNzN2FxMUtoX29YeDhXYWlOYkFoVkNlWDZkdHJud3M2VkRKX2ljMktGVDNQWVh5QV9XODJEa192ZnJ5UVV2T3VQZW5TVmt6bGJYTmJ0U0ZzNDJpNzhvUzhQTU9z?oc=5",
+      "published": "2026-12-18T00:44:28+00:00",
+      "beats": [
+        "Schools"
       ]
     },
     {
@@ -104,49 +166,13 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-      "summary": "The EU fines TikTok $2 billion over its 'addictive' design NPR",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MDQ2Q0FIQ2Zja0hpZk9KNmQ3em9yRlg4UkZmMUFaU016SV9wTVVjQ3d2cGNIMjVBSWJNY1J2eUpfNlo1djRGZk54eGgxMWd5NFJNcGptUFVxRTRkYjVPR2NMVUhvcEJIYVE?oc=5",
-      "published": "2026-12-17T22:09:22+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-      "summary": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmZiaDhLbVJZZTk1ZXpWS0NMSlp4UGFxTmI1a3lDVm1LZWtoclVDTldVX1UzcXJ4YkdRdnduaVFWTlo4RkxBQkZ3RjZoV20zTmVPcmdVWmFHVDBzVEpWdXJ1YkF4blVIcFkxV1h0WkJFZENjRWpKMHc5NU4xZkl6bNIBhgFBVV95cUxOQ1JxRHJSNGFOckRSWE4zSGoxQW8za3ExVWtmSHRGS0lrRkFmVlktWjA2bllUcGpDNThuMWNDd0owRFc0VU9helB4UmVWTUEybzRVSVFCVFlaRGMtM3FpWlB6bHhYRjJMZHdHOURLRmZuMGpDQ2VnbWF2bkdEaERXcHNPb3hBUQ?oc=5",
-      "published": "2026-12-17T22:08:18+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
       "lane": "LGBTQ press",
-      "title": "A leaked internal report just delivered some very brutal news for Bari Weiss",
-      "summary": "A leaked internal report just delivered some very brutal news for Bari Weiss Queerty",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUppb2dJUzBBOTF5aFlCWGlFaW5XQlowd2xyalo0dlFxZTljUWdjbVhEMVY1eV9ZcEZHdW9fb3FsbVQxVG55NVdXUkJ2MEtObEtLNWVuZTN4di0xWTljbXhDQWtsQmUyYk1DUUJ1YTNNZXZ4aktvY1Z4S19Kb2ZRTnZDRzVlcDZMQ25CVlZaWFJzMWRxMF9QeEczWjBMTFo2SzhLWUc3YkVldjIyY1M0?oc=5",
-      "published": "2026-12-17T22:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof…",
-      "summary": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof… Queerty",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE9ad3F4elVlb2tmY0tmcHlJaFBmZUhwNXZkUC13eFBfZDIyWklVOTNhNWtNMU1OU2c3WnlRbF9CMFVrMXBaSFQwNlVyVk15WjJ4WFk3SVE1YUlHMzFaM3pjWjJsWXlhc09naEFwOHlHMG90eTY2c2tKTEx3ekV1eEJLZ3BSYU50am5DREkyYlc0dndZdVVSbDF0aw?oc=5",
-      "published": "2026-12-17T20:00:00+00:00",
+      "title": "Trump’s FBI investigated transgender woman for terrorism despite finding that her posts were protected speech",
+      "summary": "Trump’s FBI investigated transgender woman for terrorism despite finding that her posts were protected speech Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0FSQ3RJSnBhSVlRNC13c3M3cGZZMTQ0U2lzTEVjbzFwS0Y1R3czOU56cVk0bmlhNU5iYWIwRDVQQ3dJYi1jaFBaQTk2S0F0SlQ2N2RhS2owRmhKSXN0VGpJWGVoVmZoR0QtMEJwWEh2dTZuV1JCN2dWaUpnRm5tdkh6blI1dWc?oc=5",
+      "published": "2026-12-17T21:42:29+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -155,24 +181,12 @@
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
-      "title": "What does Ohio’s ban on ‘female nipples’ mean for people who’ve had top surgery?",
-      "summary": "What does Ohio’s ban on ‘female nipples’ mean for people who’ve had top surgery? Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YeDRpQnJsWkRIaV9RVTl6QjIyWko5LXFJallDbXVyajV3WURKR2d4Z3FVbTAzUUI1bXVYcVp1OERFbUQ1SFNpRjBraTlaeWVkRDVyVEFYTkpnbW1pTEFGV0pSMnN0MVpQbDdidFJXUHZvbFVIYlNURW1xWQ?oc=5",
-      "published": "2026-12-17T19:20:35+00:00",
+      "title": "Alabama AG argues public library shelves are ‘not for private expression’ in defense of transgender book ban",
+      "summary": "Alabama AG argues public library shelves are ‘not for private expression’ in defense of transgender book ban Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtYXFfWEJydWttM2VTWkhfNjFDeW1hdGVDWFZSWmtnQVlMVm9NUjFralpXZWIyMDU2SC1CZ0luaURETktFYlFqd016bVhEV1JQRnZmYzd5MmNHcHA2SjhmbzNoYkVIX3Q2N0plQ1VHaVdreW1rVTRWLWIwdw?oc=5",
+      "published": "2026-12-17T21:16:29+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
-      "summary": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5",
-      "published": "2026-12-17T19:04:18+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -213,15 +227,15 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Why is everyone taking ED meds all of a sudden",
-      "summary": "Why is everyone taking ED meds all of a sudden Queerty",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUhBQmd6SkJSNjZWSW9lQnZfWjI1YldxaV9KTFVhSmZRY2NIT1lHeDBCYzgxbXVEUmplaTlyWnJZaXlPS2prRjRwa0xwbHBLVXdySmRrQ0QzLWV6dTBubEtIazhPcmdRd0x4bkhoU05VUk40VkdKbFdiN3lJbUJVNDczeFEyT3M?oc=5",
-      "published": "2026-12-17T16:00:00+00:00",
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+      "summary": "Congress overrides Trump’s veto of the Epstein files enforcement bill NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGE0NlQyc1JweUFINXhZc0pDNGRJRnZkQVdDRzlZT2dXUVh6T0ZuUU90WWdQX2o1cHRycGhnZzV0a2g3dHFJNVNYZTFHNTNoOV9VRFMwXzRwb3U0bGQwcEltQWNodFZMOTJYeWhQZWMyeThjUDlnY1NLZFNQVG9qZEFXOC1PRFlzeTRTcV9waExfYlZ0NV80OFRJckRMSS10VUIxSC1aNUNZTTFoblk3TDM0U2wwcW8?oc=5",
+      "published": "2026-12-17T15:48:00+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
       ]
     },
     {
@@ -231,19 +245,7 @@
       "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
       "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
-      "published": "2026-12-17T15:48:55+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
-      "summary": "Congress overrides Trump’s veto of the Epstein files enforcement bill NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGE0NlQyc1JweUFINXhZc0pDNGRJRnZkQVdDRzlZT2dXUVh6T0ZuUU90WWdQX2o1cHRycGhnZzV0a2g3dHFJNVNYZTFHNTNoOV9VRFMwXzRwb3U0bGQwcEltQWNodFZMOTJYeWhQZWMyeThjUDlnY1NLZFNQVG9qZEFXOC1PRFlzeTRTcV9waExfYlZ0NV80OFRJckRMSS10VUIxSC1aNUNZTTFoblk3TDM0U2wwcW8?oc=5",
-      "published": "2026-12-17T15:48:00+00:00",
+      "published": "2026-12-17T11:08:21+00:00",
       "beats": [
         "Politics"
       ]
@@ -268,18 +270,6 @@
       "summary": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
       "published": "2026-12-17T10:00:35+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Is Cuba next? Trump ramps up pressure on Havana",
-      "summary": "Is Cuba next? Trump ramps up pressure on Havana NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWp4TFN1WE5fcDNqNUE5TXN0dHRsWWJrd25ENlhFQXJCX0dRZkZYNTlxdmhObDVZNWRGSGR2TzhPbE9jNVN3YjhLNGhaVC1KdVdmN2pYWjgzRWNsOTR1blRSWXhHb0JHdENyeHpucmEwS1FkWTQxc0FPLTJGYk5ZMWczVy1sOHVu?oc=5",
-      "published": "2026-12-17T09:21:11+00:00",
       "beats": [
         "Politics"
       ]
@@ -337,6 +327,18 @@
       "source": "K-12 Dive",
       "source_feed": "K-12 Dive",
       "lane": "General",
+      "title": "Book ‘tastings’ and library incentives help this teacher get students excited to read",
+      "summary": "Book ‘tastings’ and library incentives help this teacher get students excited to read K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWo0N2ZpZWs2NDdtbE5HX01US25MemdWNFZEYWgwRDhjeFVNbzJlZW85ZnMyWE9feHRwckRlQmc2bmUtV2xsOWpsdDFvZTVpY3pBNXJIVElVT3hBbnRJTzhydkd4V2xaeU9IQjh1ZXA4MkJpRllXY2JWRDdadUhQVll6eTI4aFRXdFhsWWQ2WkRmdnY2MUFyVXVWaVBTNS1FT01RbC1WaC1SUTQ3UHhv?oc=5",
+      "published": "2026-12-16T22:23:52+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
       "title": "Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC",
       "summary": "Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC K-12 Dive",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0VSdl9zcTQ4UlBxaUM2YjE4dDVPRDAxMEJTczFJTUdCTnJXQ05QTHltdlJsNUpyb1dCY3JqU2lpRzN1SDdrcjk2MVBKSmJIMXdtTlNSLU44TVItWGhSRm5kTThzTmsyVkZheDhrTTVzYktEQ251QUg5SnltTGRhcDFKMzVIX3JBZFdYcEYtUXZ5bk1qZjhkN1lXc0pzVEtsSFdzZ0R6WVJVaGdtd0E?oc=5",
@@ -358,18 +360,6 @@
       ]
     },
     {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too",
-      "summary": "Dutch prime minister Rob Jetten wants other gay couples to see they can be dads, too Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15UXJmWDJpSjY0ZV9ZbkFaQ3R4Vk81VzZDcHl1MzBhUHpScVBfQkVxUU5MYi13VzI3cHNFbHR6T3V4cDZBYThxLV8xbVVvUl85Y2FUdkhaV2E1SUJKNmtkRkVPNVlVQlFPLTVWZ21OWG5qd2M?oc=5",
-      "published": "2026-12-16T20:59:34+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "Education Week",
       "source_feed": "Education Week",
       "lane": "General",
@@ -379,6 +369,18 @@
       "published": "2026-12-16T19:58:41+00:00",
       "beats": [
         "Politics",
+        "Schools"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Superintendent of the Year: Mike Miles, Houston Independent School District",
+      "summary": "Superintendent of the Year: Mike Miles, Houston Independent School District K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV05XOW90eEcxS2Q2Nm1zN2toVnhHbEVQeGFWX1JYWUYyNzZ1Y1Q2bWxCbDlyNHpxb1d4M3ptSlZ1SndsMDFlOWVqS3FJR0FZVU96R1Bia3lLX2ZWN1N4VnFUNVIzajJEWUZjTUxhdWVSdGdHWDNTVFYzUFZ1eEV1Q2hHSkJoRUhJaERyZjA2cHJUbUkwWWhxS1FrSm03V0hYQzZaSGstRmFEX1psNUtR?oc=5",
+      "published": "2026-12-16T17:44:45+00:00",
+      "beats": [
         "Schools"
       ]
     }
