@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:38:07.399306+00:00",
+  "updated_at": "2026-12-18T20:57:11.863315+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,10 +17,80 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "Queerty: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+      "summary": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HaEZpai1ScVpJaGZobTE3SWJudDVYMTVVdlgyOFVoRk8ySnB4QmdXd1pUaUFNclZiQUt1VFJwcHEtZkNGSDJKWE1TckczWGU1MFVtVi1KVEhLdkJTY1U3a1Qyd215bFpPS1JpUVNESVhrM25SQzdKVQ?oc=5",
+      "published": "2026-12-18T20:03:32+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Deadly shooting by CBP officer blurs line between self-defense and lethal force",
+      "summary": "Deadly shooting by CBP officer blurs line between self-defense and lethal force NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUs0akwzbkpxWUhzaHFJc1Q4N25XaHVYZlZtQ2tiTmpGTGtUTUdRdVNSdXp6QnJ0UEVCX3dEMl9aLWE4MkFLMUEtejZJV0RGRlhvaEUxTElaZmRiZkF5dU1MdjZvMWZCYlBEMzl4MlMxb1FvSS1WYnZGNXVqbHRzckZMSEFtcF9fcW5WdUFvX3Vhb2pvYXBONmlVeUlRd21IQzFoRzVlNXJNQ1hYVGxoYUJR?oc=5",
+      "published": "2026-12-18T19:00:13+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo",
+      "summary": "Judge strikes down Trump policy to hold ICE detainees in Guantanamo CNN",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFNoSGJYOW9aZWg3dzFmMWhzNzFxWWNtMWt5cHA5U0U3NHpCMTc3SnRzZHNHcnZXUHg1bXpOYlNFcUtncHVud1JSdFVsZDczMGs3c3BNNGpHWE8zbFVTTWpqNFJMVGtueDRNeGt3dENwWUthWWROTGZmUTRNQTlKeUNvN1FjaEctcGxZV1ZFWGEyYWlLbjF2Uw?oc=5",
+      "published": "2026-12-18T18:16:08+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+      "published": "2026-12-18T17:49:08+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "summary": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHp0RXJ0U1JndGNQTXlOLVpMUGc3cy1lOW5EdGNfRHBaNGZCb0FhbFNQeU42NzFvSGtSLWxmRVZTc3FtN2FVUldES3JNSDhXMnVEWFNLRE9sWlYxNzFxYVp6M0JCTURvLUtVbkMwbXR3MjQ3V0hSRTl0WkFaS1FCTlFtVFd4MUE0MHFIcVRGblRsTVHSAZgBQVVfeXFMTndzOWI2WHJXNTBubUt2eE5vaE5uYmNmU3dJWUllbXc5YjE0MmptMDZ2Q3F3Yldxckg1OVlmdWhMMkxZU1B2Z1BLbVVmYzVxellUTWFoUDlNNEVzdDROV0hqeFFGbHN1VW5FbUNtRGJyczg3clNnWTF4SHU3dkVRVFJBd2h6Slp4anZrTzFfaEVlNEtqa2R4OWU?oc=5",
+      "published": "2026-12-18T17:34:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Trump keeps making the Epstein files personal — and making it worse",
+      "summary": "Trump keeps making the Epstein files personal — and making it worse CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkNycktUX0lCekpfQUxpRGFZaDh5NXdsS2tlYUR2VENIWlI0X29ka1FZV2VSbHZuS2E1RUxwZlNmQ0dOeHFHRF9YcXpSWGNrMmlrSE14QWNfODdBS1U3dDU0UURoSmVJNWZCbFd0WjlLdw?oc=5",
+      "published": "2026-12-18T16:55:44+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
     {
       "source": "CNBC",
       "source_feed": "CNBC",
@@ -37,10 +107,10 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "summary": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM25aUGpRYkhYOU1PdUZSSkltZXVZUTEwZHBYTFE5TnR3S1hpY2lTMnItbXdKNGN0YWI5Rm5IRUNmNFRKNHoxOXlfMFRUd1NMeFBnNjNSaVZFM1dKc2F2Zk1EYVBHbjRqZktmMldJaWdTczJTa0oyNGJRbWhjUDg4VWJJTzlfZ0FwaEVF?oc=5",
-      "published": "2026-12-18T15:52:14+00:00",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "summary": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts NPR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
+      "published": "2026-12-18T15:53:15+00:00",
       "beats": [
         "Politics"
       ]
@@ -49,22 +119,10 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation",
-      "summary": "House ethics panel refers GOP Rep. Cory Mills to Justice Department for criminal investigation CNN",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vQ2w0UFUtcEJTZlM3Um1tb25aTFVMaTZBdDVJb2NaXzUtZURsREdjYUhISEtxdzZEUEdtYjE4M0hlZTJKN0R5Q1RIUWRSUW1EaVNaanR3TklIc25hNFpFNlNTVXZRQWpVaTZnekQ2VDkwWk50eG54Vg?oc=5",
-      "published": "2026-12-18T15:28:51+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5",
-      "published": "2026-12-18T14:32:22+00:00",
+      "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+      "summary": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more CNN",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Xclllb3pfRWRlY0xKb01zRjVURlRNZ3RhczI4dFRCZ09kd0Z3QnR2eDFIbmVfYnp0MU9lb1UtT2tXaE14T0NvN3NKZENFTzNWZGlVcGJDV05fWTRYS1ZDWnQ3QWgzZmRUUHU0?oc=5",
+      "published": "2026-12-18T15:50:04+00:00",
       "beats": [
         "Politics"
       ]
@@ -73,10 +131,22 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk",
-      "summary": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk NPR",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFN3amV4ZmNnWVZjQjhZM0ctYjJ3ZUVrSGhwU0FMZU1LS2NheG9xYmFZOXhBTWwzNEFyZHB5YzFGOXVRUXFselV4VlllT1IwaU5QUjdtVXlZblFrMDcxVmtSQk9xMnQwaDFFOHVFQTV0ejIyLXBmcE5LaWl4YVVQNE1mcw?oc=5",
-      "published": "2026-12-18T14:15:36+00:00",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "summary": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump NPR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBqT0xlVU1INV9WMnlNN3ZGMDNSSmZTTlhYQl9FcEhGaEJ0NGJxSkVGWXpocDNHNEVEQ21objh3WFNBa0tJdTFVVHFFT1BHWHAxc2FkRWtvYmg3NjBYc3hiTDhTU2l2Z0lqUHgwc0h1WTZiazMwWF9RandJcjRXUFJnTno2S3BCYlBnV3BzSUJfUWFOOWhV?oc=5",
+      "published": "2026-12-18T15:26:52+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\"",
+      "summary": "16 migrants dead after boat sinks off Italian island: \"Small children lying lifeless on the beach\" CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzhiYXYwdVRXQUtLdU9TcE9zTzYzclFYeWZSN09FcElVVTY2MDNpTzBwbE03ZXBVU2phV2xMY0p3My11ZjJsck1QUU8wMGpJNFVPdUVNLUFLU01Qc3dEejdWeFF1dUg4NFhHVGlqMXhPdDhXZklHcjc1YUlTY2tIQlVR?oc=5",
+      "published": "2026-12-18T12:04:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -85,46 +155,10 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-      "summary": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy NPR",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6QWRhX3VVTFl2TEdyVnZvUlVsUVk4Zl8wbVJ0M2g0OFFaNkRXVmpiQWdpMFJKM2ZBUjBMRVJUNGU5SGZjekVUN1lFZjJSOE50U2FSeDNFWVdVd0dQTmlmcUY5Z0ZvUlJobjQ2THZZSlZoMXlpX2M1emRoSGZmdw?oc=5",
-      "published": "2026-12-18T14:01:47+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-      "summary": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void CNN",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-      "published": "2026-12-18T14:00:38+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-      "summary": "Nvidia is making AI cloud providers police their customers’ customers, documents show CNBC",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
-      "published": "2026-12-18T13:21:41+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Why was a second Epstein law needed, and what’s inside?",
-      "summary": "Why was a second Epstein law needed, and what’s inside? CNN",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhUeEtaLXhWaG1wR3BDXzhPaDltU0w0d2FtVm5XRmVWVFNBRUdFVzA2cmdCMmgyWUktQTdzQ0xCQUc4NUhPSjNUUzM2d0RxVE9GRWxsSGJCc185VjR2NE40cUptLW10RHBzck5xZm9WYzQ4LTBKSnRNM0t1M1BsSDBR?oc=5",
-      "published": "2026-12-18T11:00:20+00:00",
+      "title": "As Democrats prepare to govern Texas, the state's role in immigration enforcement could change",
+      "summary": "As Democrats prepare to govern Texas, the state's role in immigration enforcement could change NPR",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNEhVVC1XVExsYktQLS1DNzIxNmFPNjBWZUJhNkhfLUh1MEp1R1FrWGZlSkplNHJETmwzT0pIRFdfZHZsWnBLbmtiR19lY0xlbkxERHpDZzUtU2YtZ0tpdndZMlJJaUFHYnVrWDUwOFRCbG5pRnhSVXFEVk5XUVd1RUUwZzJ6RHdNYXd0NVlCUzV5VzNNWm0za2U5bjBOLW1aemVXZV9odzc0Zi1kdE0wWEdCNnJNTUlzTlNScWpnbHVLeExzaXAyUWFrbkV6eHBldmtV?oc=5",
+      "published": "2026-12-18T09:16:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -142,18 +176,6 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Netflix wins U.S. rights for 2030 and 2034 World Cup, FIFA confirms",
-      "summary": "Netflix wins U.S. rights for 2030 and 2034 World Cup, FIFA confirms NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFVVcG41b19kTFdoUlBOdDhuQzFYZVBRbmt1TmMtcXlqNURoR1ZEa0dycjdkNWpOZTVrZlgyUjA2MkJRdTl1aFpqWUoyQXI3WkpjYlJUOUEtb2JONkxOcmYydXo2R2o0MGFVMW1JVkJGSllaYmVMbHdiZlZ3MDcwOG9DZS16UGZ3WFltTHc0Z0E2cTAwcWxXamJOQ25PdUxXdWh0NExmSTdxZw?oc=5",
-      "published": "2026-12-17T22:17:38+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
@@ -163,6 +185,18 @@
       "published": "2026-12-17T22:11:00+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "A leaked internal report just delivered some very brutal news for Bari Weiss",
+      "summary": "A leaked internal report just delivered some very brutal news for Bari Weiss Queerty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUppb2dJUzBBOTF5aFlCWGlFaW5XQlowd2xyalo0dlFxZTljUWdjbVhEMVY1eV9ZcEZHdW9fb3FsbVQxVG55NVdXUkJ2MEtObEtLNWVuZTN4di0xWTljbXhDQWtsQmUyYk1DUUJ1YTNNZXZ4aktvY1Z4S19Kb2ZRTnZDRzVlcDZMQ25CVlZaWFJzMWRxMF9QeEczWjBMTFo2SzhLWUc3YkVldjIyY1M0?oc=5",
+      "published": "2026-12-17T22:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -190,6 +224,31 @@
       ]
     },
     {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "New Lawsuit Threatens Federal School Choice Just Before It Launches",
+      "summary": "New Lawsuit Threatens Federal School Choice Just Before It Launches Education Week",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUVwdU9FSDF4cDZPR3FlYVZtMFJMRmM2U2JSVExDQkd2X05waWU3REJCNU9vc1pKdTVSY2NNWDdhWnNvQUJadjhCcUVBWGdYV0ZqUEJyMG9hZnowU2xvUUVtYjNVYW5yRjV3R2h1Q1A0cThfNWhYUm05aTA3eHJlLXR4RC1HWnUybkdMVF9HZjZld3RQTWpvaVFpZnVwaXNMbkVxNHJaY2NVRjdtdmtRRExPWFY?oc=5",
+      "published": "2026-12-17T20:01:38+00:00",
+      "beats": [
+        "Politics",
+        "Schools"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof…",
+      "summary": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof… Queerty",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE9ad3F4elVlb2tmY0tmcHlJaFBmZUhwNXZkUC13eFBfZDIyWklVOTNhNWtNMU1OU2c3WnlRbF9CMFVrMXBaSFQwNlVyVk15WjJ4WFk3SVE1YUlHMzFaM3pjWjJsWXlhc09naEFwOHlHMG90eTY2c2tKTEx3ekV1eEJLZ3BSYU50am5DREkyYlc0dndZdVVSbDF0aw?oc=5",
+      "published": "2026-12-17T20:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
@@ -197,6 +256,18 @@
       "summary": "Congress passes bill to ban Chinese vehicles in U.S., heads to Trump CBS News",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHBZbHJjbE94R1dhNHJKaE9aY2hNUXloME9wU0RVNENsRTdVSjVaQUhSZVFTWWY3cHYtR0FwNEhjZHVvMUpkWEMzeVNpUk81dldCeDB0VVpGR0RKWXJDZHpVeER2ZGgyUHRDd29xS2h0d0xoeWdJOHU1eUdtc3IzMjVkVV91c0dNZlhjSlhn?oc=5",
       "published": "2026-12-17T18:42:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces",
+      "summary": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzVaUXJaVS1KTmh1cmRfUUVaWlhCZnk3SnczZEU3d0lRUExEOURxV19DMnJXb2E2NHdLMndYM2hEY2VUUGpTTGl0TDR2el9tZ0p0a3RHajZyakVUc2xEZEwxcVRiM29RWjItMWo3TTFLZGlROUF0c3NtQVRXNXIxRzAxb0phZnBubHc?oc=5",
+      "published": "2026-12-17T18:25:54+00:00",
       "beats": [
         "Politics"
       ]
@@ -215,15 +286,27 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "House votes to override Trump’s veto on Epstein files bill",
-      "summary": "House votes to override Trump’s veto on Epstein files bill NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeU00MmVzaE9tcWFRZ2dONnp3MGpXdlcydkhxbDR6Tk52aFFZZE5QSXFWNURjclhJTEdvTS1ub212LXJJSnhzMGlHMnJRZ01qNmw4M25VTDdKZjMtY3ZGaTZzX1JneHJNSFc3dVNrYklfNEhBaEZ3aVExQ2x0bzhFM2hrRVcyalBhS0lHX3EteDQ3T1JaZGxUQS1oeXVCY3NRMDhZ?oc=5",
-      "published": "2026-12-17T16:04:48+00:00",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "summary": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "published": "2026-12-17T17:17:26+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Why is everyone taking ED meds all of a sudden",
+      "summary": "Why is everyone taking ED meds all of a sudden Queerty",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUhBQmd6SkJSNjZWSW9lQnZfWjI1YldxaV9KTFVhSmZRY2NIT1lHeDBCYzgxbXVEUmplaTlyWnJZaXlPS2prRjRwa0xwbHBLVXdySmRrQ0QzLWV6dTBubEtIazhPcmdRd0x4bkhoU05VUk40VkdKbFdiN3lJbUJVNDczeFEyT3M?oc=5",
+      "published": "2026-12-17T16:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -246,30 +329,6 @@
       "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
       "published": "2026-12-17T11:08:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?",
-      "summary": "Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job? The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZE16XzEzekFYcmZMbmR6STh0NVBjdkUwVmxsdG9QWERMSGl2NWFWeHZEVFU5RF9OOTUzbjl1T2tiSGxTLXNpWDI5ck5jX0VFZjFJcXJMRXlXQ0tEVmFSeGxXNGhfWF9NN1k3TXV0ZG5Kbm9JY3Z6OU5ZdjhLQWNKYlpNUQ?oc=5",
-      "published": "2026-12-17T10:01:23+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "summary": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-      "published": "2026-12-17T10:00:35+00:00",
       "beats": [
         "Politics"
       ]
@@ -319,67 +378,6 @@
       "summary": "Schools Win: Google Lets Districts Disable AI Without Losing Search Education Week",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnVDUjdIVWZNTWxkV2Z1Q3FHelFEOFJkdGt2S0NDeGhfSTNkTlQ5U3VXN3h4dXpHNlhwNFEtYk05XzZaRTdqNkpjYTlObmltbDg3aEpKQzZLNTZpTlcxWHVfVkpuT3NIVkFmdE5rVVNNVThfdHhHR3JXOWp3WjRQTzlzMFhFa1JMSVFwcGtiRG5XME5wUUR3Vzd1TTVqUkRtaEQ0bDZXR1I0a0hn?oc=5",
       "published": "2026-12-16T22:59:22+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "Book ‘tastings’ and library incentives help this teacher get students excited to read",
-      "summary": "Book ‘tastings’ and library incentives help this teacher get students excited to read K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYWo0N2ZpZWs2NDdtbE5HX01US25MemdWNFZEYWgwRDhjeFVNbzJlZW85ZnMyWE9feHRwckRlQmc2bmUtV2xsOWpsdDFvZTVpY3pBNXJIVElVT3hBbnRJTzhydkd4V2xaeU9IQjh1ZXA4MkJpRllXY2JWRDdadUhQVll6eTI4aFRXdFhsWWQ2WkRmdnY2MUFyVXVWaVBTNS1FT01RbC1WaC1SUTQ3UHhv?oc=5",
-      "published": "2026-12-16T22:23:52+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC",
-      "summary": "Schools, and parents, can turn off AI in Google Search under $1B settlement with FTC K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0VSdl9zcTQ4UlBxaUM2YjE4dDVPRDAxMEJTczFJTUdCTnJXQ05QTHltdlJsNUpyb1dCY3JqU2lpRzN1SDdrcjk2MVBKSmJIMXdtTlNSLU44TVItWGhSRm5kTThzTmsyVkZheDhrTTVzYktEQ251QUg5SnltTGRhcDFKMzVIX3JBZFdYcEYtUXZ5bk1qZjhkN1lXc0pzVEtsSFdzZ0R6WVJVaGdtd0E?oc=5",
-      "published": "2026-12-16T22:23:52+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China",
-      "summary": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFpxYU01cUVfTTNQRTJYR2RzS19JNVFnbWNXREc5MUh1bkV1VS1lMUJWeXlsTE12eHdqSkFMZ3hpc2RLLVlwby1YYXAzRURIMDZIMEdIdXphWTd4X1RwQWZpY2wtNGVab2k0d1FocTBXZV9KemFDZzY1dTMydmNkZzRJcUNfdHpZVFV2VzBzTG95SjFncjZpZ1d3?oc=5",
-      "published": "2026-12-16T22:05:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "New Bipartisan Bill in Congress Targets Student Screen Time on School-Issued Devices",
-      "summary": "New Bipartisan Bill in Congress Targets Student Screen Time on School-Issued Devices Education Week",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYndsZ3NUYVZrc3p1Z3pESGdFdEdlVk9zZm1pWnM0X1dSVGxJLW9EbjhMWkgzdnN5dkg2VzFvMHhjcm1sZFZEUEZkWnVHZU1GcURiNGF2ako5S0d0YlJ5NFBFQ2RYYkVSTzl1d3UtVVRuZVdPb3NHZkdWaVNvR05Ocmw5Tmx3aDhMWEl6QWJQRHhFUm56bEFqeUxlcXJzVllZTXF1VWNCRjRKX0RZY1N4QVgxU0hORzd5S3FEb1JxazEyQVlw?oc=5",
-      "published": "2026-12-16T19:58:41+00:00",
-      "beats": [
-        "Politics",
-        "Schools"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "Superintendent of the Year: Mike Miles, Houston Independent School District",
-      "summary": "Superintendent of the Year: Mike Miles, Houston Independent School District K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV05XOW90eEcxS2Q2Nm1zN2toVnhHbEVQeGFWX1JYWUYyNzZ1Y1Q2bWxCbDlyNHpxb1d4M3ptSlZ1SndsMDFlOWVqS3FJR0FZVU96R1Bia3lLX2ZWN1N4VnFUNVIzajJEWUZjTUxhdWVSdGdHWDNTVFYzUFZ1eEV1Q2hHSkJoRUhJaERyZjA2cHJUbUkwWWhxS1FrSm03V0hYQzZaSGstRmFEX1psNUtR?oc=5",
-      "published": "2026-12-16T17:44:45+00:00",
       "beats": [
         "Schools"
       ]
