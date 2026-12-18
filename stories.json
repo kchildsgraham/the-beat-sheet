@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:46:10.048201+00:00",
+  "updated_at": "2026-12-18T04:24:23.725783+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,11 +17,80 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "CNN: HTTP Error 429: Too Many Requests",
-    "LGBTQ Nation: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
+      "summary": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn?oc=5",
+      "published": "2026-12-18T03:57:17+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Justin Timberlake says he was abused as a child. Why his story matters",
+      "summary": "Justin Timberlake says he was abused as a child. Why his story matters CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU19SVmlEamV2Y0ZIdVRuaXhfbjJ6cGZGRnR4UkpEcUlySjhnZFNqelc5LUJSVl9CWUpJU0ZIVmZIQUpIbjg2UGZ2TUQydmJlZWhZX2t3VnVyR0JPSFpKMkVYUFRjRWUzU2JQNnpSdmQwdWlfcm9hNDVtQXhzRlgwV0Q4X09GelJ0?oc=5",
+      "published": "2026-12-18T02:03:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence",
+      "summary": "Elizabeth Holmes says she should be released from prison, alleges prosecutors concealed evidence CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON2RWSEN2RFRpeVowODhzYWhlMmRtX2cyVmJrMzVUelF0ajF4SVlDY3dJT19STGVrS3BXM2o3LU9od2JPYW5LQmJhTjA3TE5oa25hR3Z2aVd2YU9yU2p5SEFNbVAtWVFkbUpQQnowcFhQM0tfTmNMY3pjMnlDMUJ2UjZ3RDg?oc=5",
+      "published": "2026-12-18T01:51:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "summary": "Japan core inflation surges to highest in a year as markets brace for BOJ decision CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
+      "published": "2026-12-17T23:38:20+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "summary": "FDA approves Novo's next-generation obesity injection, Glemway CNBC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5",
+      "published": "2026-12-17T23:15:12+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "summary": "The EU fines TikTok $2 billion over its 'addictive' design NPR",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MDQ2Q0FIQ2Zja0hpZk9KNmQ3em9yRlg4UkZmMUFaU016SV9wTVVjQ3d2cGNIMjVBSWJNY1J2eUpfNlo1djRGZk54eGgxMWd5NFJNcGptUFVxRTRkYjVPR2NMVUhvcEJIYVE?oc=5",
+      "published": "2026-12-17T22:09:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
     {
       "source": "CNBC",
       "source_feed": "CNBC",
@@ -35,27 +104,51 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "summary": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S. CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2ZPUXc1b0o1ZVRqSEZaNjdGR2VJckt0Y3JIQm9IX1RmYXFnVGdHM1N1c1R1Zlh1b2R3bHRGSU0wa0FyM1JBYTcyUEszUHFpWERDY3UzYnlGQi1vc3pwMXFra2xsZTZWaWN5cmpjVjdSVWxERHVxOS04eXFIekFkUU55YWJJMVFpTjdpb21UZGtwS1RKaEszYUFxbHZnOFd1VzJGa1Bn0gGrAUFVX3lxTE8xcFV2blZsejdRbkd3Y2p3dXRYaTRhbU5ySzVnWk1YOTdmeER1ZzM3RUVxY0ktdUpRYXp4dmhBZzM4bWdEbFFqN0EwSHFyTHBrbF9KYW5EUHRwcWREaTh2Z0FEaWp4Z1N2UzlKLVJ1YllIWjhvR3U1WGVzdXY2VGx5UjlUNmUyaTJvZ0Rkckdyak4xVVFGOHlqRnJIR2ZWalRWRnJnM0J6Uy05Zw?oc=5",
-      "published": "2026-12-17T22:00:01+00:00",
+      "title": "Trump’s pick for top White House cybersecurity job amplified QAnon content",
+      "summary": "Trump’s pick for top White House cybersecurity job amplified QAnon content CNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbmNtUXZGV2o5X2ZYRkp5OTU1YUpLd3VPeTZ2RXVIUjRPYUlxdkJGTmhaNmVoVXlPTDRBZzlZVmxuLU01M3RFR3UwREs3cGJtYWd6X19uWnYzR1d5T0NpOHlQNnRMYlFtb2gxbzg3a0VyRnFwYkRZSjhSSDU3SVE?oc=5",
+      "published": "2026-12-17T22:00:21+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Micron beats on earnings as revenue more than quadruples",
-      "summary": "Micron beats on earnings as revenue more than quadruples CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
-      "published": "2026-12-17T21:06:58+00:00",
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "A leaked internal report just delivered some very brutal news for Bari Weiss",
+      "summary": "A leaked internal report just delivered some very brutal news for Bari Weiss Queerty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUppb2dJUzBBOTF5aFlCWGlFaW5XQlowd2xyalo0dlFxZTljUWdjbVhEMVY1eV9ZcEZHdW9fb3FsbVQxVG55NVdXUkJ2MEtObEtLNWVuZTN4di0xWTljbXhDQWtsQmUyYk1DUUJ1YTNNZXZ4aktvY1Z4S19Kb2ZRTnZDRzVlcDZMQ25CVlZaWFJzMWRxMF9QeEczWjBMTFo2SzhLWUc3YkVldjIyY1M0?oc=5",
+      "published": "2026-12-17T22:00:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Trump’s FBI investigated transgender woman for terrorism despite finding that her posts were protected speech",
+      "summary": "Trump’s FBI investigated transgender woman for terrorism despite finding that her posts were protected speech Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0FSQ3RJSnBhSVlRNC13c3M3cGZZMTQ0U2lzTEVjbzFwS0Y1R3czOU56cVk0bmlhNU5iYWIwRDVQQ3dJYi1jaFBaQTk2S0F0SlQ2N2RhS2owRmhKSXN0VGpJWGVoVmZoR0QtMEJwWEh2dTZuV1JCN2dWaUpnRm5tdkh6blI1dWc?oc=5",
+      "published": "2026-12-17T21:42:29+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof…",
+      "summary": "Can The Gilded Age turn you gay? Evidently, YES! And here’s proof… Queerty",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE9ad3F4elVlb2tmY0tmcHlJaFBmZUhwNXZkUC13eFBfZDIyWklVOTNhNWtNMU1OU2c3WnlRbF9CMFVrMXBaSFQwNlVyVk15WjJ4WFk3SVE1YUlHMzFaM3pjWjJsWXlhc09naEFwOHlHMG90eTY2c2tKTEx3ekV1eEJLZ3BSYU50am5DREkyYlc0dndZdVVSbDF0aw?oc=5",
+      "published": "2026-12-17T20:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -83,43 +176,6 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces",
-      "summary": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzVaUXJaVS1KTmh1cmRfUUVaWlhCZnk3SnczZEU3d0lRUExEOURxV19DMnJXb2E2NHdLMndYM2hEY2VUUGpTTGl0TDR2el9tZ0p0a3RHajZyakVUc2xEZEwxcVRiM29RWjItMWo3TTFLZGlROUF0c3NtQVRXNXIxRzAxb0phZnBubHc?oc=5",
-      "published": "2026-12-17T18:25:54+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "summary": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia NPR",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWoxaFU3RjM0dUxnM1ZZVUNuYkdYQk4teHlmeXN4cUpLRzl0RUNmSkhucU5ZbWRhRFd2WDNNWEZFLS1iVlVmUUEtakIzZmdzbnNXdjZIR09VYkRqdHc2R0hpSDF2TlpZMngtQ05WRDBPYnFkMTBYV2Q0bTFkSlRBN0hGWDJoNVhaOVBDT0Z3?oc=5",
-      "published": "2026-12-17T18:25:13+00:00",
-      "beats": [
-        "Politics",
-        "Business"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Immigration in Outright Decline, for First Time Since 1930s",
-      "summary": "Immigration in Outright Decline, for First Time Since 1930s The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54d2YwcEJRZzEta0lvNFhSbWtXNlNEalVubUtQQjBBRGlQZnl5a08zVmp0QjRscHZqQUhvOVR0eUVhVF9Wa2M0M05qUk9CQkZROVZFaXJoXzFHTW9VXzJOcDllbzZRMjQ2VTNFUy1iZ3g?oc=5",
-      "published": "2026-12-17T18:18:23+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -130,6 +186,18 @@
       "beats": [
         "Politics",
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "summary": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "published": "2026-12-17T17:17:26+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -157,15 +225,15 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "summary": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1FaRVd1aVhYd29NZGF3R3NqYTNDX2pndDR4NVlpSWxlcUdQQVE4Skg3LVBnLUFOTi1IVFRNOGJWMlhHYldzR3c3bExtYi1hb0hrenF3T2hqcmdqTVlYYXFEQ1lmZ0w4bTJfeDhDZ05CdWdudEZiVWpQTGFjdFBmR2VpRE4?oc=5",
-      "published": "2026-12-17T16:34:58+00:00",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "summary": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+      "published": "2026-12-17T16:08:00+00:00",
       "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
@@ -193,25 +261,37 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
-      "summary": "U.K. leader Andy Burnham announces plan to abolish House of Lords CBS News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJ2V0RlOXhIU0h1S3hGTmgwaERBN2dTUGd5NEVhTGlySERhdlRWNnpOLTN5OWVQbHhWbW5leGhuRHFSbEdZekw0YWVRRk1kdUE0WDhKRWdZTVFFWVR5b2tQeXBaWmR3T3VkQ2VLMWI1a3hWUFU4Vi1KLVhHa0ZadUVKODI0bTE1aEo5X09sMDVZYmpqcDdvM2k4RDJkSHM?oc=5",
-      "published": "2026-12-17T13:02:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
       "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
       "summary": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
-      "published": "2026-12-17T11:08:21+00:00",
+      "published": "2026-12-17T15:48:55+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Congress overrides Trump’s veto of the Epstein files enforcement bill",
+      "summary": "Congress overrides Trump’s veto of the Epstein files enforcement bill NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSGE0NlQyc1JweUFINXhZc0pDNGRJRnZkQVdDRzlZT2dXUVh6T0ZuUU90WWdQX2o1cHRycGhnZzV0a2g3dHFJNVNYZTFHNTNoOV9VRFMwXzRwb3U0bGQwcEltQWNodFZMOTJYeWhQZWMyeThjUDlnY1NLZFNQVG9qZEFXOC1PRFlzeTRTcV9waExfYlZ0NV80OFRJckRMSS10VUIxSC1aNUNZTTFoblk3TDM0U2wwcW8?oc=5",
+      "published": "2026-12-17T15:48:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
+      "summary": "Is Cuba next? Trump ramps up pressure on Havana NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWp4TFN1WE5fcDNqNUE5TXN0dHRsWWJrd25ENlhFQXJCX0dRZkZYNTlxdmhObDVZNWRGSGR2TzhPbE9jNVN3YjhLNGhaVC1KdVdmN2pYWjgzRWNsOTR1blRSWXhHb0JHdENyeHpucmEwS1FkWTQxc0FPLTJGYk5ZMWczVy1sOHVu?oc=5",
+      "published": "2026-12-17T09:21:11+00:00",
       "beats": [
         "Politics"
       ]
@@ -265,43 +345,6 @@
       ]
     },
     {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Sarah McBride is still living ‘rent free’ in Nancy Mace’s mind as Republican transphobe leaves Congress",
-      "summary": "Sarah McBride is still living ‘rent free’ in Nancy Mace’s mind as Republican transphobe leaves Congress Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0xYMW0wenhRZW5kRkhFU2ktMks0OHktMkxtVHQ5VHhpYXNZM1BtOHhyUHdKNnctNDlLWjlRSWNrQmp6U2k3NUthTFhNd0x5eWVfbkNkZnFhcmRPM1ZjUFB3NjRsVThqX3NlZEc0bkdiWWM5ckpwUXpqSDU2UVpDbHRn?oc=5",
-      "published": "2026-12-16T20:01:35+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "summary": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
-      "published": "2026-12-16T18:56:56+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Sarah McBride has the perfect response to Nancy Mace’s pathetic parting shot",
-      "summary": "Sarah McBride has the perfect response to Nancy Mace’s pathetic parting shot Queerty",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnBnbTFyMHVVQXA5UjZuQ0FEQXNuQ1Y1STdxZG9Ddi1VMDVoU25SNzhwRGRfc2xWR01CYm4xR19mTmJuTE9lay1UOEhZcUFBSEYybG1FeC1iWTZJWWxhNC1VZVBWdGFneUtvaVNZa2l6ZkxQZnJmWV9lVXhaY21vNFhEejhWRDgxRUhJMndKVndDSFNSTFZJbDZzX2NkZVVULWs1ZGl3dTZ2NWN1UkE?oc=5",
-      "published": "2026-12-16T18:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "K-12 Dive",
       "source_feed": "K-12 Dive",
       "lane": "General",
@@ -314,37 +357,13 @@
       ]
     },
     {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "hearing loss",
-      "summary": "hearing loss EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82bHB6ODkxam1VS1hhUDUxcjRfX3pDZ0lqS1U0MFZXdnVSbGQxWnpIa2pCTnpLdTV2YkdRS0Uzbm5oQ0dTYzF1VGt6TEZTT3BS?oc=5",
-      "published": "2026-12-16T12:10:07+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Transgender man speaks after LA County deputy sentenced for 2023 assault",
-      "summary": "Transgender man speaks after LA County deputy sentenced for 2023 assault CBS News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmFENjhPZHV5VUQxN2xDb1M1YUZMeURSeGJZWlFzWEdtZVNnMkxtNlZaUDBKQXpOa1VzUnNDeVhfNUt3UkRQNmdhcU1FN3VJdG1uQ29mRlVhb0hvTXkxWWszNlNNcjJBcF9TR3lyVDdMMjI5SlN4bS1hSFY4ak5CZzZhUnMteEEzNTAzRmpXQmJ0TVljajBFQ0ZxbVNfczVvd2FnRlV2LTVBYWc0eWYtWFdFZXZwdEIxbnZGRzBR?oc=5",
-      "published": "2026-12-16T02:37:05+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Supreme Court declines to intervene in court fight involving Washington state's transgender athlete policy",
-      "summary": "Supreme Court declines to intervene in court fight involving Washington state's transgender athlete policy CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjZpcnRLb1lIUU84QU1VVXdrZng0ZzRDRms3ajlOY2xuRHdWa3NIN0RWUHlJcXl6dFRPS3ZzTWZmbHNNeENEeTNRRjRkLXNBb0RpdXk4aHpibS1rdnZVdVkwQXhFWEhOU3N2Mm1FV2N0U2FzaER0Z1hBTGdwNkZTQnR5X3F2dWQ1Wm1ZcWllOWxPcnZHYU1kMWNweVhyTEJpR2c?oc=5",
-      "published": "2026-12-16T00:42:00+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Trump administration removes yet another discrimination protection for trans people",
+      "summary": "Trump administration removes yet another discrimination protection for trans people LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUp3RXVOazJyVl8weTZIczVIajZUdktvU0NJb2ladjduaGhCUXNMVllrdk5aNFVBa2dtUHJxRDJ0cU15clZZQl9YNWh0X0xLTmxvVWRDZVprV1pwZjMycG5ncEl1M0dYNmVYWjZKN2JoTGdEQ0hmTlA4ZkRuRTJNU3YzQWpHUHR0WkdVVHZIY2RBdmxrbEd5ZXhHZHV6VHMxYWQwM3ZJUXNPN1FqNUtfbVVybnM?oc=5",
+      "published": "2026-12-16T16:52:37+00:00",
       "beats": [
         "Politics",
         "LGBTQ+"
@@ -354,35 +373,10 @@
       "source": "EdSource",
       "source_feed": "EdSource",
       "lane": "General",
-      "title": "UPDATE: LAUSD’s financial outlook worsens as union challenges planned cuts",
-      "summary": "UPDATE: LAUSD’s financial outlook worsens as union challenges planned cuts EdSource",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkdxRzlzVXpLalg2ZEFYSEwwM1JHUXVEenBzZl9wTXdoSGlJMnpXbHFGVnMwOTN0cGExYWY4ckpyckJ2NS1aQTBLOTVPQTE5aWktZk9CNF9Ia19ud21fVDNIMlhKcExlQmJJMTJZQ3BQUkdqeFNnSk1WNGw4M1dYQVNSampnNHpvTWExRlNrR3NncHdlSy14bnlB?oc=5",
-      "published": "2026-12-15T19:17:02+00:00",
-      "beats": [
-        "Business",
-        "Schools"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "The Justin Timberlake backlash keeps coming & the gays have been ready for it",
-      "summary": "The Justin Timberlake backlash keeps coming & the gays have been ready for it Queerty",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHU5aDl3SElWMjVfUkxMLUZ5dmRMcHMzOGJydVFkU21ZZkIxU1BEYTMwbTk4bkZXVFI2c0NnMGVnUmZhaHU5cmR4ZV9ueVhaWVpVS2V3MDdob0xlVGJ1UFNYTG53M2h0MlpxWmJWVXAzaVMyQ2hMTHhpNVQxZVBqc2dBYXpJdnVWMnI2elFDU25HZE5nR2Y5MVdaS0h6eVRsNjZQZEV1Zl9TMnl4aEE?oc=5",
-      "published": "2026-12-15T19:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "From UC to community colleges, student math preparation was under scrutiny in 2026",
-      "summary": "From UC to community colleges, student math preparation was under scrutiny in 2026 EdSource",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNVgzSUxabk9qcU5SQWZtOFBqbXh2NHNxb19SM1luZnBuRlNFbWtHWkQ5V3RRWEVPU3J3Sno3WnA2a0FiWGlCWXlFNF8tdTVHa2hRWHBMdVpoYWJYcGpNaU9qMGpmWGFZ0gFwQVVfeXFMTkJvVDk1ZkpJQmc4eEpVZnUxQ0J3UDJvRXZCTEtMdGZKeXRSUzNvTzZPNjdPejU0YWxJM1dXY1NUSUlwaWVYY2hic2FtLXNsRHZvbmU4V2U1Vm5NRVFJSEZuUlZxZXlhS0RJY1FpZ20zYw?oc=5",
-      "published": "2026-12-15T17:32:05+00:00",
+      "title": "hearing loss",
+      "summary": "hearing loss EdSource",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82bHB6ODkxam1VS1hhUDUxcjRfX3pDZ0lqS1U0MFZXdnVSbGQxWnpIa2pCTnpLdTV2YkdRS0Uzbm5oQ0dTYzF1VGt6TEZTT3BS?oc=5",
+      "published": "2026-12-16T12:10:07+00:00",
       "beats": [
         "Schools"
       ]
