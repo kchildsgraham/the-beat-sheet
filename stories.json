@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:57:11.863315+00:00",
+  "updated_at": "2026-12-19T00:13:35.235536+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,25 +20,61 @@
   "errors": [],
   "stories": [
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
-      "summary": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HaEZpai1ScVpJaGZobTE3SWJudDVYMTVVdlgyOFVoRk8ySnB4QmdXd1pUaUFNclZiQUt1VFJwcHEtZkNGSDJKWE1TckczWGU1MFVtVi1KVEhLdkJTY1U3a1Qyd215bFpPS1JpUVNESVhrM25SQzdKVQ?oc=5",
-      "published": "2026-12-18T20:03:32+00:00",
+      "title": "Exclusive: Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes",
+      "summary": "Exclusive: Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes CNN",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnFxekZ6TGdhZUdtOE1rZnFadGktbGdMTmk5Rk5JbWFMc1dvR2gyeTFZcFdxRVdXUWZfSkNzN3lXQkxfaEkwZjlndkloMWU0NDR6WHdMOWJfTFZ1WXBDcGx3N243cWxLT3B6N1k0T3FoSzlmMjBGU2pVZWZSQnE2ajFRUGtRSnJWY1Rta1h3?oc=5",
+      "published": "2026-12-18T22:54:05+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "Deadly shooting by CBP officer blurs line between self-defense and lethal force",
-      "summary": "Deadly shooting by CBP officer blurs line between self-defense and lethal force NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUs0akwzbkpxWUhzaHFJc1Q4N25XaHVYZlZtQ2tiTmpGTGtUTUdRdVNSdXp6QnJ0UEVCX3dEMl9aLWE4MkFLMUEtejZJV0RGRlhvaEUxTElaZmRiZkF5dU1MdjZvMWZCYlBEMzl4MlMxb1FvSS1WYnZGNXVqbHRzckZMSEFtcF9fcW5WdUFvX3Vhb2pvYXBONmlVeUlRd21IQzFoRzVlNXJNQ1hYVGxoYUJR?oc=5",
-      "published": "2026-12-18T19:00:13+00:00",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
+      "published": "2026-12-18T21:24:04+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "‘We have to have justice’: Johnson defends decision to override Trump veto on Epstein files",
+      "summary": "‘We have to have justice’: Johnson defends decision to override Trump veto on Epstein files CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2ZRNkxSX3ZmNUt0MkRkcGg5SjZxWTBVWUF0ek1keFJScGQ1X1ZIZ2dtUm1mZVBYZm41NFhIbEl1MzlwWUl3Q2MzQTgtdV9BMVRQOFFxU1RqRG04aGdlamVMMi1iMDViNmtiSTNXTDQwT2dHNUVyOE5tZ0xmMmpnZHJwUQ?oc=5",
+      "published": "2026-12-18T21:05:56+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "summary": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
+      "published": "2026-12-18T19:58:58+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "summary": "Amazon signs deal with rival Zipline to boost drone deliveries CNBC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGNMbm5sb0JySEcxNEtKamtyY2c2Xy01b1c3akIzMF9EZ1RJZmdFRDNXM25wUjhHdHFSRjREWVp6Ni16RHp3U1lNYlY1RGptUlhZcDBGbXZvWTlRRzB5cG1ueW8xT0g3V2FySWM5WndqUXBKaTN0TUgzWUhQVHlWcU9IZFhGVEtpUGkySlVLbHFidDk3QXFwSUY5OWM1WkVR0gGmAUFVX3lxTE05SWN6NEt3cFJkenVPRGxCXzlTVk0tVno1XzVGZ2ItUkozZElTUEhGeURJZXYyMGZLMzNqZGdjeC1EeFNvQURuQmZwSl91MnVLVk1tQzkxWC13NjBSZ1RpZFVWeDlLTzg5ckd0Uk9Qdl94dDQ2dkc3YmhWNGxyb3lzYk5ORUVzUm81WDhnS3d1bGhyNGtfYXVTZnZDUE52RHRHTGhkR1E?oc=5",
+      "published": "2026-12-18T19:25:48+00:00",
       "beats": [
         "Politics"
       ]
@@ -56,51 +92,15 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "summary": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
-      "published": "2026-12-18T17:49:08+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach",
+      "summary": "Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KX2hoYmZyUlF3ajZhVFI1UnJWNHFYOWVfalV4S3BBSmRfYVJyTFFqU1JSSmhnbXQwOU1hYTFQVVJ6YUdPN3VEa3VSZnZBWW9hblNEZHc0dmRiTzQ2cFVYRHQyR3NYUEZxSVE2ejA4Z3o5X0k?oc=5",
+      "published": "2026-12-18T17:24:29+00:00",
       "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "summary": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend CNBC",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRHp0RXJ0U1JndGNQTXlOLVpMUGc3cy1lOW5EdGNfRHBaNGZCb0FhbFNQeU42NzFvSGtSLWxmRVZTc3FtN2FVUldES3JNSDhXMnVEWFNLRE9sWlYxNzFxYVp6M0JCTURvLUtVbkMwbXR3MjQ3V0hSRTl0WkFaS1FCTlFtVFd4MUE0MHFIcVRGblRsTVHSAZgBQVVfeXFMTndzOWI2WHJXNTBubUt2eE5vaE5uYmNmU3dJWUllbXc5YjE0MmptMDZ2Q3F3Yldxckg1OVlmdWhMMkxZU1B2Z1BLbVVmYzVxellUTWFoUDlNNEVzdDROV0hqeFFGbHN1VW5FbUNtRGJyczg3clNnWTF4SHU3dkVRVFJBd2h6Slp4anZrTzFfaEVlNEtqa2R4OWU?oc=5",
-      "published": "2026-12-18T17:34:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Trump keeps making the Epstein files personal — and making it worse",
-      "summary": "Trump keeps making the Epstein files personal — and making it worse CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0WkNycktUX0lCekpfQUxpRGFZaDh5NXdsS2tlYUR2VENIWlI0X29ka1FZV2VSbHZuS2E1RUxwZlNmQ0dOeHFHRF9YcXpSWGNrMmlrSE14QWNfODdBS1U3dDU0UURoSmVJNWZCbFd0WjlLdw?oc=5",
-      "published": "2026-12-18T16:55:44+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "summary": "Google launches Gemini Helium AI model that can cut coding costs CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "published": "2026-12-18T16:00:01+00:00",
-      "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -111,18 +111,6 @@
       "summary": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts NPR",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
       "published": "2026-12-18T15:53:15+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
-      "summary": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more CNN",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Xclllb3pfRWRlY0xKb01zRjVURlRNZ3RhczI4dFRCZ09kd0Z3QnR2eDFIbmVfYnp0MU9lb1UtT2tXaE14T0NvN3NKZENFTzNWZGlVcGJDV05fWTRYS1ZDWnQ3QWgzZmRUUHU0?oc=5",
-      "published": "2026-12-18T15:50:04+00:00",
       "beats": [
         "Politics"
       ]
@@ -167,12 +155,36 @@
       "source": "EdSource",
       "source_feed": "EdSource",
       "lane": "General",
+      "title": "11 new California laws parents and educators should know about in 2027",
+      "summary": "11 new California laws parents and educators should know about in 2027 EdSource",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seDRmNnVTbFhwMWloWjVXNEhfV3Znb09PRW5MZXpRcF9nM0JCSU1RNm56WDVZNFhfU3dmNGY0VmduVXAtbXpSWnJxOWowTm00c2kyd2k2SndyUzJQMW5udEhER2RodlltSFZvU9IBoAJBVV95cUxOUnZ5MnZKbFVxQ3F6Zl8yTWRuN1k0RFZUbmZmRzMwNkIycjJ3RU4zVlV5aWs3dloxblZMc0xHZDhCcDBfVnJLQ3RVMGl5ZVpzUHljaXc1TXhwTXRSUWtSZVZUcFRmYXVuUXd1WUR3TGRkRFdQQVZLTEJWaXdMT1AyejRfSkNwSFpqdDUzM1B5cFV3MWFoZzF6TzRPMGEzbHlqenRIUUZiWmZFUUE4eWp0b25zeTdsWnNCV011SURoYi1wQ3A4b2lmTml2MkljODBNSjE1clJqTXZJbzdYWTBMTnlVQlppc09vX1lJR0tMR3hHeTFhalhVYVBiMEFCY19oNzQyVThRUm4wamNLUjhJYmo2LWtzRDZHejctaFBnU0c?oc=5",
+      "published": "2026-12-18T08:26:52+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
       "title": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members",
       "summary": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members EdSource",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkRDa0hYQUxYTlZMNUVTdXBERDdNa2tCcFc2cmIzM0lSWnphS1ZvMl9BRlpUSENzTDgydEpQQnRSaU8wRm9xa3UtV2dpYlZBZGhfcDNzN2FxMUtoX29YeDhXYWlOYkFoVkNlWDZkdHJud3M2VkRKX2ljMktGVDNQWVh5QV9XODJEa192ZnJ5UVV2T3VQZW5TVmt6bGJYTmJ0U0ZzNDJpNzhvUzhQTU9z?oc=5",
       "published": "2026-12-18T00:44:28+00:00",
       "beats": [
         "Schools"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "The 2026 Faces Quiz: Do You Recognize These Notable People?",
+      "summary": "The 2026 Faces Quiz: Do You Recognize These Notable People? The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbzBpODRlUEJKZlgyOXFsTmlQNHV4OXpONjVGQnZOQXFUN09xcmEtRzVEZ2xGSzJVeE9XMm5nMl9pci05dlNNbXFYT3d5SUp0c2tVWHRUZktsV0gzNU1GdVNnU1ZCanFfVS1fcmd2SjNnOXd6NTdkemFXZmtVRkp2RUVn?oc=5",
+      "published": "2026-12-18T00:06:21+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -212,15 +224,27 @@
       ]
     },
     {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Alabama AG argues public library shelves are ‘not for private expression’ in defense of transgender book ban",
-      "summary": "Alabama AG argues public library shelves are ‘not for private expression’ in defense of transgender book ban Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtYXFfWEJydWttM2VTWkhfNjFDeW1hdGVDWFZSWmtnQVlMVm9NUjFralpXZWIyMDU2SC1CZ0luaURETktFYlFqd016bVhEV1JQRnZmYzd5MmNHcHA2SjhmbzNoYkVIX3Q2N0plQ1VHaVdreW1rVTRWLWIwdw?oc=5",
-      "published": "2026-12-17T21:16:29+00:00",
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
+      "summary": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlBibE9kTjFzMTdOS19xLTkwaThYZnI3V05FeXQ3ekJhX2RIdFQzQllNQnBneUFNTHAxMWRqMUMwaEEtNEhRUnZDdURPSWMyRnBrcXZlUEkxcTB5VHh1cFZzOXc5am1FM29Xd21pNDNrVTdJbV80ZHRhQ0hrWjNiV2dIZ1JNWlA0Y0tqMVF0Z1pKOS0wVFlEVEE4Mm1BQnVI?oc=5",
+      "published": "2026-12-17T21:37:52+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "summary": "Inside Google’s Decision to Roll Out A.I. for Kids The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG1KdDdLVE1wMVJrOHhZaEdJZXBSLS13Vmh6UlN1Y2lVOENSS2Faa01pb3ZrNnVRLS1WNmxTYTZHZm9zTkVPVkNCRkVLRlo4V1Jhb3Q2bXV2SjBFTWZyRWJWNGVZV3I3eG5WdHN5MUlrU0dXUmNscEZaWFZKMGNybg?oc=5",
+      "published": "2026-12-17T20:24:05+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -286,18 +310,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "summary": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-      "published": "2026-12-17T17:17:26+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
@@ -355,18 +367,6 @@
       "published": "2026-12-17T02:37:39+00:00",
       "beats": [
         "Business",
-        "Schools"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "Google to let schools turn off AI feature in search. ‘We’ve heard clearly from educators’",
-      "summary": "Google to let schools turn off AI feature in search. ‘We’ve heard clearly from educators’ EdSource",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jdnN4SkwwNWdQbDV2bG1aLVE1SW9yRS1iLUpkRTRiU0xrSkRSTUQ4eHdCLTFER1d2dFU1cDR4eWdrVklaQ0pPdEtXS18xeDE0b3pvX0prVnhUNXpSSHJFaDFXUFo1YkNJTDRkMlJqOEFNTDktVHfSAaoCQVVfeXFMUEdGSEN6MTZ0N0k5ZzNTUHlqVzVZRHVNUEk5N3ZMMVU2TlhLSXhYUmROZTdfSHJPUDZJODJINW5WdUQ2SndHaUdEZTluSndCTGRmNy00MXBQc1k1ck02UENvMFNGUkw1d2xESWFVVldqZFhpaU5ReVQ0NTlTUmFpOVFfdVZPdUNQNWJJSGNNeDlKOEYydjBJLUFJZnZYM05acndNdDNDbEF1VnB2alB4QUdNYTJuSHowbXlfaWhMQVN1Vm9LeE5GSExkaW1qZ3ZJcjg1OWVDSWN4YWx1Rjl5WmJXcUI2NXRMZEJUZTMzZk5OUkxoQlotVnZxLXdwOTE4WEFqR2JDZFpPak94dUNnRGZnOFJTY0NVNFAzLXpQVnl1WjFHcVJBZ3lGdw?oc=5",
-      "published": "2026-12-17T01:37:30+00:00",
-      "beats": [
         "Schools"
       ]
     },
