@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:28:30.050072+00:00",
+  "updated_at": "2026-12-20T22:42:44.664844+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,13 +20,85 @@
   "errors": [],
   "stories": [
     {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "summary": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMi1IYUxsQkJKQmZtZEgwbUZaakRzR3Z2UjMwdUJkYXZGWDB4ZFFQY2taWkVvczA5Zlg3NldnQ3dpSlJ5QkF3UHZHUWI0WUtEVVlXV0hkbXJKN0NnQi1Ma2xGUUdiQWpsYkt0eTNLNUJISEhUTXFjVnNVdHNOT3M1VnFUSjYzMFlhOVFxb01YNUU3Wkx0MFdiYg?oc=5",
+      "published": "2026-12-20T21:08:29+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-      "summary": "Senate approves chip export control bills amid Nvidia scandal, sends to House CNBC",
+      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "summary": "SpaceX aborts test flight of Starship, largest rocket ever flown CNBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTmdNeDIzYUhSRjVveHpkMEtrQXJzM2lKdXljek1pbHVSaW5OM0RjcVNiN1RNajBqM1I5UGd0MFFFOXQ5QzBMbGh4ZmtYZi1VOFI4clRKNTVjT3pSN051OG1wQ1FUVmJmQTB0c0dCNjFORWYtMlJkYTlJa1pReTTSAYQBQVVfeXFMUGRKVDNFUHI0cGtrSzd0b0FKWlRza2hxQ3dWRmhybFVpM3g0U0ctRTVkdWR1WnE0VUdIbGdublIyMEN6djhRYUxXdU5BWWh3U0RqOVJ6N2VBNFhRcU5PSExLSW5IUlRDNno4ZllmSFpZdmhIdzVvS0thRHNfSExwQjlUVUFp?oc=5",
+      "published": "2026-12-20T20:24:42+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic to block Claude from being used to pretrain new AI models CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+      "published": "2026-12-20T18:14:56+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "A storm sweeping the country could disrupt Christmas travel",
+      "summary": "A storm sweeping the country could disrupt Christmas travel CNN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
+      "published": "2026-12-20T18:01:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
+      "summary": "The Bad Plus says goodbye after 27 years, on the stage where it all began NPR",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzUkRia1NhS1pFcmsxbk14MUVDVzRRX2tjTWtBbE5XcXItYUMyNUpqbzJocUNnV2tNSGdXOEVtaUJWUnh6azU5eHJPUmdwZ2k3U0pSb0kxenhianZiOUpRZDZveWFBMTVGUzhvTnk4OTdJVXBjMktnNEF2dkg?oc=5",
+      "published": "2026-12-20T17:50:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House CNBC",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
       "published": "2026-12-20T17:39:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+      "summary": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49 The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNOGNua2ZWLUJQLWFNS2NQN2FvX0l2THhQajhXZXJ3RzM3ZWtMY0prcHI5VktaekpyYUFUeVZyVVJRak40OHNiQXVGazcxeDltak5zbzNwWm0wTmZSS29WWW9ISThVMnd3MkhhUkxjUDFNUGdM?oc=5",
+      "published": "2026-12-20T17:31:37+00:00",
       "beats": [
         "Politics"
       ]
@@ -59,8 +131,8 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
-      "summary": "Trying to reach a goal? Make a breakthrough this year with our newsletter NPR",
+      "title": "Struggling to restart an old habit? Sign up for Life Kit’s Guide to Trying Again",
+      "summary": "Struggling to restart an old habit? Sign up for Life Kit’s Guide to Trying Again NPR",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPelZ6WWxKNG1aUTdudzVVTlVkSG1QRk1MQnE4bWtpekkxSVRKU09IM3BWQ1FKSEFtTVNFWEh1NUdjdEUzQzhweXA0NmNVdzh3a3pSU1dXY2UxdjlUZ1dfdzFiaGE0Vm1ZYlRVQ3R0MDNtRmwyaW1OY25tWkpKTTc4WDU5R2R3Mkp6UnJTNVNCVmh5UQ?oc=5",
       "published": "2026-12-20T17:02:00+00:00",
       "beats": [
@@ -80,13 +152,13 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
-      "summary": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
-      "published": "2026-12-20T16:00:09+00:00",
+      "title": "Thomas Massie says Epstein bill is ‘checkmate’ moment for Trump admin: Full interview",
+      "summary": "Thomas Massie says Epstein bill is ‘checkmate’ moment for Trump admin: Full interview NBC News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMDBRajBxVDE1NmJiLXh3WVRfUDdsSFhvVVNyZG5QajE4eWpyVzZxTGNOTUZwTHJRNlhaeEhJRlF6RHJSRXBQcHRmaVl3OTdPMEFFRGkyMG1TV0s1Qkl1MHdSdC1NdXFWbFU3OGlWc0s5dlhKQ2dpb2pjNjVCc0tWdm9kNjBhaENFbzhqZUxNNnJZVk1Sa01Uak04UmRzYnM2bzBkc01PTTV5MmF1UmZGM3RIUktGeThMalFEM01kOV9UakJpQU9uMDRIUHZBSWFkQVJCZzY5dw?oc=5",
+      "published": "2026-12-20T15:47:11+00:00",
       "beats": [
         "Politics"
       ]
@@ -104,30 +176,6 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "summary": "Hezbollah supporters stream into Beirut for anti-government protest NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
-      "published": "2026-12-20T13:41:34+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "summary": "New Berkshire buys push its Delta stake above 10% CNBC",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzZpV0RLNDV4N3VyUFNMTXB6OE1zLVl0eWlaX1Fvb0NxR1J2YTM4ZzRDNkdXVmFtTmpMT3pVazl0V18yYzZsTlctQTIzNlRuWWFSUG0tWEF5NlUxM1cyeXFuN0VVbWx2alhGd0htUGZGb1BiLW4ybkhhRkxzT3NfcV9Sci1TOGQ0Y1RDNUczZ2luMElfd2ZZ0gGcAUFVX3lxTE9pYXc2ZXlsWHZCV2taeHAyRVg2X2hOTkpfQ29XdEtndlhoN2dDR3RzcDJMOHZRZkVTTjlkUVJRS0VCSTNud1BnUUh0cFVGY1kyWmxGWlZPUzVvemxnLXlORUZyUlJVWTEwMVdZMGVNcXFrOVNCM2FvMkZxUEUwcGZnUXJ4UWptcWM3TGxmRzYyRXhCUFJ6d1lPQkRjeg?oc=5",
-      "published": "2026-12-20T12:30:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
@@ -140,25 +188,13 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
-      "summary": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49 The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNOGNua2ZWLUJQLWFNS2NQN2FvX0l2THhQajhXZXJ3RzM3ZWtMY0prcHI5VktaekpyYUFUeVZyVVJRak40OHNiQXVGazcxeDltak5zbzNwWm0wTmZSS29WWW9ISThVMnd3MkhhUkxjUDFNUGdM?oc=5",
-      "published": "2026-12-20T10:00:50+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaW05NjhadWl4VXlXSk9hSF9HQUxNV2h1enZUU0tUWjFpT1BDVGM3TTVMTHNleHBaU0dObUk1VTRDNC1CbjlCX2RWd0dOOE1yQWRmZWJxSG9RNTlZZDlVWFllU3FkMm9iaEdrcENRcGI5Ql9MYk9FanZVZHZnd3dybE5TLThWTVpDTEpGNGw2V0JUaEFzbXVJR2RBejZnS0JmYklocU1B0gGrAUFVX3lxTFBtVnJXYzBGZ3QzM2dFMVV3bUg2Rk44TDYwMk8wczRWaklQOGk0VFF1Tkg5bHR3c2hfZHFGQ1RaRWhVeG9YWndzX2pLSXNrMERnNlNSdjJCbTFodkllWTVJdHhoZjUyYVN5Z0RWMTZyUE9aR0dQcnUxaEpQRWJqUi1XUUp1M21meFdfa0NzX1FFWi1OYzh2R1pHS1E1dkg2bXVhdnY1STBzaE1rUQ?oc=5",
-      "published": "2026-12-20T07:59:03+00:00",
+      "title": "Damaging winds, Arctic cold and snow could disrupt Christmas travel across Colorado",
+      "summary": "Damaging winds, Arctic cold and snow could disrupt Christmas travel across Colorado CBS News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0psOWE5aXNZT1l6WFl6T1BJRGlRd3ItZFJVeFJsYXFtb3Raa1k1ZHV5X2lkUzRjQWFuS0lPYWJmREl1SlRWQVV2UHpwXzFzNi1BQXB4VUJNbGNQUjVIU1hvQ0Z2Y1RSS0trSzYzWEs3MFk5Z0R3eGlzZmlvMUFWdzR4WlNNVVg0YXFZYm1UMkw4VEQ5NWJVSWM0MHBZelJLczNNT1c1bURUSVhqUFhZVm9TdDBiN0xUa1g4NW1R?oc=5",
+      "published": "2026-12-20T05:30:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -200,42 +236,6 @@
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-      "summary": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHhDejVUZ1dZR0hERkJ2THA5VjZaWERIajFKSXkybEVVeHotX3I0WG9LcUdscDVWSDNDX3FHMnpVV2tPYnVvT2VnZDJSeVYxQ1dRSkx2WDVxLTZRWGM0Q2dUOEJZQTZKWDdaT1Y4UkYyYmo0ZEwtTXljUVBMcVdtOGUzd2xQSHB3WmUzMjFiT2N6X1JCYmoyT0IwRjZiaGRoUDZtU2xsY1VPNVB1MFUyd0w5ZGxfUUNsQWNN?oc=5",
-      "published": "2026-12-19T14:29:11+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas",
-      "summary": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRFNDSC1kVE00TUlMWmFNbllpN2hxSC1Ba1phZ1RDbFlna0NoRHRXZGtBcmU1M2hXWWlUUzNpZnJEY1U2Q3FGTE9TWV9UU1hFWDAwZkJ2MURFYng3TlBZYUttYUVzS2ZJZ21UdTNJejZwMlpvNERBMQ?oc=5",
-      "published": "2026-12-19T12:00:20+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "From prominent Maryland family to decades in federal prison, the downfall of Luigi Mangione",
-      "summary": "From prominent Maryland family to decades in federal prison, the downfall of Luigi Mangione CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QdU9HNzVSTkdtYTBYQWFUZ3g1dEV4X09OaWx6aHd5ZVhRbjBDclR2a0NSaWstOUxQaXpQMm1kQW5WZUxUNERXUHhCcXU5MTlWZXVxQTBXMDdiTmNaOGpOQmwwYWxwQm1hVTlrSjV1RFNaMmNPeHFmT3dB?oc=5",
-      "published": "2026-12-19T01:19:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "Education Week",
       "source_feed": "Education Week",
       "lane": "General",
@@ -245,18 +245,6 @@
       "published": "2026-12-19T00:06:01+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Elizabeth Holmes seeks release, citing unearthed Theranos data",
-      "summary": "Elizabeth Holmes seeks release, citing unearthed Theranos data Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2S1ZZNTZYaWNYa0ZzQmhuSkhBWTdVNUlZaDAzNy1mendlR3JlQkI5RWJzc05qbFJDd2hwX0RqSWRTMnd0N29EMHY0akR1NEYzOHR2YWF1bnEtamZ2eWlvR2tUTW01QlJIeDZlRlNNYUZOcWNGbEtqMzhR?oc=5",
-      "published": "2026-12-18T23:58:06+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     },
     {
@@ -284,6 +272,18 @@
       ]
     },
     {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction (Opinion)",
+      "summary": "Career-Technical Ed. Has a Lot to Teach Us About Reading Instruction (Opinion) Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMkN3am1HeXY4YWF0SEhFdG44ckpTOXhXWV92UEpkRXBudkVFaGNiYUwyV19OMmhYVkRjSy1WZlI0LXNkSjZueWlCTTd4NHFMRUtiamxVQjJzRVV3cndHZDdTTkRwcGVXUDV0SG1zQUQ1RlN0aHZLcHE4OHEyQ3plbVZWWmRsUDRsNFJSZWh5cm1JWmFBUE8tMDM1eUQyUXNTOHpacGFucjlwR05LekE4cTlFNHpRN0xBRl85UF9HT1o5UQ?oc=5",
+      "published": "2026-12-18T20:23:08+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
@@ -291,6 +291,18 @@
       "summary": "Sarah McBride just triumphed over a spiteful Nancy Mace… again Queerty",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2VxTm0yWU9haEdpcGI4SmZLOWQxdURaUGlLcDB6U3Vsd05BOWJ1WHZQWmFMY2d6VWpESURhYmZranlneFl0UkMtMTdxQlVWNXF3Vm9sZVdDTXBDbi02aEo3RkdESjI1Q05RbkRhQXNLREFac3U2T0ZzRGFMZTNVbzZXa2ZGd2pQVnJ5QThUcHhfRS1uNktPdEVzWQ?oc=5",
       "published": "2026-12-18T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Caitlyn Jenner’s relationships reveal her rocky road to becoming a trans woman",
+      "summary": "Caitlyn Jenner’s relationships reveal her rocky road to becoming a trans woman LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSm9KajZxVnNfVG5HMFBZUzMxNFRGRklSSUNEOTlSNjFXZ0trS25HbzFDLTZuX2dGOWhwaC16Ynh1RUF2eDE1MW9qLS1lc1BFTXg2eVBnYXpjYTdvdnNGRk5BZDA1ZHIwcEFyWUFVTDc2SGFfUXFQeEFxTTB3MUNQakZ2X2otQWVhNVBSQlB0SGozSWFwcjFYdGRwVnR4RGdLc2ZDZDdsRlE4UHR3YTg5N1NuUUk?oc=5",
+      "published": "2026-12-18T18:29:55+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -320,6 +332,43 @@
       ]
     },
     {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Opinion: Mike Johnson exits as the worst House speaker in history",
+      "summary": "Opinion: Mike Johnson exits as the worst House speaker in history Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTlJ0YUNNTmprem93dkIzdWczSE9lV05ZNXRoRmdoVzhCTkQxZzBFbmQ5c0dFcnNja2dKZTNSamlfUmRzNUE4cDlueVZGUC1xQkF0VjZmWWVkVHZZMXBmY0taOW9MbDBqMkFaeWdqbjZUMnBP?oc=5",
+      "published": "2026-12-18T16:56:06+00:00",
+      "beats": [
+        "Politics",
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Rising GHB overdoses among queer men are going uncounted & unaddressed",
+      "summary": "Rising GHB overdoses among queer men are going uncounted & unaddressed Queerty",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaW9OLXZaUF9yZW82TndxVEJVU3M5dmljMGRzUHVYcl9Kb29uc2NvanhMbF9mX2JJNDVVaDBRYVU5VEFGQm9pcTNPb2xXOTdObktYMExSMHRuM01kMkoya2k4ZGFsTFhuTzlEMmNWU3BxRERkLVQyRVZFdGpsUV9ZeE1TZHdJZUJiNnk1TllMVWs3ejlWSTcwMmwtUQ?oc=5",
+      "published": "2026-12-18T16:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "\"Donald J Trump is a pedophile\": People are calling into CSPAN & calling Trump a pedophile",
+      "summary": "\"Donald J Trump is a pedophile\": People are calling into CSPAN & calling Trump a pedophile LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlEtR09SWFdSNEJBNVdQb1VyQWJ3VXZDRlV6ZU5fWU9iUER3RlFPcmhvLUViT1ZKRE9OX2JQS0dNVDJkRlZqMllhZ1JLYW1hT0hOSkpSYmw3VTcyRkVJN1REM2NfYlBVXzh3eXJYd1A3MEpyQmJ3azNZeF9BZEVlemxpUTNtZHYzQXg4bjBkdHlETzJDb1RQZGFGNk0xTnoxbUE?oc=5",
+      "published": "2026-12-18T15:55:38+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "K-12 Dive",
       "source_feed": "K-12 Dive",
       "lane": "General",
@@ -327,54 +376,6 @@
       "summary": "Moody’s issues negative outlook for districts, charters in 2027 K-12 Dive",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZU5ZeDUza0dKZFpVdGFlZVlwZ0JFQm1wTjA5NUNvdHJCU3R3T2JsMFdKa1RKczR0OEtRTHV3cTZXRnlIdXFhQVYxcVdKcm44MWZhYVIyOVpsOUtVMldnRWRNblYyUjhkTXgwOFhrUU9jeEpWdEFiOE54dC00MEdET2t1dHNLVHc?oc=5",
       "published": "2026-12-18T15:06:09+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "California's Central Coast hit by magnitude 3.9 earthquake before dawn",
-      "summary": "California's Central Coast hit by magnitude 3.9 earthquake before dawn CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmNzQmw0NlhLd19pUmVkWVlGOUl1Y2tRUlhrcGJjMXlBajZvQWFlOTRiOVlnQlZ2dU9TQVdmdXhWbXZicVY3LUFVYWxtLUhRU3lpam1IVlhnSWFjVXNYaUpNT0lfbWZJUUc4SHpoT1FuRWwtWUhZb3h2bWJuZFhZLVRUWFh4ajFlM2tzU1lVdXo?oc=5",
-      "published": "2026-12-18T14:59:15+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "BART reports 20-minute delays after unauthorized person enters Transbay Tube",
-      "summary": "BART reports 20-minute delays after unauthorized person enters Transbay Tube CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3AxV3h2WVl1YkxmNDZaaV9VQUpVaXBHdFBVbDdhUWFNZWVVbTMyMFVUZjVKMDVLSUtrWGF4SGJhR0MxM2hlNlMta3lIeVpYc0wyLTJZYnk0TTRiT2NLaUxHX2ZBOFpRRXIzTjhFOF9hUXZyRlJFcVhLWjNEbmlUd0xNRzFZV0RlMlh1Y1I1UmhoemZpQ2xJ?oc=5",
-      "published": "2026-12-18T14:49:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "How the CIA missed years of lies and fraud by a top official found with gold bars",
-      "summary": "How the CIA missed years of lies and fraud by a top official found with gold bars NBC News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3gzaWJQQms4ZGQ0Mlo5MHlxNjJ3WXQ0a20yWXBvX1MycUVPZ0R1Y0lia2p2NG5ZVUtjSWE0bnJIcHNGYXdQYmd6ZVd0UFRpdV9aekRvN2VKUFkxeU5WQ1lqRFlQVVFKcVdjSmlkNWVydmtTQkY1WjZUNU9sNkVTSEtRc05DOEJNU0Nrcm9VWXpoeFJ3VzJIc3k4RXRyZU11eUVxZg?oc=5",
-      "published": "2026-12-18T10:15:44+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "11 new California laws parents and educators should know about in 2027",
-      "summary": "11 new California laws parents and educators should know about in 2027 EdSource",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seDRmNnVTbFhwMWloWjVXNEhfV3Znb09PRW5MZXpRcF9nM0JCSU1RNm56WDVZNFhfU3dmNGY0VmduVXAtbXpSWnJxOWowTm00c2kyd2k2SndyUzJQMW5udEhER2RodlltSFZvU9IBwwNBVV95cUxQSHdUTHVLQk5kaVo0bnlmT0ZjcTR1ZTBJYkY0S1dKdEhZS1ZnTExpbVJob3RMNTBDaHNLVFVEWGx2NXlrQUZrSWxlVl9SYVp0OXhRXy01TnZtX1RDTmdpaGg3QldkdU4yLWtoa1RfX2c2QWZ5RHE1S2lfSURSQnRpblhLSms5R1MxeDVWa1c2b01haklEaWIwb3g5VXo4SzdESmZhV0pBa2piU0RMNUctZmE2UnppU3hmX29zbUhqUXZWMnM0RWxscFJvQU1kdGN6LWZRejJzNU8teGVfTEJpT3ZrYno5M0ZJLU9oWUlVVTlKMDNPRl9kY2pQYThQamwybXhLOGxXQTd6QjJJd3VqNjIzalI1OWZiTnFubTc5ckRlQWhObnZiMTJjQzBHQUVhdnVoaWtQdGg3c1NaZmpqTVFQTVFkREU1S29kaW5obHlSVGhWOXRhcnIyWkdxRV9nb2FaMnE2XzFxLWFDUmwzNHQzdEpLTG9MZi1KeGRqVHZMNUdDc1RtWmRqS055ME1VVWNlMHVwSVhCWlBFQTJoX2hyR0RyVGxjVGxVNW93akdGenVrV2NjcVUwSTkzSHN3NVJv?oc=5",
-      "published": "2026-12-18T08:26:52+00:00",
       "beats": [
         "Schools"
       ]
