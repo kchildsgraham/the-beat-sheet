@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T23:19:24.269213+00:00",
+  "updated_at": "2026-12-20T02:09:52.400919+00:00",
   "lookback_hours": 72,
-  "story_count": 0,
+  "story_count": 30,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,20 +17,368 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "The New York Times: HTTP Error 503: Service Unavailable",
-    "NPR: HTTP Error 503: Service Unavailable",
-    "NBC News: HTTP Error 503: Service Unavailable",
-    "CBS News: HTTP Error 503: Service Unavailable",
-    "CBS News LGBTQ: HTTP Error 503: Service Unavailable",
-    "CNBC: HTTP Error 503: Service Unavailable",
-    "CNN: HTTP Error 503: Service Unavailable",
-    "Education Week: HTTP Error 503: Service Unavailable",
-    "K-12 Dive: HTTP Error 503: Service Unavailable",
-    "EdSource: HTTP Error 503: Service Unavailable",
-    "LGBTQ Nation: HTTP Error 503: Service Unavailable",
-    "The Advocate: HTTP Error 503: Service Unavailable",
-    "Queerty: HTTP Error 503: Service Unavailable"
-  ],
-  "stories": []
+  "errors": [],
+  "stories": [
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "summary": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0ZBWXNkci1KUy16dTFELUxXRndzSWJsZlBrWnhIQ2ZTU0V0d0RSZEdYQjZHeU1XNTBxYXdoWnVaYk5MWFhVaWxJc2c3UjBlTmIyT3BiVkU0bzNOejdadV85VkhPVWZ6ZWdFS015S29RS1hMdE1BVG5NeUhOSjhCcG16Rl8?oc=5",
+      "published": "2026-12-20T00:38:41+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters",
+      "summary": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5",
+      "published": "2026-12-19T23:21:38+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "summary": "'Pack your patience,' DOT says, as storms threaten holiday travel NPR",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5",
+      "published": "2026-12-19T22:31:42+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "summary": "Vance pitches populist message to divided young conservatives as 2028 race heats up CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SLVVNMXR1blZxaUtPQmMwTkpHRThFVUo5MlllUlQ1ZVJBTDF3R2hGR2xxM1ZkNXpiV3lnT1pVQTBpNmo3UTdEVWdpb3ZLVVNGenFpRU5YWG1SRGFhY1RvWksxc1ZOSHpIekhZZE9mUdIBdEFVX3lxTE4xTVBKaFJRS3U3amRRTE1WTWFmOGdoVTB3QnpIdXI3UGdnaXp6Qk8yYndCcmRWMlNMWDR1M2NpWWJJWWNTMDJmSmtMSHRkSUpIYzBxZk85RWcxYWNpYW85al8tX0VpbV9Ka3FsRFM1RlQ5OGt3?oc=5",
+      "published": "2026-12-19T21:56:50+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "summary": "Rubio says Somali refugees are a 'threat,' moves to deport thousands NPR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
+      "published": "2026-12-19T21:00:36+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "How do young conservatives feel about Vance for president?",
+      "summary": "How do young conservatives feel about Vance for president? CNN",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlVvVHlPZ1liaTBpM1drcTFGNENvTE85UUtwVzJiUUhFUmtmRmpORmFXRl9vQlVBSnJzN0s2SHA0dlYxWDRsRVFLcW5ucXJQZDhTODRTQ2tKeG5EbnAwcU01TC1pdnJNdmxaN0RjQXlwLVMzdFMxNGJ4SGtRZzdVVmoyczdFVFVoUmVpWHU4TnpHNTNSbFpJNTBwZl9GVjhrbWh4LXdRNmhldzNUdFE?oc=5",
+      "published": "2026-12-19T20:39:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets",
+      "summary": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets CNN",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEluTUh1SnJva2NUQVB2MEVmZFcwZ2lGYzY3Q2J5Skh2THVLY1Y2ZzlRSW1UX0ZPWEhwS20wdnNKS3dWcmJtN1R2UFUyZDJSQ1Q1cVRxQmNqa21iNHVFVzA4VTYxWG9MVnoyR0tSMThRVUR0b0Q3eFE3NTlWbEVEQ3U2UVBoSDNYeTcxWUwwMlFaa2Z5THc?oc=5",
+      "published": "2026-12-19T20:07:14+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "summary": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "published": "2026-12-19T20:04:12+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Austin Butler’s abs, Kelvin Santos’ smile, & Jonathan Bennett’s gym",
+      "summary": "Austin Butler’s abs, Kelvin Santos’ smile, & Jonathan Bennett’s gym Queerty",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjBEaERfM2h3QlNCNmpVZ1kzbDBIVkFqODJJYjF3OGljM0t0NUt3UEI4NG1rcFhvc3NJamstcVlUcloweE8zSTdoQ1lncmhGeXdfdGQyd2pZeDRucFlEVXhwcGMtcExfM3U5cG1YZFdnVzhFd2lvNGEzVUdXV2tvNVJDTGh2Y1ZENGtSWEpKal9DN2ItTmQzeTdn?oc=5",
+      "published": "2026-12-19T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "summary": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kSERGaXFCbTVGUnp4X1FHVExLVXhkdllIbUY4aFdySlQzZGttVmJsUVdSZl9paUZ1bFFON1Y3MzZnZUJkNnRiYmNwajNpU0hsNXhMZHJDZk5sOE05UXlZSUI1MVFsM3NaU0ZOQlVhb0FKTnR3UFVuY1RQZS1XYTQ?oc=5",
+      "published": "2026-12-19T17:14:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+      "summary": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUFZdTJtMmNJcjRPZ3dvMVlrdng2N1VxVWJJLUxRN3h2NWJUQ2pXbUQ3ZFBSRU9fWGpCMGd5RVVqNHFCRTd0V2x1X3hHUDRySVhEN3FIeDhZRVlXT2hyQWRBNllsOEpMV2pWV3lFWEx5NVgtSEdYTG1LNkFPSE1QcDhQOWxuYU5yczhVZkxPSUM1dk5meGxoWXZPTWdGS01VclhrTVdDaw?oc=5",
+      "published": "2026-12-19T13:37:15+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "summary": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds CNBC",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTVXaU1fcDVhQU5ZQXZVN0RWY3A3cDBZOTNVVFlCdVJSNjBfc2RfR3JDblBDYURPZ2VHOUhRM2x0QWpzRHFRV1Z2emhvUVk4NE9JS1JhR0IzRXBSYTNzTHZKdGlMQmxHZTZ3LXFmRzQwZnBiTGlPc25aRDd4SlpmWnN2VHMwYVYyTXRpRDNjd9IBlAFBVV95cUxPTlVaUy02cVBkbUtkbkprd1gxNnhhby0tMHAwbkNqdERMR0dSVXBsR3Y1M1RBdWY3V3RqUENUcGlMc1Eyb3psck9KSTVDLUt3dV93czg4YlBKSjhNSmswcVVwVTkyQ3JRV25ZZmFUQXIyVTFsTElfekRCVnE4Zi1tWC1YN2dMR0w2c3poYnRVdHZKajYy?oc=5",
+      "published": "2026-12-19T13:00:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas",
+      "summary": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRFNDSC1kVE00TUlMWmFNbllpN2hxSC1Ba1phZ1RDbFlna0NoRHRXZGtBcmU1M2hXWWlUUzNpZnJEY1U2Q3FGTE9TWV9UU1hFWDAwZkJ2MURFYng3TlBZYUttYUVzS2ZJZ21UdTNJejZwMlpvNERBMQ?oc=5",
+      "published": "2026-12-19T12:00:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea",
+      "summary": "Trump says he’ll meet with Kim Jong Un ‘sometime next year,’ threatens to pull troops from South Korea NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2xGb0l4eGliOWFJYnBqNkdFYjRUQlJ3cl9Dd0tZbl9FZHIybm9VZ2d4V0ZMQmtyQjNTRFZzVmMwSW5IWWJoOWU0VDVBbXhKbktVQVJPQmVsMnhxaFU0ckxZZXlpYTJ0Q2RDVE9kc2p1VnZKY0F0R2E4T3NUSUhOeloyRjNHRE1tNWpEZGtURERLek9pWG9NbmkwNVE2ejByZERVX3VzTlc2NWhXelJsenUxRFRRRU9DaHdQeTU0TTc?oc=5",
+      "published": "2026-12-19T09:33:27+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Jennette McCurdy dishes on her wholesome first date with this gay icon",
+      "summary": "Jennette McCurdy dishes on her wholesome first date with this gay icon Queerty",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXNOVURWX2U3cnNycnBWZ3NNU3JHSDF2RVc5UDRWaWJGZ1d0QnBqaFRCcHV0b0NrRXlCRDNnbnJOUTk0bUU1MGI4eEI1dmVSWU1EMUhSUHFHenAybE1aY0dPb3B4UUY5UFA5SmhpbkgzRER1emlPNjhiR1pNOHFXVmhid0VJNFlBR2RBSHZrYWJWX1dLcDRGdmxqMmFMaHFTRjd5SUdKVQ?oc=5",
+      "published": "2026-12-19T01:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Over 100 incidents of ICE enforcement documented near schools",
+      "summary": "Over 100 incidents of ICE enforcement documented near schools K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUy02a3FmdDlDOFJjelh3WjBUTmVpMndPcGFsNHo3MjRKaFlXLXl0QVM5bEw2dlRGN3hQZjdNQktkTTBQMi1qVWpsWVVTS1BTT0M3cldnZXN1RFk3UGRVVURkQ1kwVEJGcDFKTFQxaVlJbFN1UG1nYXc0MTg1U3hTbjFraXRiY3NTREw5aC1OZl91VFNUaXZMLXZYa1gzc0E?oc=5",
+      "published": "2026-12-18T22:46:09+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Pete Hegseth orders military officials to invoke God during oaths",
+      "summary": "Pete Hegseth orders military officials to invoke God during oaths Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQ2EwVTJFM2RvM1dWWGlrMklOc0pHb3FvZENqbmlpcVdUVnBFbXdIN0xBbW5OR2ZBVFc5djlFNEQ2OF93bzF0Z3JNV3Y2Z2FKYzcwWmNENUQ3YTFoeWt2dlR4bUl5WV85S0FldU84aEo3VmVzUmkydW1XdHJXR3c?oc=5",
+      "published": "2026-12-18T21:02:29+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "In defamation lawsuit, plaintiffs accuse Karen Read of improperly influencing federal investigation",
+      "summary": "In defamation lawsuit, plaintiffs accuse Karen Read of improperly influencing federal investigation CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajBVWVR6eEJhMV9BcTI3YU9DTXQwdU5ySFR6VzVnUHc5SEx5Z3N1MWk1eFhWdFEtWGIxNEdrR2VuYkg3eS1NY1F3VllPOXZyOGlkUnFBc0dzcVZBX0lrZWNwYXBQcUVwdVhnanNPb3dQblJIdElScXU0WnVPaG5MTllBbHRQZktMV0tsdE9CaUhCZw?oc=5",
+      "published": "2026-12-18T19:26:16+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Golf course architect Tom Fazio no longer involved in Trump's plan to overhaul historic D.C. course",
+      "summary": "Golf course architect Tom Fazio no longer involved in Trump's plan to overhaul historic D.C. course CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2lsQTh0dm1udk8tbTluS3FZX0FlSHlCRGs2YU5lWFE4ZXM2MWtsYWlQRzRTTVVrVFRVU1MydzBocldXQnp2Z09DdEY4WHFuYWM0dFY4Ujlmc01yaklnZ1VmN2pVaTJkelBOYnh3X0xEQmtfMm1ObGdaQ1ZCS0tuazhvdGVyd2YyLTlrc2dPRlBjQUNU?oc=5",
+      "published": "2026-12-18T18:55:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach",
+      "summary": "Ted Cruz blocked a resolution honoring the WNBA champions because it celebrated the team’s Asian American coach Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KX2hoYmZyUlF3ajZhVFI1UnJWNHFYOWVfalV4S3BBSmRfYVJyTFFqU1JSSmhnbXQwOU1hYTFQVVJ6YUdPN3VEa3VSZnZBWW9hblNEZHc0dmRiTzQ2cFVYRHQyR3NYUEZxSVE2ejA4Z3o5X0k?oc=5",
+      "published": "2026-12-18T17:24:29+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Opinion: Mike Johnson exits as the worst House speaker in history",
+      "summary": "Opinion: Mike Johnson exits as the worst House speaker in history Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTlJ0YUNNTmprem93dkIzdWczSE9lV05ZNXRoRmdoVzhCTkQxZzBFbmQ5c0dFcnNja2dKZTNSamlfUmRzNUE4cDlueVZGUC1xQkF0VjZmWWVkVHZZMXBmY0taOW9MbDBqMkFaeWdqbjZUMnBP?oc=5",
+      "published": "2026-12-18T16:56:06+00:00",
+      "beats": [
+        "Politics",
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "California's Central Coast hit by magnitude 3.9 earthquake before dawn",
+      "summary": "California's Central Coast hit by magnitude 3.9 earthquake before dawn CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmNzQmw0NlhLd19pUmVkWVlGOUl1Y2tRUlhrcGJjMXlBajZvQWFlOTRiOVlnQlZ2dU9TQVdmdXhWbXZicVY3LUFVYWxtLUhRU3lpam1IVlhnSWFjVXNYaUpNT0lfbWZJUUc4SHpoT1FuRWwtWUhZb3h2bWJuZFhZLVRUWFh4ajFlM2tzU1lVdXo?oc=5",
+      "published": "2026-12-18T14:59:15+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "How the CIA missed years of lies and fraud by a top official found with gold bars",
+      "summary": "How the CIA missed years of lies and fraud by a top official found with gold bars NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3gzaWJQQms4ZGQ0Mlo5MHlxNjJ3WXQ0a20yWXBvX1MycUVPZ0R1Y0lia2p2NG5ZVUtjSWE0bnJIcHNGYXdQYmd6ZVd0UFRpdV9aekRvN2VKUFkxeU5WQ1lqRFlQVVFKcVdjSmlkNWVydmtTQkY1WjZUNU9sNkVTSEtRc05DOEJNU0Nrcm9VWXpoeFJ3VzJIc3k4RXRyZU11eUVxZg?oc=5",
+      "published": "2026-12-18T10:15:44+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "11 new California laws parents and educators should know about in 2027",
+      "summary": "11 new California laws parents and educators should know about in 2027 EdSource",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seDRmNnVTbFhwMWloWjVXNEhfV3Znb09PRW5MZXpRcF9nM0JCSU1RNm56WDVZNFhfU3dmNGY0VmduVXAtbXpSWnJxOWowTm00c2kyd2k2SndyUzJQMW5udEhER2RodlltSFZvU9IB4gNBVV95cUxOSU9ULTcycnV6SGQ1VkVKbXIxcE1KZERlSHdXZE5LSUFqSWVqT2taZjVISmVnSjAzNEYxRHExWk1MQmFrQVcxdVZPTjJYY0RSUEVHX3RwOHJwcmp5dlBUUWo4cnB1bzhoRmtOUjdUb0k2MUtlMTh0QUNsUzlDRlJnU252Y09udHJaVlVtNzIya3NvdTZUVFRCRDJBdEVnY0QtTnBhc1VnTlVvQjBid2FqeE1tbmZHYXIzWlpweVlqenhPRS1kVWtmUzFJS2c5ckVoaE45VXhrYWVHblZBQ19hVXdPUGJhQVdVTUphNWdlWnA1VUhONDNSb1pmaURWUUF3ZHVpU2NSbnBmNU9ienZ6Yk1lMGRXdERjYnlsak1XTmk4NWtHUnM4Y1REalAyVGlPcHB4bFZ3b08yazYyWWZyaWo4MENaMzBFUnp4VFBLUndqVHRxdFlkYVhORUo4YkxtYlgza0NzQlRfNXNqVnlDQmtuS2FNekNiUWpVdXdUVzNsZG9uQTM2alJhRzFRQW1BU1RWb19BV25NUEpVRV9GdER2QzREYjBPRGtudDlnOGM1VHduZTR4dG1uNXBNVkxvU1FfTXFfR3B6VjViSUhKa0cyazdWRzBDUi1na0djMC12QQ?oc=5",
+      "published": "2026-12-18T08:26:52+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members",
+      "summary": "UPDATE: Fresno charter school chief claims he didn’t know he couldn’t hire family members EdSource",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkRDa0hYQUxYTlZMNUVTdXBERDdNa2tCcFc2cmIzM0lSWnphS1ZvMl9BRlpUSENzTDgydEpQQnRSaU8wRm9xa3UtV2dpYlZBZGhfcDNzN2FxMUtoX29YeDhXYWlOYkFoVkNlWDZkdHJud3M2VkRKX2ljMktGVDNQWVh5QV9XODJEa192ZnJ5UVV2T3VQZW5TVmt6bGJYTmJ0U0ZzNDJpNzhvUzhQTU9z?oc=5",
+      "published": "2026-12-18T00:44:28+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "School choice temporary rule is unlawful, lawsuit charges",
+      "summary": "School choice temporary rule is unlawful, lawsuit charges K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTdhUnVFQjBjN3MyRmxaR3Ftd0x5Wkd6X0Q2d1ZHMl84ZExKVWJIQVZCbE1UbnJFdEZQNFc2UzdTb2FZLTNlLUhxOU85OE1WclpxQm45eDY1LW5DcHVuSjE2bGNwbG1XdGt2TGNiSVpUSlpFNGt3R21mVU4xMS1YSV81dTBpdGZYMFZpQjh4YklialZSeVNzTQ?oc=5",
+      "published": "2026-12-17T23:38:53+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Tired, wayward sea lion winds up in Byron home's backyard",
+      "summary": "Tired, wayward sea lion winds up in Byron home's backyard CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHlPUE5OcXZsYlZIeVI2NzVNZFVoU0ZKY3Y4bmt3T3NHUFNMM2E5aHptazJrNTEwek5POFZSX05vZEcwYjZWUUM1b3RCNF9tZ185VHRjREstWEdfWUw2eUQ1QV9OdFJjQXJoRGhiV05nZy1GUXJISTZQdjlIclBORzA0eDlKQ1dWc2stQTVB?oc=5",
+      "published": "2026-12-17T23:22:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: State leaders gave community colleges ‘inadequate guidance’ on financial aid fraud, audit finds",
+      "summary": "UPDATE: State leaders gave community colleges ‘inadequate guidance’ on financial aid fraud, audit finds EdSource",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZEtvVWw5NEdwa0tBSEZWTHh6d2FUT0NqbFdYMWhhWndfQ2IyRGJ6SkY0U055alY3cHY2Z0p3MmZuQ3VNR2NYazJVVEwzMjNCMmtxWWF6TnZ5NmgzcFdOSDZVaFp6c1pVTU1ON1VKYUFsUnlKTFNYR21kTUFoVkpDM2V6NzN4MXdNb3VhOXUydmZwM2hDemZIQ3gyd0tMTnRSNFFiamtEOXhxRU5jc0JrMHNLYnQwZ0F5Qk9KWW53?oc=5",
+      "published": "2026-12-17T23:18:16+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
+      "summary": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ05MTEpSNHYyT0FuNzQxS3p1WTBtUnNMckNUWm96akpBWmx3ZWdteGFlTm9nTnU3UXhpa2ZBbUtBcmpMYUdfdzE5UUVmYzNQOE5wSEFuWUd0ZmdVREZDWDZmYXlTQWZqQTZ0d1lxUlNzR2ROajhDVDdKSFZ6eHVjVHRn?oc=5",
+      "published": "2026-12-17T22:11:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "A leaked internal report just delivered some very brutal news for Bari Weiss",
+      "summary": "A leaked internal report just delivered some very brutal news for Bari Weiss Queerty",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUppb2dJUzBBOTF5aFlCWGlFaW5XQlowd2xyalo0dlFxZTljUWdjbVhEMVY1eV9ZcEZHdW9fb3FsbVQxVG55NVdXUkJ2MEtObEtLNWVuZTN4di0xWTljbXhDQWtsQmUyYk1DUUJ1YTNNZXZ4aktvY1Z4S19Kb2ZRTnZDRzVlcDZMQ25CVlZaWFJzMWRxMF9QeEczWjBMTFo2SzhLWUc3YkVldjIyY1M0?oc=5",
+      "published": "2026-12-17T22:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    }
+  ]
 }
