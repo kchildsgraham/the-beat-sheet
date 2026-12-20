@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:37:02.790355+00:00",
+  "updated_at": "2026-12-20T15:05:24.702329+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,18 +17,16 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "K-12 Dive: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
     {
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "summary": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office NPR",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUW1hZGNSV1RaNVdiSlk3QmUzUC1peF9aMmNzWGN1MWxMYnpsdmM5MkV1SEJ1RXg0c2NfWXZ6ZnY2Qk9WWDgzUElNZ1E5Z0hSQ0dWNkdYTFR4WV85TVZMVTNtczc0eC1LdHRqLU9wRVhEUFBKMUY3Z3dUREsybHVpVUh1UQ?oc=5",
-      "published": "2026-12-20T06:27:11+00:00",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "summary": "Hezbollah supporters stream into Beirut for anti-government protest NPR",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
+      "published": "2026-12-20T13:41:34+00:00",
       "beats": [
         "Politics"
       ]
@@ -37,46 +35,22 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff",
-      "summary": "Miami overcomes controversial calls and late deficits to defeat Texas Tech in College Football Playoff CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oSU90WjFaM05zVm1pTEVHSmFHRHhWMVlJUXNVMVNENnJLOGZYX3VFRWthWXhGZjJFblhTU1pIQ1diTUpNaXYxOHEwcnpCZmFOdzk5RUJtaHBob0d0ajhPaGQ4bDZoRm9RMVAwV1VR?oc=5",
-      "published": "2026-12-20T05:25:25+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-      "summary": "JD Vance Is Jeered During Speech at Conservative Conference The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
-      "published": "2026-12-20T05:02:00+00:00",
+      "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+      "summary": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’ CNN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UM01FcERhOGRHN1JYMUwxbjA5TUpjZlRMSktzZXJndGJDb2JDTDFFUU4zbUhDdnlXQTEtOEUwNUdQM3NacDg2Z2VOMW90cVZUekNSSlduOUVLWU9mTzQ5QTVxQ0tNTGY4V2k5c2VnRQ?oc=5",
+      "published": "2026-12-20T13:23:35+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
-      "summary": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention CNN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2lCSGVXMHBYYU43NW1tS3EzcThVRjdRcTdsa1kyODJsa18zMzlCbGdpNUt1VGhEMk9yN2RVb3dzeUFVdXRKcDRRbUJreThkNWc5SU9XX21DNjU5cGJ6Q3pnY3RYSmxVZ2RZLWpnc0FFOHdDN2U0anJUMWZ2SnhfS3F5RUJtaXZaZ3FWYXo5TQ?oc=5",
-      "published": "2026-12-20T03:46:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters",
-      "summary": "Jeers against Vance at Turning Point event were coordinated by far-right Nick Fuentes’ supporters CNN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZIOVpuOUFzZ3hsbF9FT1AxcnY2NzZweGVGYUdYb3JKdG0ySFk2QlBzUGZkR3c3dHZxT0VUQk1pb2x1Q3owNU1FVkljNG9KdGhneTlJNjZtVlpUMHJwZ0duWHZGZnl2SUctbjItSkdycEpDVEt6bW9VUUowNkpfQmtsZWEzSnduT3BXbg?oc=5",
-      "published": "2026-12-19T23:21:38+00:00",
+      "title": "Sunday Puzzle: CA-T!",
+      "summary": "Sunday Puzzle: CA-T! NPR",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxTVJLblRPR1JaZWlRZVc5RVRmTThKMExYSjBVT2pVWHIyRkRjQ0tUS1BqM3J0QjJ2YmZxWGVRV2ZuZV9NYmpZYXdablNaU2l3SFFhYVc3aXVLOE52VUY5alhwaXRxMjE4SmR0bkJLM2E?oc=5",
+      "published": "2026-12-20T13:00:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -85,10 +59,58 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQ1A5YTh3cDltczBmX2ZibVlIYzZkNXB5Vzc2bUdFNkVDTkY5R1Nsem5VUk5vdGVWMGhLQ2lSZ2x1dloybERPelBMSDdRb1F5Q1NTQTh4Ti1wV3BYdmpuaVVZVEhYaEFOWlNVR083SXlnSF9TenhB0gF8QVVfeXFMT19jencxUGlVSDV4TXJ3anN2R0k0ZzdUOWZTS1NXa1V6QzN2N09ULWhpSTNvMmtiVi1JNi05QmQ4REFCLU1ZLTBuajNFWjZXLVloMWtub0psWFhIbThtSTZDMGNOWlpmQkwwemZ4OEdSaU50Z0ZaT1RtY1NUVQ?oc=5",
-      "published": "2026-12-19T23:05:22+00:00",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "summary": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
+      "published": "2026-12-20T12:33:47+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "summary": "New Berkshire buys push its Delta stake above 10% CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzZpV0RLNDV4N3VyUFNMTXB6OE1zLVl0eWlaX1Fvb0NxR1J2YTM4ZzRDNkdXVmFtTmpMT3pVazl0V18yYzZsTlctQTIzNlRuWWFSUG0tWEF5NlUxM1cyeXFuN0VVbWx2alhGd0htUGZGb1BiLW4ybkhhRkxzT3NfcV9Sci1TOGQ0Y1RDNUczZ2luMElfd2ZZ0gGcAUFVX3lxTE9pYXc2ZXlsWHZCV2taeHAyRVg2X2hOTkpfQ29XdEtndlhoN2dDR3RzcDJMOHZRZkVTTjlkUVJRS0VCSTNud1BnUUh0cFVGY1kyWmxGWlZPUzVvemxnLXlORUZyUlJVWTEwMVdZMGVNcXFrOVNCM2FvMkZxUEUwcGZnUXJ4UWptcWM3TGxmRzYyRXhCUFJ6d1lPQkRjeg?oc=5",
+      "published": "2026-12-20T12:30:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Top U.S. posts at U.N. about to be vacant amid turmoil and claims of racist, sexist harassment by top diplomat",
+      "summary": "Top U.S. posts at U.N. about to be vacant amid turmoil and claims of racist, sexist harassment by top diplomat CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzJSNTl4WmxoWE5yVXBzc0FxX1Q2OE05U1dudC1Rc2tNaGsxY0Y4djI4Y2ctM285cEVTS3EwMTEtX2VJSzdCM3dfY2ZRYkE3YVNkOV9PUWI4YmFZcDhHWVVMRUxna0Y4Z3ZyX3EtLVQtWnBRZEd3OElYSXFJajA1bHMxaGwyYkFxTWwxTTFHb0s5ODRGTmNUcHBxdEstc2NJLS1KSQ?oc=5",
+      "published": "2026-12-20T11:51:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Serbia seeks international help investigating factory blast amid reports of Russian involvement",
+      "summary": "Serbia seeks international help investigating factory blast amid reports of Russian involvement CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHFYc3I3dkl4VlFGVENFZGpkVE1jdnRPd2pJa3FFRFc5NEFRVmg0T0Mtc2dMVmdmbUFTbDVMZHhnX1JENUFuNFVCM3FWOUktR2h6Qkx0dkRLVWNmdW9QR29iSUxxamNrQlhJaDhiVFJCcnJZRnJuN3BJVjdmT08welNua3cwTU9QcldCZQ?oc=5",
+      "published": "2026-12-20T10:49:42+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Democrats plan major changes for Congress when they take power",
+      "summary": "Democrats plan major changes for Congress when they take power CNN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFQWNFUmlkSzFxSVdUaFlNUFZlV3FwdHQ1T2R0VzA0dnVPYWJTUzBpbE5ueDZoaUE5dHRXbmdtSEV0SVJUbF9MM1VfV3pld0FUUk4tV3dpSWRvYk5iX3dGeFhyWGJOS2M5bm1KMzZ1MDd0RnhXOGZWeW5n?oc=5",
+      "published": "2026-12-20T10:00:21+00:00",
       "beats": [
         "Politics"
       ]
@@ -97,22 +119,22 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-      "summary": "'Pack your patience,' DOT says, as storms threaten holiday travel NPR",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5",
-      "published": "2026-12-19T22:31:42+00:00",
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "summary": "What to know about Trump Accounts — and its $1,000 gift NPR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2I3NS05RjFhd3JOV05LbE5ISWIzc04xVmxMYjlTNEZRakpvdFZvNGV5OFF2YWJoUGFMa0xqbDBWeEE0X1V1ZUhva0EzLUw2bG9EcndSU2F5VTFKdjc1SjJYeWdJZjBoY0l5QkotaVI3UGxFYzNFamlLZDRhXzhLNzA1R0lncWF1TG5SendwWjA4UXRjYUNJWVdXdUl5dw?oc=5",
+      "published": "2026-12-20T10:00:00+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-      "summary": "Rubio says Somali refugees are a 'threat,' moves to deport thousands NPR",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaa1lCdGpIZDdhZGhWWHZ4djROZTdSeHFkb0tfQzlxQXRxb3Y5WGxJYnI3QVE3cUc1dU1iSm1ta01WeW9DM3VTbnQ4WDV4V28tZDhaS21FRVU1bWJvOGQ5ZEdZU09jVzJMSzQ3elBrV2pNVnNwd1dtT1dKaTVUQQ?oc=5",
-      "published": "2026-12-19T21:00:36+00:00",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaW05NjhadWl4VXlXSk9hSF9HQUxNV2h1enZUU0tUWjFpT1BDVGM3TTVMTHNleHBaU0dObUk1VTRDNC1CbjlCX2RWd0dOOE1yQWRmZWJxSG9RNTlZZDlVWFllU3FkMm9iaEdrcENRcGI5Ql9MYk9FanZVZHZnd3dybE5TLThWTVpDTEpGNGw2V0JUaEFzbXVJR2RBejZnS0JmYklocU1B0gGrAUFVX3lxTFBtVnJXYzBGZ3QzM2dFMVV3bUg2Rk44TDYwMk8wczRWaklQOGk0VFF1Tkg5bHR3c2hfZHFGQ1RaRWhVeG9YWndzX2pLSXNrMERnNlNSdjJCbTFodkllWTVJdHhoZjUyYVN5Z0RWMTZyUE9aR0dQcnUxaEpQRWJqUi1XUUp1M21meFdfa0NzX1FFWi1OYzh2R1pHS1E1dkg2bXVhdnY1STBzaE1rUQ?oc=5",
+      "published": "2026-12-20T07:59:03+00:00",
       "beats": [
         "Politics"
       ]
@@ -154,39 +176,27 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-      "summary": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUFZdTJtMmNJcjRPZ3dvMVlrdng2N1VxVWJJLUxRN3h2NWJUQ2pXbUQ3ZFBSRU9fWGpCMGd5RVVqNHFCRTd0V2x1X3hHUDRySVhEN3FIeDhZRVlXT2hyQWRBNllsOEpMV2pWV3lFWEx5NVgtSEdYTG1LNkFPSE1QcDhQOWxuYU5yczhVZkxPSUM1dk5meGxoWXZPTWdGS01VclhrTVdDaw?oc=5",
-      "published": "2026-12-19T13:37:15+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "summary": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds CNBC",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTVXaU1fcDVhQU5ZQXZVN0RWY3A3cDBZOTNVVFlCdVJSNjBfc2RfR3JDblBDYURPZ2VHOUhRM2x0QWpzRHFRV1Z2emhvUVk4NE9JS1JhR0IzRXBSYTNzTHZKdGlMQmxHZTZ3LXFmRzQwZnBiTGlPc25aRDd4SlpmWnN2VHMwYVYyTXRpRDNjd9IBlAFBVV95cUxPTlVaUy02cVBkbUtkbkprd1gxNnhhby0tMHAwbkNqdERMR0dSVXBsR3Y1M1RBdWY3V3RqUENUcGlMc1Eyb3psck9KSTVDLUt3dV93czg4YlBKSjhNSmswcVVwVTkyQ3JRV25ZZmFUQXIyVTFsTElfekRCVnE4Zi1tWC1YN2dMR0w2c3poYnRVdHZKajYy?oc=5",
-      "published": "2026-12-19T13:00:01+00:00",
+      "title": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas",
+      "summary": "Opinion | Nicholas Kristof and David French on Jesus, Faith and Christmas The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRFNDSC1kVE00TUlMWmFNbllpN2hxSC1Ba1phZ1RDbFlna0NoRHRXZGtBcmU1M2hXWWlUUzNpZnJEY1U2Q3FGTE9TWV9UU1hFWDAwZkJ2MURFYng3TlBZYUttYUVzS2ZJZ21UdTNJejZwMlpvNERBMQ?oc=5",
+      "published": "2026-12-19T12:00:20+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Jennette McCurdy dishes on her wholesome first date with this gay icon",
-      "summary": "Jennette McCurdy dishes on her wholesome first date with this gay icon Queerty",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXNOVURWX2U3cnNycnBWZ3NNU3JHSDF2RVc5UDRWaWJGZ1d0QnBqaFRCcHV0b0NrRXlCRDNnbnJOUTk0bUU1MGI4eEI1dmVSWU1EMUhSUHFHenAybE1aY0dPb3B4UUY5UFA5SmhpbkgzRER1emlPNjhiR1pNOHFXVmhid0VJNFlBR2RBSHZrYWJWX1dLcDRGdmxqMmFMaHFTRjd5SUdKVQ?oc=5",
-      "published": "2026-12-19T01:00:00+00:00",
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "From prominent Maryland family to decades in federal prison, the downfall of Luigi Mangione",
+      "summary": "From prominent Maryland family to decades in federal prison, the downfall of Luigi Mangione CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QdU9HNzVSTkdtYTBYQWFUZ3g1dEV4X09OaWx6aHd5ZVhRbjBDclR2a0NSaWstOUxQaXpQMm1kQW5WZUxUNERXUHhCcXU5MTlWZXVxQTBXMDdiTmNaOGpOQmwwYWxwQm1hVTlrSjV1RFNaMmNPeHFmT3dB?oc=5",
+      "published": "2026-12-19T01:19:00+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
       ]
     },
     {
@@ -214,27 +224,39 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
       "lane": "General",
-      "title": "In defamation lawsuit, plaintiffs accuse Karen Read of improperly influencing federal investigation",
-      "summary": "In defamation lawsuit, plaintiffs accuse Karen Read of improperly influencing federal investigation CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajBVWVR6eEJhMV9BcTI3YU9DTXQwdU5ySFR6VzVnUHc5SEx5Z3N1MWk1eFhWdFEtWGIxNEdrR2VuYkg3eS1NY1F3VllPOXZyOGlkUnFBc0dzcVZBX0lrZWNwYXBQcUVwdVhnanNPb3dQblJIdElScXU0WnVPaG5MTllBbHRQZktMV0tsdE9CaUhCZw?oc=5",
-      "published": "2026-12-18T19:26:16+00:00",
+      "title": "Over 100 incidents of ICE enforcement documented near schools",
+      "summary": "Over 100 incidents of ICE enforcement documented near schools K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUy02a3FmdDlDOFJjelh3WjBUTmVpMndPcGFsNHo3MjRKaFlXLXl0QVM5bEw2dlRGN3hQZjdNQktkTTBQMi1qVWpsWVVTS1BTT0M3cldnZXN1RFk3UGRVVURkQ1kwVEJGcDFKTFQxaVlJbFN1UG1nYXc0MTg1U3hTbjFraXRiY3NTREw5aC1OZl91VFNUaXZMLXZYa1gzc0E?oc=5",
+      "published": "2026-12-18T22:46:09+00:00",
       "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "UPDATE: Cal State campuses to send teachers abroad to learn Asian, African languages",
-      "summary": "UPDATE: Cal State campuses to send teachers abroad to learn Asian, African languages EdSource",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEFpaldVRjNFT0R6TlFEcllNT1c1RnZ4NnR3NFA0eWltd2tOZXc1VWJhZi1QLUVwRjljOUk4NERHUjRoSU14M2QxZUZLR1RJUnNoQzdHQ2NTME1xUUxJeXN5bUJJSVB0Y2FDNWd3RGMyNl9ucDl1dEpyV2hVNXJ1cVRpb1B3M3FfZ0lMV1NMWlcwcGJWUlRmcHJfRmhJdlpPZ1NRMHpkbEtaQld5?oc=5",
-      "published": "2026-12-18T19:18:27+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Pete Hegseth orders military officials to invoke God during oaths",
+      "summary": "Pete Hegseth orders military officials to invoke God during oaths Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQ2EwVTJFM2RvM1dWWGlrMklOc0pHb3FvZENqbmlpcVdUVnBFbXdIN0xBbW5OR2ZBVFc5djlFNEQ2OF93bzF0Z3JNV3Y2Z2FKYzcwWmNENUQ3YTFoeWt2dlR4bUl5WV85S0FldU84aEo3VmVzUmkydW1XdHJXR3c?oc=5",
+      "published": "2026-12-18T21:02:29+00:00",
       "beats": [
-        "Schools"
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Sarah McBride just triumphed over a spiteful Nancy Mace… again",
+      "summary": "Sarah McBride just triumphed over a spiteful Nancy Mace… again Queerty",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2VxTm0yWU9haEdpcGI4SmZLOWQxdURaUGlLcDB6U3Vsd05BOWJ1WHZQWmFMY2d6VWpESURhYmZranlneFl0UkMtMTdxQlVWNXF3Vm9sZVdDTXBDbi02aEo3RkdESjI1Q05RbkRhQXNLREFac3U2T0ZzRGFMZTNVbzZXa2ZGd2pQVnJ5QThUcHhfRS1uNktPdEVzWQ?oc=5",
+      "published": "2026-12-18T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -250,6 +272,18 @@
       ]
     },
     {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: Cal State campuses to send teachers abroad to learn Asian, African languages",
+      "summary": "UPDATE: Cal State campuses to send teachers abroad to learn Asian, African languages EdSource",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEFpaldVRjNFT0R6TlFEcllNT1c1RnZ4NnR3NFA0eWltd2tOZXc1VWJhZi1QLUVwRjljOUk4NERHUjRoSU14M2QxZUZLR1RJUnNoQzdHQ2NTME1xUUxJeXN5bUJJSVB0Y2FDNWd3RGMyNl9ucDl1dEpyV2hVNXJ1cVRpb1B3M3FfZ0lMV1NMWlcwcGJWUlRmcHJfRmhJdlpPZ1NRMHpkbEtaQld5?oc=5",
+      "published": "2026-12-18T18:28:00+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -260,6 +294,18 @@
       "beats": [
         "Politics",
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Moody’s issues negative outlook for districts, charters in 2027",
+      "summary": "Moody’s issues negative outlook for districts, charters in 2027 K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZU5ZeDUza0dKZFpVdGFlZVlwZ0JFQm1wTjA5NUNvdHJCU3R3T2JsMFdKa1RKczR0OEtRTHV3cTZXRnlIdXFhQVYxcVdKcm44MWZhYVIyOVpsOUtVMldnRWRNblYyUjhkTXgwOFhrUU9jeEpWdEFiOE54dC00MEdET2t1dHNLVHc?oc=5",
+      "published": "2026-12-18T15:06:09+00:00",
+      "beats": [
+        "Schools"
       ]
     },
     {
@@ -304,7 +350,7 @@
       "lane": "General",
       "title": "11 new California laws parents and educators should know about in 2027",
       "summary": "11 new California laws parents and educators should know about in 2027 EdSource",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seDRmNnVTbFhwMWloWjVXNEhfV3Znb09PRW5MZXpRcF9nM0JCSU1RNm56WDVZNFhfU3dmNGY0VmduVXAtbXpSWnJxOWowTm00c2kyd2k2SndyUzJQMW5udEhER2RodlltSFZvU9IBwwNBVV95cUxNeG1ENGx1TWdZR0NHeHlQT3FrSUFqdUYwNXNINTlaQjg2Tlc5S3VVTmxhZnA4amlRaUF6UnAtcEUxdkJtcTRlT1dIcEhWOXR1Z2oyZ1B1OXVZQThEWHNXUk1jRWZiU1ZURkRCUjlfMWhndXBzcWVVVW9JaElTQUZ1UUVZejdHX3pmc3RlNU9qbGozbkRpcG1qTlBlWWNXN2RHdk00dUVCakI5ampXSlRzSVhQMTA5WUdubnpXUVJ4SUQzTGpSSkhzdFpBQ0VBYTlNbTlmXzFoWXIxTmJ3UEE1N0Y5bm5rbV9meXZfZ3A2TWlKVjlwSGpfWkRVZ3FEcFJVM29WSURuaXF6WWFjS3pBV2dsWDJ5eWtkcnoxTmRKVlVaU1JveVQwS0tfd1ZuYURnN2hLZGhuS29qTTlWVlZ0alA3cThBV3FETllpY3h4ZEloSko5ZzgtTEFnMHBCVUVjVDhVUWY3dmtFNnZfaU1wWG5IVWozVTE3T2FoanQ3d0xzSlhPWFhDVHVYTEhsYkYtU042aTZkNzgzTUJtbE9Gb3lrcHJRdnlqM2FPUWNJWlNCVktNQmJZQTl4UXJkM2Nma0Fz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seDRmNnVTbFhwMWloWjVXNEhfV3Znb09PRW5MZXpRcF9nM0JCSU1RNm56WDVZNFhfU3dmNGY0VmduVXAtbXpSWnJxOWowTm00c2kyd2k2SndyUzJQMW5udEhER2RodlltSFZvU9IBwwNBVV95cUxQSHdUTHVLQk5kaVo0bnlmT0ZjcTR1ZTBJYkY0S1dKdEhZS1ZnTExpbVJob3RMNTBDaHNLVFVEWGx2NXlrQUZrSWxlVl9SYVp0OXhRXy01TnZtX1RDTmdpaGg3QldkdU4yLWtoa1RfX2c2QWZ5RHE1S2lfSURSQnRpblhLSms5R1MxeDVWa1c2b01haklEaWIwb3g5VXo4SzdESmZhV0pBa2piU0RMNUctZmE2UnppU3hmX29zbUhqUXZWMnM0RWxscFJvQU1kdGN6LWZRejJzNU8teGVfTEJpT3ZrYno5M0ZJLU9oWUlVVTlKMDNPRl9kY2pQYThQamwybXhLOGxXQTd6QjJJd3VqNjIzalI1OWZiTnFubTc5ckRlQWhObnZiMTJjQzBHQUVhdnVoaWtQdGg3c1NaZmpqTVFQTVFkREU1S29kaW5obHlSVGhWOXRhcnIyWkdxRV9nb2FaMnE2XzFxLWFDUmwzNHQzdEpLTG9MZi1KeGRqVHZMNUdDc1RtWmRqS055ME1VVWNlMHVwSVhCWlBFQTJoX2hyR0RyVGxjVGxVNW93akdGenVrV2NjcVUwSTkzSHN3NVJv?oc=5",
       "published": "2026-12-18T08:26:52+00:00",
       "beats": [
         "Schools"
@@ -323,63 +369,14 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
       "lane": "General",
-      "title": "Tired, wayward sea lion winds up in Byron home's backyard",
-      "summary": "Tired, wayward sea lion winds up in Byron home's backyard CBS News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHlPUE5OcXZsYlZIeVI2NzVNZFVoU0ZKY3Y4bmt3T3NHUFNMM2E5aHptazJrNTEwek5POFZSX05vZEcwYjZWUUM1b3RCNF9tZ185VHRjREstWEdfWUw2eUQ1QV9OdFJjQXJoRGhiV05nZy1GUXJISTZQdjlIclBORzA0eDlKQ1dWc2stQTVB?oc=5",
-      "published": "2026-12-17T23:22:00+00:00",
+      "title": "School choice temporary rule is unlawful, lawsuit charges",
+      "summary": "School choice temporary rule is unlawful, lawsuit charges K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTdhUnVFQjBjN3MyRmxaR3Ftd0x5Wkd6X0Q2d1ZHMl84ZExKVWJIQVZCbE1UbnJFdEZQNFc2UzdTb2FZLTNlLUhxOU85OE1WclpxQm45eDY1LW5DcHVuSjE2bGNwbG1XdGt2TGNiSVpUSlpFNGt3R21mVU4xMS1YSV81dTBpdGZYMFZpQjh4YklialZSeVNzTQ?oc=5",
+      "published": "2026-12-17T23:38:53+00:00",
       "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Ohio Republicans sneak amendment to protect parents who reject their trans kids",
-      "summary": "Ohio Republicans sneak amendment to protect parents who reject their trans kids LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUVJNXNzOE0zeE02a2JsT2hnS003MG56TUx6dWE3N2FwRmtvU0ViTDlhS3lsMkxTb3pwdVpUem1Hbm8wWnpCNDBJaUZhRENLY1NTLVc2bkdCaks0SkR3bWxSRkwxWUdwUXVjLURhblNfeXJGVHltdkZsb1U0bENzQ252WlJaS09RelpOcU0tWnYyWHVYTVFjbldNTjUxUzVkcElNRDM3UFhLZGo5Qmx5aVM5clk1NjQ?oc=5",
-      "published": "2026-12-17T22:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "A leaked internal report just delivered some very brutal news for Bari Weiss",
-      "summary": "A leaked internal report just delivered some very brutal news for Bari Weiss Queerty",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUppb2dJUzBBOTF5aFlCWGlFaW5XQlowd2xyalo0dlFxZTljUWdjbVhEMVY1eV9ZcEZHdW9fb3FsbVQxVG55NVdXUkJ2MEtObEtLNWVuZTN4di0xWTljbXhDQWtsQmUyYk1DUUJ1YTNNZXZ4aktvY1Z4S19Kb2ZRTnZDRzVlcDZMQ25CVlZaWFJzMWRxMF9QeEczWjBMTFo2SzhLWUc3YkVldjIyY1M0?oc=5",
-      "published": "2026-12-17T22:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "What’s Ahead for English Learners and Immigrant Students in 2027",
-      "summary": "What’s Ahead for English Learners and Immigrant Students in 2027 Education Week",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTNzWFZSOXFhQ0lJVTRveVBud2JiZVM3cmJ4eU5VSmRmY0dQRjNjeWMtRTlTeUc0V1BxQ0ZXOVgxS3Roc3JwQk1DM002Vy1MMnZkWkRvV2s0WnNLNTVmODV4eTVET3NGVm9rMnpwY3lsZGNzdGRMSWEwX2tQLW9WeTUydFFBbjY4MUtpbzF5SW1Sc05LaXI5d25Ld3NBamlFU3lGTUIxLW10UTVIcm1QSGp3?oc=5",
-      "published": "2026-12-17T21:54:22+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "New Lawsuit Threatens Federal School Choice Just Before It Launches",
-      "summary": "New Lawsuit Threatens Federal School Choice Just Before It Launches Education Week",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUVwdU9FSDF4cDZPR3FlYVZtMFJMRmM2U2JSVExDQkd2X05waWU3REJCNU9vc1pKdTVSY2NNWDdhWnNvQUJadjhCcUVBWGdYV0ZqUEJyMG9hZnowU2xvUUVtYjNVYW5yRjV3R2h1Q1A0cThfNWhYUm05aTA3eHJlLXR4RC1HWnUybkdMVF9HZjZld3RQTWpvaVFpZnVwaXNMbkVxNHJaY2NVRjdtdmtRRExPWFY?oc=5",
-      "published": "2026-12-17T20:01:38+00:00",
-      "beats": [
-        "Politics",
         "Schools"
       ]
     }
