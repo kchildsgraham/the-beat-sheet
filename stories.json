@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:41:25.791905+00:00",
+  "updated_at": "2026-12-22T01:12:34.718904+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,15 +20,185 @@
   "errors": [],
   "stories": [
     {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Lauren Boebert resigns early from House after losing reelection",
+      "summary": "Lauren Boebert resigns early from House after losing reelection CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XczBnT1NnYkVaT3I3X21JVWo1M1cybGY4QXI3N1ZVZGEwVS1yc04xM2gzRGVBWHU0ZjNTLXNVNkZQT2F3LXVmN05DWC15VU5pUVNXcnVvZ1JRc08wQU9YS0dYY1kyMVlUUnZLS1NnR0NZb1dtU0hz?oc=5",
+      "published": "2026-12-21T22:53:27+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Elon Musk and SpaceX deposit shares in Trump Accounts",
+      "summary": "Elon Musk and SpaceX deposit shares in Trump Accounts CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5",
+      "published": "2026-12-21T22:15:06+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Quiz Yourself: How Well Do You Understand the K-12 Push for Coherence?",
+      "summary": "Quiz Yourself: How Well Do You Understand the K-12 Push for Coherence? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkdyNmRSbEFCUjBzQzY5WWk0cnVIU0lMODc4ZjZWMXVqUE84cnVRVmNRWXlMelhIMktXc2s1MTFaUzBYd2s1ajB1ZHk3ZGtWYllITUpHemJHSnZXSUdNSGM1eEE5bG91UTFvX1UwMXllYWtLWW1LSEt3RGs4U0FPbkpzV1EwTThPVjdfV1FIUE51dy1kUl91YUhyaWhHdFpIME1Xc2t5R1ZBQQ?oc=5",
+      "published": "2026-12-21T22:05:39+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "House approves bill to crack down on chip smuggling amid Nvidia probe",
+      "summary": "House approves bill to crack down on chip smuggling amid Nvidia probe CNN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZaEZnLUhJcEl3N1pNREJURXlyeUVxZWk0eENjUzBpeTY5YUxpNHR0a1hJWWU4MHVQcnhXUC01YkpTQWtvYnhDdmwxT1pkX3FLdVBuR21XX095dlZ5VUFrbnFpcmoySUY1NHFZOS1fai1lUFVf?oc=5",
+      "published": "2026-12-21T21:36:41+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+      "summary": "House passes AI chip export restrictions, sending bill to Trump’s desk NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
+      "published": "2026-12-21T21:34:35+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "summary": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamJVSnFUZ0dnX2REZlFSVURwYkdYUzJ6SXo3c0VxNGtVV013R1gtZl9WclNoNXZwZ1RKYjF0X1dhakluQzVNZEtZdmJTQzc0U0xVeDJLYXctWURXUFJuU2tyekRHeUVKUkZtOVF1ZWI3WU80VGI4NUVfR0FLU1VwTlNMX1pJZ2Rw0gGOAUFVX3lxTE1ZbXd3cUcya3NWaGlZZ3RLalFaY3hTZkkzYklzUzRsbDlySTNjclBRYm1aWFVmdnhNcXhSdVRFVHhsQnV2dWdkcGVBV3hibHFkamhDZVVxOUt4bm4xVjFqWGNPUTFPbEZ0LW9pc2V3V3RjUUVDNFhXWWd3Z3U2ejhEaTVBWjJZTnNEZC1zaGc?oc=5",
+      "published": "2026-12-21T21:13:10+00:00",
+      "beats": [
+        "Politics",
+        "Business"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Big Tech Settlements Could Mean New Funding for Schools. Here’s How",
+      "summary": "Big Tech Settlements Could Mean New Funding for Schools. Here’s How Education Week",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NWeklRbVdLSm54NzI4QXZlZkZjbE1rMFc0R0RxUTVSc3lEVFZoYi1mcGZIa0l3MDB0M29uUkZ6ckEzVHNCNHktS1FlYjRwcVh0WExCMWxVYnp5b3ZWZl90QlhEZWZJUWx1OUd2OGRDTTkzdjZDakZOZDA4YU15ckhfbk9hN01hZ3FsVFhBbEtZQjBrUEJhMzZfOWxZUGdjRnN4ZXBUaGR5Z2pFamxTNnZB?oc=5",
+      "published": "2026-12-21T21:09:14+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump boosts child investment accounts as parental sign-ups lag",
+      "summary": "Trump boosts child investment accounts as parental sign-ups lag NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHNLbTZPQ2QtRkYxUjJyVGt2X3k1ZkVzdEpDeDBVcE5lSEt4aXl1dVMzV3Npek5PMTM0YXlQcVptQ0xTZ2pNRTRBVVBhWGRwb0t1TkowU3hob3RQU1dsZ2ZzSmQtRjlGNXRoVG1yTFBpa2xMUzdEaDVtS0ZkWmpLN2VWVGdhWkg0WThfZDIwdEk2MVd5UFE5Tjh2dy1ZLUdVUHZrMDRvc3Q1TGRIc0VrYklPMnVqOEdPYmx1QnJYa1BKODQ?oc=5",
+      "published": "2026-12-21T21:08:19+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Christians are trying to raise $565K for Kim Davis but no one is donating",
+      "summary": "Christians are trying to raise $565K for Kim Davis but no one is donating LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUFKWnpFYUFZOXRWQUk4ejM1QW1xOFVxRVpiVTdpeFdrdkxXSG1oZzNjRUM3U0VWYldEYjhZb1hIMlY2a0xhSmU1WURPMGRES0lyYTFZREJCOW01Q1B4SjZtdFI4XzZWeDNhSkNtcmtLR01pQ3RlYmlBcml1N2V4OW5PVTYzWUtlaWYyT2I5dTlHYzFUeHEtdVI3T0gteGN1N0U5ZUVsc0pzaW43N3c?oc=5",
+      "published": "2026-12-21T21:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "summary": "The lawsuits are starting. When could we see more Epstein files? NPR",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZeC0xTHN3SmxsRDJRNk5lYkd3eE1pZXdiMDdhaDFwWEs1Q1RlZmZUUC1CNzYyVEhtQl9WUG5LRzlJdGhvbXFyZGZJb1BGR1NEWW9uVkJpSURheklURDJ3ZTFJTENsVWZRQ1hYR09lNWpjMy1uR1Rn?oc=5",
+      "published": "2026-12-21T20:23:58+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "EdSource",
       "source_feed": "EdSource",
       "lane": "General",
-      "title": "UPDATE: 7 East Bay elementary schools report excess of lead on campus",
-      "summary": "UPDATE: 7 East Bay elementary schools report excess of lead on campus EdSource",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcE1NdUxQZTdCQUU3a2poS1NpdVA3bDh0RmZnbW9RdkJmVGR3WHhlcDdNTnlIbkpibkZSRWtUWWJwa1puV3N0cVhKOXlzQ1gyamxfcnJMVWQ2bVROWEVGLWFhM0hwb09uZF9mQnBGbzFIdGV5QzhXc1JsTDlNU3U5TUZrM3JSNWU2ZUN4clhmLU5paktk?oc=5",
-      "published": "2026-12-21T18:05:12+00:00",
+      "title": "I’m about to graduate from UCLA. I didn’t know my plans after college until I did",
+      "summary": "I’m about to graduate from UCLA. I didn’t know my plans after college until I did EdSource",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0Jsb3VPcHE5ZjltLW4zVVp1WnJJSWtKMFBjZ0pKbDdQd2R0cHVVMVBJSEtRVnNMSzhJbWZjWDBhVFhaRkVDby1YV2s4bjhRMktQQ3hlQVJ5eXFxZFh1Tl9tN2VMSlBWR3N4ZEhEU1VIWVotOU1KZ21iQ25wR01UU3BETHdnVjNGY1Y4aWM3ZU9tYWwwYlQyQ1dYUXcyREw5SnAxUzNseHJMQkRZVERDX9IBlwJBVV95cUxNVU5RMDV4R0tDTm1HQWQ2ajNJd3VsTkpMTzdGWjJoMEtObXd6YV9SdENxOG5IbnBhQkhGajVnekhKVENBamFYMnRxMXBacmN4S21kSGN4TURTVHBEd0lTMkdtX2FPLW1XY2dDeUZGNFp2dmNQRm9SaUtPbXlYVkw1N01VaklHTkFhSDFBVGs3ZVdpZEF1SjVQSmsxNko2UHFEWnBmTEFEejNzeWdSNHg3OXlMbkg3eHJsMnpyWWlZRDJjMl8xRi1JUGVnOC11TmpGaGUzeDlJdVFXSkxkbEdybFJLVjJfeFdxdU0zQ3pwRC1hY0oyWjZ1RWJ4ZlU2SDJGczBablNqZzhERkZXd0xvOWFTODZKd3c?oc=5",
+      "published": "2026-12-21T20:01:04+00:00",
       "beats": [
         "Schools"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "summary": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5",
+      "published": "2026-12-21T19:54:06+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "summary": "Anthropic and OpenAI announce new models as safety debate intensifies CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
+      "published": "2026-12-21T19:30:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil",
+      "summary": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil CBS News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5",
+      "published": "2026-12-21T19:30:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Congressional Democrats allegedly considering a new rule just to keep George Santos away from them",
+      "summary": "Congressional Democrats allegedly considering a new rule just to keep George Santos away from them LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUHB0OFV3V1lKZ1hySXNxbVJSRWhPbk1ISk44cGRsVUtiUHhPalBmc1k2Vm1yV1FLdEttdEJ1bUZJWEp4M2tmWXhpTEhIVi1KODd2V1F6bnZqdm5JQ3YyRlpyMmhlbi02cndtN282R3JfandVS2NoWlZXdGR2R0ZuLXE1blJ0V1lRdGpnaHpNeG9nUjB1Rl9LY1k1SndZSklodGVWVmFHTTNnOGVNVTR1Nm9QVm5MMEhsOGxWUUl2ZDFRTDktSlRyeVkyRGRsUkR4?oc=5",
+      "published": "2026-12-21T18:32:39+00:00",
+      "beats": [
+        "Politics",
+        "LGBTQ+"
       ]
     },
     {
@@ -45,15 +215,15 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
-      "summary": "As Trump floats invading Cuba, caution flags go up — including from Rubio CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5",
-      "published": "2026-12-21T17:01:36+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "U.S. formally abstains from U.N. vote condemning extrajudicial killings of LGBTQ+ people",
+      "summary": "U.S. formally abstains from U.N. vote condemning extrajudicial killings of LGBTQ+ people Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOYUVUeDYybHFsOWZQcktFLW9UQ2FsR0M2S01TWk81ckMxUGJpN01WZXdtR3cwcUxsLWtDOVljaS1VSk5YRTdUSmVkT0tocGZ6UzI4VjdNcEVpaktESzRkVjJ6YmN6S2U1MDBOVkx4ZEtGTWRxZnZkbDNsWDc4czA?oc=5",
+      "published": "2026-12-21T17:30:32+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -69,99 +239,28 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "summary": "SpaceX shares hit Trump Accounts on Monday, earlier than expected CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WNmR6TmlXNDQ4d2lNVEYxazd6bnBOb0c1Y2hRempPWlVaejRmRTZNWjZPZndxSnRmTXdQcFl4cEVDeGtWTlRTcHA4Zlk0emt4ZlpiVWZhd0pmZlRPd2pWNnBGa1pfeGc5TkHSAW9BVV95cUxNbmZxM2pmV1RZVGtuc0YwWmwzT0djRllKTmpmbXVTMWl2eXFTUHJBTk53bUVxalRJUy1NMkIyTjJZRnRCTUV1dUxKVW9Yb1JoR2JPdW1XNHFKTktkQVUwZ0prUWY0dEZ2V0ViajVUWUk?oc=5",
-      "published": "2026-12-21T16:34:10+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Amy Klobuchar appoints LGBTQ+ ally Kelly Morrison to fill her Senate seat",
+      "summary": "Amy Klobuchar appoints LGBTQ+ ally Kelly Morrison to fill her Senate seat Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQemhPWl9RVVFHeXJTd3ZRdmJWaXdGMUNSaTVLa0tlamE5UGt4RUxqdEYyOWFFSmdrSzRJZlRyM0VvcmhtTUtCV1RJTzhTc0ZUZlJOeHBLUUp1c0pLYlJnRlE2bDNvaTY5VWFVS2dDR2FTRXpVMXJMeDZBd0F2aEgzT2Y4VDQ?oc=5",
+      "published": "2026-12-21T16:53:49+00:00",
       "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
-      "summary": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate CNBC",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVNHR2xLbjdQaEdVcGJ4S01PaDlsU0l4dlNuQ1hYX0xfb3liLXFQRFFqVUJlTHcyUEI1MGZBX1g1N25UYkFhX2VaTHl1RnlfWlpGMHJRRVJtVnp3dUZsVHVETndhRlRJc0ZxVU52RVVtX0x3YXlpaGt1RkhCNXNDRW9nS2xiTUN2TEs4QkVLQVZmUlY4R2RVN1hBaW5vMkpLSTNySlNaLUZEaEVSVjRQMlNLNWxGenQzOUNVT2FwdGd4OUlxN1Fnd0N1anpXdw?oc=5",
-      "published": "2026-12-21T15:27:36+00:00",
-      "beats": [
-        "Politics"
+        "Politics",
+        "LGBTQ+"
       ]
     },
     {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Roberto Martínez introduced as USMNT coach with vision of cracking world’s elite",
-      "summary": "Roberto Martínez introduced as USMNT coach with vision of cracking world’s elite The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0l0bV90cXFJQVFuWEFTall1a0gwSjc4T0U5WkM2RjdiWHFKdGxZVnZGdkNCQlgwcDRmaVNUWGp1RlBxUjJvblhiS3NZUzJhZTRVS3U4c3B2eHlIVEJBay1DOTBJTk8xclotaTYweU03TkU5eGtvblRSWEhSTVg4b1FvZUdqaS10YWNNV09vLTJJak5mUi1JSlRQZmxYaTctMS1teGMya09tN1JIQ2xR?oc=5",
-      "published": "2026-12-21T15:07:25+00:00",
+      "title": "Mamdani Struggles to Handle the Heat of New York’s Racial Politics",
+      "summary": "Mamdani Struggles to Handle the Heat of New York’s Racial Politics The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEtpLVh5Si00UGU4TnVIRVBsb3JzWmFJWHR3WTBYZmFUTXc1SWdKejFkeTE0elRYUHBIUWY5dzF5SUxMMGZHTjlFRVpaUlBPeGdwYTVpYkV3VjRHVHpIbGVQT3dlTzFOVFBMQWZLVzM5QlBrRzdGSzhQZkJGU0xsLWF3QjJwUGQxUW52MA?oc=5",
+      "published": "2026-12-21T15:39:59+00:00",
       "beats": [
         "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "US military acquired Chinese-made software with serious security flaw, researchers say",
-      "summary": "US military acquired Chinese-made software with serious security flaw, researchers say CNN",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3pROWg0TDViYm1FX3NWS2xrb3VQUW9LdTdjYkNFRExtbzJUTGFyNjB1dVA3ckd4ckZiQndEOUxqa1JFenZlU1l2NU85NV9CLURBMXV1MklLREhzemNXZ21NbzhMVmtBLXVMOUhlTkNxTjNDRlRTbEFNdjA5Ry1JNnlGZFBxUTUxRFdZakZxbWU?oc=5",
-      "published": "2026-12-21T14:53:29+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "summary": "Capital One to buy Cars.com for about $993 million CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
-      "published": "2026-12-21T14:43:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Klobuchar names Kelly Morrison to replace her in US Senate",
-      "summary": "Klobuchar names Kelly Morrison to replace her in US Senate CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDU3bE5nZVJaY2hrUkNfUng0V1c4TXdNY1RLOXJ3Tk9LWV9CeVktVngxeV9yR1QweEx4NjUxSDJ1T19EcnB5enFpaTExWXZLNVNGanZIZkpyY0xpY29NSWs4Ym9TdTdFMVVQV0Q4aHBTSUhZMktSZERRTm90VzhjSW1vaU96Y0x4?oc=5",
-      "published": "2026-12-21T14:41:51+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Minnesota Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison, a doctor, to fill her Senate seat",
-      "summary": "Minnesota Gov.-elect Amy Klobuchar to appoint Rep. Kelly Morrison, a doctor, to fill her Senate seat CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzhMdGNYZW5admwwbzdIaGdEVU1PajNsc1M3c0puNFJFZDYtUDZ2NUowU0Mtck9MOHFneUxxNERRdUJLSzQtMkdBM2dZQ19KUm9kVVhjSXdzZGV3YTBhSmFfT2dxTGFWSXpGSThMaVo1Z0RSMC1zOUduYUpNNk9vYTJienU2Uk5mLTJ4d1d3NWgwMExSa1Jwb3RMUk5hNlU3aldvdTF3?oc=5",
-      "published": "2026-12-21T14:22:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "5 lessons top school administrators taught us in 2026",
-      "summary": "5 lessons top school administrators taught us in 2026 K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVM3OEtpWTUtOEFMS01va1N2ZGV4VjhVUWF6N0U5Q2M2bUROUU80MktPRjh0S3JhVUE3ZG9OblJEN3hzMnk4djRWNWF2SUg0RDQ2MUdrWEZndWk1RkxqTnZDX3VXa1MyWVdBYlMwT0hEai1GNDVtOTJMTE13UUQzQ1pJNUM4RUwzLUNvTGctU1BFdkJr?oc=5",
-      "published": "2026-12-21T13:00:07+00:00",
-      "beats": [
-        "Schools"
       ]
     },
     {
@@ -171,19 +270,43 @@
       "title": "Week in Review: K-12 Dive announces its 2026 Dive Awards",
       "summary": "Week in Review: K-12 Dive announces its 2026 Dive Awards K-12 Dive",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hQnUxVVp6ZmtwaG5TRlpoSEVrN3dZXzJ6alJQTVhLTVJwU0pvY21rclFHSGZNNDBQVHJBSk1FbExtVkxCdTRBZXRlU044SlRyUU9KenZwVkxvOHZKWml3RjdYQjJ4ZVV3RUVvQ0tCdnQ4UDZXUDFB?oc=5",
-      "published": "2026-12-21T12:56:15+00:00",
+      "published": "2026-12-21T13:43:05+00:00",
       "beats": [
         "Schools"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
       "lane": "General",
-      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-      "summary": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent NPR",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdk9qMlNKYzcwNDl0MjYtSE5xcGYwRF8wRFNvWWR6WVEwTkZRUkdNa28xTjBwejJQYm1UODhoOVp4Z25JcHNxX1JJUjNVdEJOUkFKWlVtbEhRTF9RSW5MZTg0OXRfZ2U2S0FDMXVVcTRkeXdsOXQ2amw3MWJkTWcxWElWTzdPUzRvcXQ1YnhoaDljdGhDdUdjMWZoZUFVSW80V1F1dzBsTmFZbEN6dVZ2Y2pIVVAyNER6dFBpN25n?oc=5",
-      "published": "2026-12-21T12:10:21+00:00",
+      "title": "5 lessons top school administrators taught us in 2026",
+      "summary": "5 lessons top school administrators taught us in 2026 K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVM3OEtpWTUtOEFMS01va1N2ZGV4VjhVUWF6N0U5Q2M2bUROUU80MktPRjh0S3JhVUE3ZG9OblJEN3hzMnk4djRWNWF2SUg0RDQ2MUdrWEZndWk1RkxqTnZDX3VXa1MyWVdBYlMwT0hEai1GNDVtOTJMTE13UUQzQ1pJNUM4RUwzLUNvTGctU1BFdkJr?oc=5",
+      "published": "2026-12-21T13:19:35+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
+      "summary": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal CBS News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvSDZpVWNmRUhCUG1ka0duV0dnZFV2VmZSdGhkbmtuVkppcWF3ZXR6SjNMaHpsV0FZVGtDVFdiTEp1V2QyaVZ2ZFA3TmVVaUtVazlVZWR3Ymh5cEt4eGxoeXFfcGN5RC1velYxdlN1MndrUQ?oc=5",
+      "published": "2026-12-21T13:02:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police.",
+      "summary": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police. CBS News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kbi1lbEh6bG9oUVVLUzkwc1pOTDdudFNvbHNjQmlEZkF4LVV0WVJTVXJ0QldTbmF1Ri04bDRYQkpjWHVIZWZYLWMzUzAyVWlvZkZpVGZWNUQzaWRJaWhTbGhvVGc0ZVZmQ2VEN1RvM19jWWU5RGhLLXNnbDdwVzg?oc=5",
+      "published": "2026-12-21T12:32:23+00:00",
       "beats": [
         "Politics"
       ]
@@ -204,6 +327,18 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
+      "title": "The Web of Influence Revealed in the Epstein Files",
+      "summary": "The Web of Influence Revealed in the Epstein Files The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHJBV1l5WmhLSXU1VFJNU2xaRF9GYnBBT3M5dmtoM1dhbl9vTGlxY0xPbko0MkEza1Foa0R1YXU0NXlKaDdGT2VZS1hNOEJXZU9nNGQ4al9qbEE1LUlvNjZtcmJ3UDdGYVRvRFd0QjV1TFloU1piMU12R3l4NjVXUFR0QWRhbDg4bmVuOHl6V2JhaWRoemdBRU4yRXdEUkd2ZERTaldsb3Bvdw?oc=5",
+      "published": "2026-12-21T11:00:14+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
       "title": "Opinion | This Is American Income Inequality. Where Do You Stand?",
       "summary": "Opinion | This Is American Income Inequality. Where Do You Stand? The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmdqR3Q0YmU1N01uMGw1MzVEVmVHeV9kNVBWNXlQcXVoTFZhVFpxQUlDNHVPTmhEY2VQM05IWURFR3FFbWM5T01fdFYySDRseUYyZGEyMFlCb3BFVlhRNXpWZkNXSGhYSnFRMnlZbnBva1BtRFRxT2x2Smk4YTRCLTNleXowNXN3cHJVaEJB?oc=5",
@@ -216,9 +351,9 @@
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "A new generation of conservatives face an uncertain future after Trump",
-      "summary": "A new generation of conservatives face an uncertain future after Trump NPR",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3pxdVQwYzJKQlFXNGxYYXlSdy1TWjBMMDdZNlhlRnpYdnBJb0R3ajMxWnM0a3o1eE5uOVRMSWdEenE1WHduMlJGbF9raTBseVhpNnZ4eHRfbDBUSm5hXzU2REdaMUg4NnNqeTczNjg3WVVrc2s5aXl5RWpDczhraHFtQlJSNU1PWlM5QWNtM2Q3eEJZV3dzdTVVUnFqd3pkbnpFc2xsUXJVLXhxNzJnRnZkbEYyZw?oc=5",
+      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+      "summary": "Struggling Americans turn to 'buy now, pay later' loans for groceries NPR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc01Db2FIaFltSDM3WFppSktEbVJycER3Q0hiNnFJU3FfbGloTXpscndxcll0TWVmOFRoSjRVTDV4MjB2MmtPVHJURERXWk5IY3JvNlpNTzY0c283TldpQU5yMXJzUlJ0cWRBY29HNTBrMHh5Y2JkeWF0YWdPcXpvSzhUM2k?oc=5",
       "published": "2026-12-21T10:00:00+00:00",
       "beats": [
         "Politics"
@@ -230,152 +365,20 @@
       "lane": "General",
       "title": "Every California school now restricts phones. Do the bans help students learn?",
       "summary": "Every California school now restricts phones. Do the bans help students learn? EdSource",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTdybUlnOF94SmhXTTdXdGhYd3dNSFo3azRBa3FEOUozRmFsNS1zcXdMLWozNDVCMWIzSGE1eUhYLXNkZjk0ZnRUdkpMNXhwTWx2RlZ5aG9ZaE10cURYUjNpWFFic1Q1Zm9XUWlCeURYQW9VT0FBa042cDVYM1BpM1FJZFEzdDJ5azg5OWtRVDZYanpyZnIwMVJCamtwc2NVb002N2dMUDdUY3g2YWfSAbYBQVVfeXFMT1lXYmZiYm0yeTFfTDYzWUhzYzZjZ2NwZnNBTEpoSEU0VmxuNF9EcXgwT05YNlF3TDl0MERSNU43TmhvbGJTOTRlYmh3ZHk2OWtCZnZZNzdUUnJNa0RhbE92Zk54N2FFanVjcHdSc2Ywa256MURwb2NzUGpXdktueGQyV3pOZnhZTjdydUg2LWx0VENRTE1XeEZpSjNBX3k4OEZDS050eXJCaUxwLVpmQkoxV2RFYnc?oc=5",
-      "published": "2026-12-21T08:20:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeTdybUlnOF94SmhXTTdXdGhYd3dNSFo3azRBa3FEOUozRmFsNS1zcXdMLWozNDVCMWIzSGE1eUhYLXNkZjk0ZnRUdkpMNXhwTWx2RlZ5aG9ZaE10cURYUjNpWFFic1Q1Zm9XUWlCeURYQW9VT0FBa042cDVYM1BpM1FJZFEzdDJ5azg5OWtRVDZYanpyZnIwMVJCamtwc2NVb002N2dMUDdUY3g2YWfSAZQCQVVfeXFMTU5ZMUs2YmVxZlpyT2ozOW9mUzFaRU9IRDBSUzdJSU55c1RycUZ6SDlLa1BsRHZLZE1PNHBkMjdyVHJydXI1N2VyUWFGTzJBTWZ1SEVqZUN5NllPd2xic09xYjY0S3ZSdkpTaUlxR2RVYkRRMGhfenFkVElBa05Cemp4QTdTQ1h3U2xsekRabFNhNnczWXQtd1Z4VlNjLWJHM2M2cWUxQVVZYTVSQ0ZMVVFjOWJZdFA4aEVmOTlBU3Z3elNYUG5vNnA5cGNhZ1A4Sk9LWV94SmNEME9GN1BsNE5pWXVxV3JZcG1SNkZ4RTMwbGNxam5RY0hrTDZ4RkxPcFlhaDhIMThvaThxVnRFeVVpRXll?oc=5",
+      "published": "2026-12-21T09:19:52+00:00",
       "beats": [
         "Schools"
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Colorado faces damaging winds, snow and Arctic cold just ahead of Christmas",
-      "summary": "Colorado faces damaging winds, snow and Arctic cold just ahead of Christmas CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGpadXowXy0tMkJxbVBQU0w3dkZoY0Fsa2xDTFYxTW5zdkN3V1lkTUowM25YUV9GVU5ia3ZBMVV5UUY4em1TUG5Gek94eXd0NmZIN3pYNVFrSU11N3I5UFFlZGNUM0lHaXA3TVdwWTQ5MGVyTVNZNmhfLTBXNDREQXpTeVRaQXB6RGg3X0xWNFhvQ1k?oc=5",
-      "published": "2026-12-21T02:03:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "New rule bans sexual relationships between senators and employees",
-      "summary": "New rule bans sexual relationships between senators and employees NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0NEeDJxR1B3bHdSVk04TjZqaDlZcDdvNnQ4REtWZDh1MVpEOTc4S09xWUFLZHVCcE8xQmNjc1FtSG5kOHE1QjNzSjVMSmpWUlBySmpvZEkzdm1UWWNwT3NyalFUQ3U3UVlkVGZGeTJiUENmV1RLRXZpMk4xQ0V4UEtzWlJUb0xIM1E0UHBNUlZRQWxIMUpVRkQ1dGZqSWM0RWhueW4tRGFFZw?oc=5",
-      "published": "2026-12-20T23:00:29+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
-      "title": "Hilary Duff’s drag brunch, firemen trying Pilates, & Noah Schnapp’s new gig",
-      "summary": "Hilary Duff’s drag brunch, firemen trying Pilates, & Noah Schnapp’s new gig Queerty",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEJaZ2cwcHpmT3dvdnM2V04xU0M2TkoxU181Zkg3d2MwN2EzY3hycTZCVEZkeUltU3hReURodDFyWUo5OUhaT0M3dEsxN2JwR01uM1FRaTJIcmh1bTBRdHpMdEZiU0xkZGNRU2xKWXRPdWhUS2I3WWtpMkFEQzhhbHNjWjREelVuSTZuZllvSHkxNUhxNTBWVnNfdXV2S0N2NzNWdWlB?oc=5",
-      "published": "2026-12-20T19:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Driver suspected of DUI kills CHP officer on Highway 4 in Pittsburg",
-      "summary": "Driver suspected of DUI kills CHP officer on Highway 4 in Pittsburg CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPajJrT2w0VG1CSWs1WnF2OERWUGxLNzR5cW5XLUR4NHFGbERneGJEdHQ1Z0tZbnlSSDg4cEdSRWJha0JNXzd1ek5YaTBrdlFodHkwbXN0RDJ1cVBoTEZ3VVFoOUh3STN1OVI5Y2lHNzE3ZTFGNzNaU0VvNVJFTzh1eW5jcGNxUVEzRlZpeU9kMFVGSG5zbnZfVEswMA?oc=5",
-      "published": "2026-12-20T18:53:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-      "summary": "Ukraine Launches New Strikes on Key Crimean Bridge The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
-      "published": "2026-12-20T17:01:10+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Good books, hot speedos & high quality sunscreen: Gays reveal what they would gift younger gays",
-      "summary": "Good books, hot speedos & high quality sunscreen: Gays reveal what they would gift younger gays Queerty",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0pHeTh4SkZHaXdVZExlYzlGYjkyclFfbjBwVmFBV2kySWhiWWxUUWNKbUJmTHhhV0pZaVhpNEF0VXE1eHQybWVJS0JzOXA0NEhtX0FIczZhQU1mSWdYdjE2MDBIZDd3cW9Ca25GT3U0U01NUllsYUtWQVlucjZETXYyZk10OFd1cUZZMzZlOUdqZFRIZ2R4cU1LUDVJaFF5SGZOMGFtdENEUndTLV9VRG9HS2JPYk9keUthczJJcnBuZkdL?oc=5",
-      "published": "2026-12-20T17:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "New Ukrainian strikes fully halt transport across Crimea’s Kerch Bridge, Kyiv says",
-      "summary": "New Ukrainian strikes fully halt transport across Crimea’s Kerch Bridge, Kyiv says NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2hjb1k5YnJQU0U3dmFfM3l5N1NGMENxcWlQaG00aGkxNF9DM2R1OTV0RWNsaHR1clZpc0U3R3VzYk1lZm9iVmo1bm85TmxsYXVpVTl6MWJwYlNBbFFYMnBuYzRoNVN2Rm1wcGNVUkFNbEk0M1N4Z2tYZHJDSzktc18yTjhnWF9IZTRXRDRmbExqazFxUE14WU5PSFdVOHF2RUtxRFlqdHE2dllZbm9sYWNB?oc=5",
-      "published": "2026-12-20T15:28:55+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Damaging winds, Arctic cold and snow could disrupt Christmas travel across Colorado",
-      "summary": "Damaging winds, Arctic cold and snow could disrupt Christmas travel across Colorado CBS News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0psOWE5aXNZT1l6WFl6T1BJRGlRd3ItZFJVeFJsYXFtb3Raa1k1ZHV5X2lkUzRjQWFuS0lPYWJmREl1SlRWQVV2UHpwXzFzNi1BQXB4VUJNbGNQUjVIU1hvQ0Z2Y1RSS0trSzYzWEs3MFk5Z0R3eGlzZmlvMUFWdzR4WlNNVVg0YXFZYm1UMkw4VEQ5NWJVSWM0MHBZelJLczNNT1c1bURUSVhqUFhZVm9TdDBiN0xUa1g4NW1R?oc=5",
-      "published": "2026-12-20T05:30:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Austin Butler’s abs, Kelvin Santos’ smile, & Jonathan Bennett’s gym",
-      "summary": "Austin Butler’s abs, Kelvin Santos’ smile, & Jonathan Bennett’s gym Queerty",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjBEaERfM2h3QlNCNmpVZ1kzbDBIVkFqODJJYjF3OGljM0t0NUt3UEI4NG1rcFhvc3NJamstcVlUcloweE8zSTdoQ1lncmhGeXdfdGQyd2pZeDRucFlEVXhwcGMtcExfM3U5cG1YZFdnVzhFd2lvNGEzVUdXV2tvNVJDTGh2Y1ZENGtSWEpKal9DN2ItTmQzeTdn?oc=5",
-      "published": "2026-12-19T19:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Time named an AI CEO \"Person of the Year.\" But I know a few people would have been better picks.",
-      "summary": "Time named an AI CEO \"Person of the Year.\" But I know a few people would have been better picks. LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMGRQY2Vhc1U4QUY1MmtJd0p0bFpuMmt0VERydjhuSnZ0OE1kaV83VnNXZzMxTmlmVk55UTY5Ni14SmpXMzc5ZnhDcnNWdHBhZkFCdWNjZVlleTczamFPakpITGtjTnNVT2dYeE1PRy1JQ2ZaUFlIY2sybUo0WWJWd1Flb1hBcFlWQzZ5b1A2aUJJaU1DeFkxX0NSQzFBY2x5X0J2NkUxSlREaGRCVjZpR0hwampxX2RIejRIN1Bud0JpZUdtTkNYUw?oc=5",
-      "published": "2026-12-19T18:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Actress Naomi Watts has an amazing message of support for her trans teen: \"Proud to be your mom.",
-      "summary": "Actress Naomi Watts has an amazing message of support for her trans teen: \"Proud to be your mom. LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGtfNVRCYkthN3dGRTVOLVJKUFlFRHRFd0NaOW04UWE5RjFEclNOdU5iVG1BSGtZdW1Za2VyeXBZcUNlUTY1dGE4QnpvTDdkX0R2SVlLdFNLQUR1OWM4cWZGZzRNeFlZcTQ3d2w1UDlpdi1aWTlpUlE5alh4dEMtSDRUZk82cFhjZVU5RGt1MjdXdnIxZEhzeFdZcXNBX2JnTlZnV0xuYTVJTllWZzhDaTFrX0VSUEd1MVpLTHhsMEtucEc1N2sxdWln?oc=5",
-      "published": "2026-12-19T14:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Caltrans overnight roadwork to block lanes of I-280, Bay Bridge",
-      "summary": "Caltrans overnight roadwork to block lanes of I-280, Bay Bridge CBS News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakpkeWxYalZFTS1haEdOVDJ4eWVwdlotTUdNcmN6N0ZRWi04ci05LXdlZzlTQXpwcHRFUTd6REZGWjZXSE5wbGc5NjRpTkVmdkRoc3JIdWgwSm92TWpiX3V2SFlhZWExZnBhLVBNaVV0YzZQMVF3S21SY0FRd2RRcndzbEVrblZQekRPcWpIMXBQOUFZdC1aUmZwdEt3NFU?oc=5",
-      "published": "2026-12-19T01:19:00+00:00",
+      "title": "What’s one movie that you never get sick of & why?",
+      "summary": "What’s one movie that you never get sick of & why? Queerty",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ056UTFKQ1pSazkzbXFhdEJPZkdxY0tVOG1KTXFDV0dEektBRHY3RlNSb3QzZVY4c2FiRmxMY1ZvM2FVOGo0X2l1bTY0Ynp6SG9hS3l2NEc4MWJDUkM5OWM3RGxyRWhIamg1VUt6ZmhrR2daeWJPWmFOOUFjeHhKVGJjMGlmZkRKeGtNOVRR?oc=5",
+      "published": "2026-12-20T20:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
