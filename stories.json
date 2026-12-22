@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:48:26.878128+00:00",
+  "updated_at": "2026-12-22T15:37:17.411058+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,42 +17,64 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "LGBTQ Nation: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "stories": [
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "US military conducting training near Cuba, Southern Command says",
-      "summary": "US military conducting training near Cuba, Southern Command says CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5",
-      "published": "2026-12-22T06:42:28+00:00",
+      "title": "Richard Portnow, veteran character actor from ‘The Sopranos,’ dies at 79",
+      "summary": "Richard Portnow, veteran character actor from ‘The Sopranos,’ dies at 79 NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUVuZWNCaTg0bTkzZ1o1TjVmbjNKRjlBa0pmdDJfTjQtOTZSb1I0SXZKaXMySnhjU3FhcUhNbW5YaTdxREw3NWNmZ2p5YXpTelc5ckFnUm9Fa3hNTThWOHRaT1FENXJfRFROaFFoMk9PWENMaUhtVEN0Y2xWdEFQS3dlWmstellLRmZRcmRsU2RPNU5xTkFPZEttbFRSLVY0QzRjQTl6am5oVnFkX2QxUnNpTQ?oc=5",
+      "published": "2026-12-22T15:06:40+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
       "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened",
-      "summary": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened CBS News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclhfTnJaNDdJTFVuWURBQ05jRkV0NXhaZUt4Vk56N2tCbVFaYnUyN2wtTlViLVdCWkJ2WXZNazVpT0d1R0ZSSTE0bWJuVFJ0aDVNa2RlNW83WTdLWG5fVW1sZDVXTTZhT1h1T3lIQVRGRDMtOXg5UUt6OEVhVWpIamhKb293LVlUcjVGQWljM3ZCSncxX2Qw?oc=5",
-      "published": "2026-12-22T06:02:09+00:00",
+      "title": "Red Cross unaware of potential deal to sell D.C. headquarters to Trump library foundation",
+      "summary": "Red Cross unaware of potential deal to sell D.C. headquarters to Trump library foundation CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFJwZzhRUDJFdFkyWW9hMHFSVlFCN3pMWThwbGxxZFRkNVFRLV9maEc2bmtPMzY5N1lRZy05T1cwdTdFSXZ3RW5QRk9IcDVrNUxVQm4xT211RlBrX1NZZGNJLWx2eGJlWFFHb0NkUmhWSThJX2hSSUhiSGVHR3dMTA?oc=5",
+      "published": "2026-12-22T14:20:37+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
-      "summary": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver CNN",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
-      "published": "2026-12-22T05:01:21+00:00",
+      "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
+      "summary": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5",
+      "published": "2026-12-22T14:08:12+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "summary": "China warns of countermeasures if U.S. enacts Congress' AI export controls NPR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3M3bENfVGhPaUp2WWZrbTVRcjNtOGZBa25kcE8xN0tuTVhhMm5NRXpsaXlKd3doelZOZ2FGWVB4VGVQWVlYbmRXZjJfWWVDV1pVRmlEczZiM3VBT0EwdHVrS0xkUkNXOUFJcXRnWXhYeXNiQkhFQ2N3R3pjOWNGQ3JmZ2FNME5jaGFNTUhDZHc5bFhUSjdEemRyR19XaWxlQzJQc2p2RjVCbW9QYVFmYzFrajZOZw?oc=5",
+      "published": "2026-12-22T13:19:50+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "summary": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 NPR",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUndYQ1JtTFdTUGRWUTNjUE05SWhQYjdyQW9mT3R4RHJRZ3BMb3c2Z0ItM2FVRmkxTFdGUFhneGxScUNWS0hPZVBhVUNmZmJRamlrZFVfczh2RHdNaFcycEI5NG1wMlJhZy1vLU9RMXhUQkJSNFRmT3RCRHktN01jVE56ZDZ6cmZKV2xNTkZuWVNYQWczMG5aVXA5b25pek8waWI2WlhteEFvbGFQeXYzN0VkdnhvbjdXMnlRaA?oc=5",
+      "published": "2026-12-22T13:13:23+00:00",
       "beats": [
         "Politics"
       ]
@@ -61,10 +83,70 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation",
-      "summary": "Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEZVWHhQbnEyUUhkVkV6WXlBQk50YkNqUU1SRlRQM0tkN3dtZVA5THUtd3lWRHFNV00tNlVLWmVQdTMtYkVwLXY0NU1yLWt6ZE83U3ktc2lFUUw3c1JlRjJKSVdMT0xrYzdaX2ZySHVOazloSGdzUFhpdldPYlpQTUNlTQ?oc=5",
-      "published": "2026-12-22T04:08:00+00:00",
+      "title": "Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released",
+      "summary": "Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTA5XzFkd18ybUI2SzlhMzBmQUVMdzBWcHFkRE51Q09hR19TaExqdmc0SjlmSElwREw0cldpVlV0NGhBRWwzSHg3cU80TzRuN0lwbDVkUFFRdjgwN2hKOGdseWFOaGwyM0o3b2ZZTnBlZnFMdmZxbEhiZGp6UkxGMUN2blU?oc=5",
+      "published": "2026-12-22T12:29:50+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+      "summary": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens? NPR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDZXRzFaNHlUaWd6X0hBM0JlQldCbF92eFFBbDdrcGlodGVBbUtpVmNib0V5WDJaMVVIZ2FVWHZVaXZaX29Sclg0a2lXdEEtd2JZR2NzUTIwNXZlemR0UWx0QWY3cHBhWVBfTG1qQnVxTWxteFV0aktGazJlYzNHYWlhZ3F2WENVRTAwb2kyVQ?oc=5",
+      "published": "2026-12-22T12:20:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Americans have a secret shopping weapon: AI agents",
+      "summary": "Americans have a secret shopping weapon: AI agents CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+      "published": "2026-12-22T12:00:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "summary": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
+      "published": "2026-12-22T12:00:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "summary": "AI export curbs hit global chip stocks, spark diplomatic pushback CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTE2UmRjckpmQnhjbC1YUnFMZ3llM1QtWWVpUU9BQkpuM2dzVmRiQlVJNUhNWGpzaFl3RFFTTmRudGdMMkhOWkdLcWlQYzU5TlVKQ0dwUUp0OW1wdjh0N0E2YlE0SUQ1VXhPTkJ3bk1tNzVNTkZpc2tsN2FhUzJjNNIBhgFBVV95cUxQWDBlN25CaHVmaUxnaC03YVN0V1JIaUsyRUZ1ZUJHTWNOMV9GeGxmOUdIbGNZTGZIdnYxRHVGQWJHZ3lwTGZIMFhXR3ptYXRsSWtKbXpXdE5YOF8zVkZuZGtkMUhFWWdlZDctNjEzTzlWWEE0bjhzVGNRVEZzdkpCWWpuZXV1UQ?oc=5",
+      "published": "2026-12-22T11:13:21+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
+      "summary": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster CNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
+      "published": "2026-12-22T10:00:22+00:00",
       "beats": [
         "Politics"
       ]
@@ -83,30 +165,6 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "summary": "China's record-low bond yields are stoking worries of a Japan-style stagnation CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
-      "published": "2026-12-22T02:48:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "summary": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40U0VLcVQ5czQxeTN3R0lzSEhLZVNIaENSTnhhU1lMQ05ueWIyelZCdmRHeks1S1dkUmUyMXVCM0FzTVoyeVFXU01vdGh4Wjd4ZzYxQ3dSS3lMRFZCRzFDelZVdXpVLVVlUHg5WV91OWZ2UGhQY0k1cHpHSUp4VDTSAYQBQVVfeXFMTlhBZlh4MkJndDE2NFpVbzg2d2VGWng0LVZEcWRYR2Jvdkx1S1F0bFBISWxzUldteGwzZEhYTk01UWZTQ1E2WDh2QllITmlUQVowb0lCcDd2T2FqaXNuNTc1cnBRM3ZBVU9PUTZFdURIZWFobWlRTWNtOXQyZGJQRmM1Mzdp?oc=5",
-      "published": "2026-12-22T02:40:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -117,18 +175,6 @@
       "beats": [
         "Politics",
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "summary": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdl9WWlp6TFFVLUh2Q2NFaGJ4ZDFVSGZMMWNYZUJHaVNjRE9nYnNtank3cEl6QUUwdG9VQlcydVk1ZnpJSzdkYUk5NHl4SllkR01hLWNLQW5veEp0WnpReC1jMGpwWVBZUjZxUDByWkJUWDlUMUNNTXowUDYxM0ZDaWh30gGHAUFVX3lxTE1na0kxRHdvT0YzYWJUSS1ITTVkaFhkOW5fejBjX3Y5TkFmR3NPOUNTRFJ2YmpfQmF1NE5PUDF3NEloLXNiSEpiMjlDelVET2xKal9OaDNRYzF6OGFKaUUyRlpJZUxnd3lIMmhLSG9WVExSOVVPM0dHXzZ3NmJNMWNmR0ZiOThQZw?oc=5",
-      "published": "2026-12-22T01:14:00+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -144,13 +190,49 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "summary": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
-      "published": "2026-12-21T22:29:58+00:00",
+      "title": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened",
+      "summary": "Driver shot on Interstate 580 in Pleasanton; eastbound lanes reopened CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclhfTnJaNDdJTFVuWURBQ05jRkV0NXhaZUt4Vk56N2tCbVFaYnUyN2wtTlViLVdCWkJ2WXZNazVpT0d1R0ZSSTE0bWJuVFJ0aDVNa2RlNW83WTdLWG5fVW1sZDVXTTZhT1h1T3lIQVRGRDMtOXg5UUt6OEVhVWpIamhKb293LVlUcjVGQWljM3ZCSncxX2Qw?oc=5",
+      "published": "2026-12-22T00:02:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Turning Point USA, the GOP, & Pete Hegseth's pastor are worried about this \"gay death cult\" leader",
+      "summary": "Turning Point USA, the GOP, & Pete Hegseth's pastor are worried about this \"gay death cult\" leader LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSjNTX3JIb2hfWFZOOERFMWg3NEVJLVdwOVM5amFlc3kyT1luM1VwVXd4a0VQalJBejN4NFdXLXQtYTFxVDIya1pveHdpWFBHRUx4V0JWZ0lsbGwzWjY5WjA4bkJRMGptZ3VNZE5WcE9iNkNMbEhnLVpvVF9MRFNnVTdoNVBGTE03N1hqdTlPMnZ4SENiMVJRdFQ4OWhzX3NUOHhZek0tamNyNE11czR5NHQxUy1nTFM2?oc=5",
+      "published": "2026-12-21T23:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Quiz Yourself: How Well Do You Understand the K-12 Push for Coherence?",
+      "summary": "Quiz Yourself: How Well Do You Understand the K-12 Push for Coherence? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONkdyNmRSbEFCUjBzQzY5WWk0cnVIU0lMODc4ZjZWMXVqUE84cnVRVmNRWXlMelhIMktXc2s1MTFaUzBYd2s1ajB1ZHk3ZGtWYllITUpHemJHSnZXSUdNSGM1eEE5bG91UTFvX1UwMXllYWtLWW1LSEt3RGs4U0FPbkpzV1EwTThPVjdfV1FIUE51dy1kUl91YUhyaWhHdFpIME1Xc2t5R1ZBQQ?oc=5",
+      "published": "2026-12-21T22:05:39+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+      "summary": "House passes AI chip export restrictions, sending bill to Trump’s desk NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
+      "published": "2026-12-21T21:34:35+00:00",
       "beats": [
         "Politics"
       ]
@@ -168,27 +250,27 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "2026: The images that stayed with us : The Picture Show",
-      "summary": "2026: The images that stayed with us : The Picture Show NPR",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXJpUVpCei1lS2gxc0hoMmFTVXNoMlhQMUpQXzZlWGp3aHFWTWpLZnlQV1VkMXhlRVVQbUJIWG9XMnp6NU42ZGdUZFl0cDRmZEdGMlRoSHFTRThLNG1majZLbVlobXVUaVVLQmF0NE8teHVDY21KX2VnWTF0N19YMDJSc0ItNzN3eDhIRTN5RnExdkxTWVM0d19TR0wzRHZXNEpXQS1mVQ?oc=5",
-      "published": "2026-12-21T20:36:21+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Christians are trying to raise $565K for Kim Davis but no one is donating",
+      "summary": "Christians are trying to raise $565K for Kim Davis but no one is donating LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUFKWnpFYUFZOXRWQUk4ejM1QW1xOFVxRVpiVTdpeFdrdkxXSG1oZzNjRUM3U0VWYldEYjhZb1hIMlY2a0xhSmU1WURPMGRES0lyYTFZREJCOW01Q1B4SjZtdFI4XzZWeDNhSkNtcmtLR01pQ3RlYmlBcml1N2V4OW5PVTYzWUtlaWYyT2I5dTlHYzFUeHEtdVI3T0gteGN1N0U5ZUVsc0pzaW43N3c?oc=5",
+      "published": "2026-12-21T21:00:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
       "lane": "General",
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "summary": "The lawsuits are starting. When could we see more Epstein files? NPR",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZeC0xTHN3SmxsRDJRNk5lYkd3eE1pZXdiMDdhaDFwWEs1Q1RlZmZUUC1CNzYyVEhtQl9WUG5LRzlJdGhvbXFyZGZJb1BGR1NEWW9uVkJpSURheklURDJ3ZTFJTENsVWZRQ1hYR09lNWpjMy1uR1Rn?oc=5",
-      "published": "2026-12-21T20:23:58+00:00",
+      "title": "First-year applications on Common App up 5% this admissions cycle",
+      "summary": "First-year applications on Common App up 5% this admissions cycle K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbm9BX29jV3YxTElMYUFNczI1aTduNGQwQzVxazI2VHVtbzBwVXBJbHpvbGh4TFpIN0hUZThmNzJxa1RIMVdNWk1ybVZQYXUxRkxMRXFvMy1XaUF4NGVtWnVTaWxEMzEwdncwZHVSRkJXdDU0U3dSMDZ1dmJiNnBnbXA2WThsYjRIRzlHa21uam95cmFiYkFoNVZIWDZPeFllYlNR?oc=5",
+      "published": "2026-12-21T20:39:14+00:00",
       "beats": [
-        "Politics"
+        "Schools"
       ]
     },
     {
@@ -216,6 +298,18 @@
       ]
     },
     {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Pete Hegseth rages about gender roles to save Western civilization",
+      "summary": "Pete Hegseth rages about gender roles to save Western civilization LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHFiZnl2am0yYkt3ZFFCOTVEU2lEMFIxcnFHYVJJQzBWN3N1ZVdWMWVhaTM4T0VWSEpmWjZYOFZWR0FkSGxJTXNMWXZNUk56bjIwcXljQUtJd2VRWkJTVUZlV0ZVWEs3UUJ6SjJRUHFpZ0ZLSHRac01ZYkJIYl9TeEllaFNUXzNmNzRNYmVVZGs0MmxhZDFPX0dYXzFaSklUa1dwd093?oc=5",
+      "published": "2026-12-21T19:49:45+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -223,18 +317,6 @@
       "summary": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’ NBC News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzZCSlc0N2xjQXRtZGQzS0U1N1VXWUEzcE92NVlab1lEQUoyWUlQYXh2R0RCSng1Z1FBMTdlRHlxSHg1THVodEZKYi1qU3Rwd1VWTEJrbTB0U1A5V2FQdWRORWRITllEbWg5NUp0VWhhbUtNb1RnYXhJN3NNdzZULWVBRzVvVGdqbzd5eUFpSVRTZjdQ?oc=5",
       "published": "2026-12-21T19:45:02+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil",
-      "summary": "While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil CBS News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mS19uNC0zTTl4OWp1eDVnMGJ3ZHRwbDdzSXNnOXZfYjNSRVhkQ1lvb1V4UHMwLXVBS1pIei05NUFQeXMwMnNiV3NoYjNzcmpBN191X2pldnVNbUxqQXMxZE5EVjJ4b3JJWHBURTJ0Wkh4ci1aeWdz?oc=5",
-      "published": "2026-12-21T19:30:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -252,18 +334,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-      "summary": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUZ5LXlNYVk3VlZYcTExbHg1WElPWG4xUmFLcTJMbmlROXhIWnJGWUFQelRqb2wxbkZFVzk2NGU1VlluVC1ZWlJ4Q3lvQ1ctc3dHZ0xHa2V4WVVRWDFNQTZ5M0ZHX2U5MzdCem5ybTdoRVVSdkxBcnpPS1d3NmJmbVN6WDN2WlctRjYwelRB?oc=5",
-      "published": "2026-12-21T18:32:49+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -273,18 +343,6 @@
       "published": "2026-12-21T17:30:32+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Trump administration wants to pay some parents to stay at home with their children",
-      "summary": "Trump administration wants to pay some parents to stay at home with their children NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzNMS2JkNkpfWkcxOFBzOUZUdzBmWWJUanQ1eE51b0x2d2Fva3dxb1NBMVhhenBGUVVkWWFyWmNGTUdOam00ZktZSnh5TTR0YUlYLVRnWlhUV1A5Q3U1WndHYUdLc05tQWxzaFdpZFg2UHFLSFdZQkJFSTluRmplcjItY19tc1owQ3VTUUJhUzNtQnJTOXc0dzFiQ21aVmpJV1kwbmdlSFFTT09HUDFib2lLZXN5RTJUUHlCdA?oc=5",
-      "published": "2026-12-21T17:00:12+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -298,18 +356,6 @@
       "beats": [
         "Politics",
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "What ‘Proficient’ Means Varies by State. In Reading, the Bar Is Dropping",
-      "summary": "What ‘Proficient’ Means Varies by State. In Reading, the Bar Is Dropping Education Week",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUxPT1I5eTZDZDVTY2tkSUxtMjJjSFJ5cFRDc05QZmNmUHItZ1BheEFzeTBER2phZWZFMGx2TUZJa21HYmNKRnhwZ3VzcHg5ZHdOYTA2RzFUTmhVM1hNd2pKVlZ3YngzUlpxRU1DM3RuNXZ0R3NjSjE4MjBuZHhEVTZtd3VJenJBZm1RcjJ3bTJkVS1URlRad1hoRGY1MHIzek9aX09saldkenp6cW95YWxORnJ6NEEt?oc=5",
-      "published": "2026-12-21T16:36:54+00:00",
-      "beats": [
-        "Schools"
       ]
     },
     {
@@ -334,54 +380,6 @@
       "published": "2026-12-21T13:43:05+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "K-12 Dive",
-      "source_feed": "K-12 Dive",
-      "lane": "General",
-      "title": "5 lessons top school administrators taught us in 2026",
-      "summary": "5 lessons top school administrators taught us in 2026 K-12 Dive",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVM3OEtpWTUtOEFMS01va1N2ZGV4VjhVUWF6N0U5Q2M2bUROUU80MktPRjh0S3JhVUE3ZG9OblJEN3hzMnk4djRWNWF2SUg0RDQ2MUdrWEZndWk1RkxqTnZDX3VXa1MyWVdBYlMwT0hEai1GNDVtOTJMTE13UUQzQ1pJNUM4RUwzLUNvTGctU1BFdkJr?oc=5",
-      "published": "2026-12-21T13:19:35+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
-      "summary": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S. NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1JZaGtITFFid2VERjlocDFyOG50Y09YZ2ZPbEZSNUNzYWM3c0tSVVJrakhUbjNPRWlNckVXd1dwMmNFb2Izc0RKZTZXU2dSd01pcW1DRmNEMVhKTE9lTWR1eGZsb3Y1SUJUYUxNa2Q4TEY4Skw4MjFzaUZiNUtiV1hyTFVtc2lYRnlXYWRSX3gxSS1YOWNvWVA4TDFObFQ1V1dRbXJhd3lSdFdGaWdQbGRlSFAtRW8?oc=5",
-      "published": "2026-12-21T11:40:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | This Is American Income Inequality. Where Do You Stand?",
-      "summary": "Opinion | This Is American Income Inequality. Where Do You Stand? The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmdqR3Q0YmU1N01uMGw1MzVEVmVHeV9kNVBWNXlQcXVoTFZhVFpxQUlDNHVPTmhEY2VQM05IWURFR3FFbWM5T01fdFYySDRseUYyZGEyMFlCb3BFVlhRNXpWZkNXSGhYSnFRMnlZbnBva1BtRFRxT2x2Smk4YTRCLTNleXowNXN3cHJVaEJB?oc=5",
-      "published": "2026-12-21T10:00:39+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-      "summary": "China on Alert After the Return of a Coronavirus Last Seen in 2015 The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVUxOWlndW1Rb3pNOUYzWkUyMUJLQm1QamVMaEpDVlBqcDdud1N3TXdMTnIzQ18xRDl0ZzlmVDdfRWVFbFV1TDZDSFFDMWUtYXNGQzdfTFkwc2hpY2hONHRiWF9OTEJuak5PcmphVXBhblp6cUNIeFZCMXYyRUtyUzJGZ0NxdDBp?oc=5",
-      "published": "2026-12-21T09:46:25+00:00",
-      "beats": [
-        "Politics"
       ]
     }
   ]
