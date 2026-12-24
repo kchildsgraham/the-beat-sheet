@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T08:25:37.949917+00:00",
+  "updated_at": "2026-12-24T15:51:09.674270+00:00",
   "lookback_hours": 72,
-  "story_count": 30,
+  "story_count": 26,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,16 +17,33 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "NBC News: HTTP Error 429: Too Many Requests",
+    "CBS News LGBTQ: HTTP Error 429: Too Many Requests",
+    "CNBC: HTTP Error 429: Too Many Requests",
+    "Queerty: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "summary": "AI is accelerating cyberattacks — experts warn of even more damage in 2027 CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
-      "published": "2026-12-24T06:00:02+00:00",
+      "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+      "summary": "Former Nvidia customer Megaspeed to face criminal charges in Singapore CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
+      "published": "2026-12-24T12:31:41+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "summary": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan NPR",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5",
+      "published": "2026-12-24T11:13:06+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,46 +52,22 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-      "summary": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’ CNN",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
-      "published": "2026-12-24T05:27:06+00:00",
+      "title": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+      "summary": "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary CNN",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MbzUwdU9OTGdhY2V1X2p2ck1VZGN6VkdXaUx1RGFKNjFhT21rbFRUbzZYV2c0TlpWNUc1ZUVzTjQwUDM0N2ZoN01GQW9GdGJpTTdJdm5UOWtPS0Z3NkRleElBOGFRb1QtWmxqYndjYWZfeEdI?oc=5",
+      "published": "2026-12-24T10:00:22+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-      "summary": "SK Hynix says it will invest $10 billion in AI, semiconductors CNBC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVByMUNwVlpRTlFvZVJpOTJhOU1hSVBCbTVuREJhS2NmOS1zNkp2cEVLeUN3NWFwMmZla3hUR1g3amlyLWdSaDg2UEhQYktIdEV5akFtU3ZPVi1XRzJ3ck1NRjN2YzBDU1lzUDA5WVdoclFDTnhVcEo4bGdQZXdmSGJVcG5PMlJuOVl1emFHa21BNVJGaElva21rbURXZ9IBowFBVV95cUxQakpkbmdvR2drbHVzVTNtVXBvMDFUN000ZDctQ3huUVliclVtRlJ3c3ptamhTQVBhQ0xYMXZkeUhFS2VvU3VVazR4Nk9POTB4LXQzay1LOXdYY0h4T0lUdmdvbC1LcS01QmZXWXBqYWVrX3NGUVFjQ0t2anZEUWctbGh6MnhPSV9jbkdTZ1pSTll0UkJDS0o0aFVvSF9Oc1BiNTV3?oc=5",
-      "published": "2026-12-24T01:32:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "US finalizes policy easing curbs on compounding of unapproved peptides",
-      "summary": "US finalizes policy easing curbs on compounding of unapproved peptides CNN",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RM0ltNFljLVg1eHE2X19ocV9mMGNOWEwzTlFSc3QtbzJweVYxeER4ZEotaWNNV0RaQXRJZFdZbWZCakwzWWZoZV9UZkFVMER6dlYzM3hoTFRrVWdraS1adXlTR2xZVjE2eVBHd0g2U291cmpV?oc=5",
-      "published": "2026-12-24T01:09:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "summary": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NbHVTQkVkNWZ2UGI5S2VENGJhTGVucGhvU3l1cU1jLWQtY2Z3Mm5NbXhyUVQ5am1NelBlV0hYTnpMbVZTcHFQdmFNVTRSd3IwdGh3YkdRdlc5WW5yaFhlLWVGaFNzUWZzbGRXLTdoQXdjd9IBd0FVX3lxTE9NSnJXSUY4c2RxdkJ5ZW9pNmxtVlBjbWJjYkhyM0hWRjREMDJRTGMxb3BreFd5aVlYZHFkWDVRbUd2TTJSdlVybUI4NGJqNmx4X3FPUDdncTZDMlR6M1B2Q3o3XzRtVkRUSEFDU0pfaTVFWmlqbHY0?oc=5",
-      "published": "2026-12-24T00:16:00+00:00",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "summary": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable NPR",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXNjcHVqQ3VKTURCVUFsSlI3NVl0ZkNsS29Eci14T2dYbnpacm1ZLVR3UF84VklPbzM3MVFkblM4SGhDeUFmZHA5cndYUVpadTBGUlA0cjBieVdHUjBGZmxta3BLbVYtN2hFTlg5Z3dPejV1V3lR?oc=5",
+      "published": "2026-12-24T10:00:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -83,24 +76,36 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "3 killed and at least 3 injured in Texas warehouse collapse, sheriff’s office says",
-      "summary": "3 killed and at least 3 injured in Texas warehouse collapse, sheriff’s office says CNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5",
-      "published": "2026-12-23T23:17:47+00:00",
+      "title": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station",
+      "summary": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xOEhWQmNRcHJQRXVfX1BIYm1XOEVFUVlkNUtqbjI1cUw2R1diWXczdU1rc2dwODB2TUJubllNcDUyUlA3cUtoT2ZSVHFKeTVvam4xM19NX0JtNGhycnV0cEtKNzhqVzlHUTlrMVJleDF5Q1N2V3NVSWtYSHM?oc=5",
+      "published": "2026-12-24T09:00:20+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
-      "summary": "U.S. and China extend trade truce by 6 months in surprise announcement NBC News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5",
-      "published": "2026-12-23T21:18:23+00:00",
+      "title": "Human remains found by hunters in Westmoreland County identified as missing man",
+      "summary": "Human remains found by hunters in Westmoreland County identified as missing man CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41RTlLMWpRUWg4OHFrTnlmbGRYZ3pBZlg3X0R0aThBSGpZSTJiQVVHRDN3b1p6Z1U0NGphMFV4RDF3dmM3M1gxQzdiRkRmMi1aQy1jR1NmdnROZkRYRDhLeEpvZnNETW5mMExtWDRYRXl3bnB6U29HXzU1UVBrQQ?oc=5",
+      "published": "2026-12-23T23:19:14+00:00",
       "beats": [
-        "Business"
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Who can take credit for baklava? It's a sticky question",
+      "summary": "Who can take credit for baklava? It's a sticky question NPR",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YOE1iMmlnSHctRFlLN1ZrdHNoRTF5YV9xYWVIOWtSQlYwZDhTUXp3ek01QVFiTTJvUUd4d1J0MXRQOTZ6cnRPcTJGZlc3ZU1jaS1meXVaMVRWQ1BsMWM1WFVB?oc=5",
+      "published": "2026-12-23T23:04:07+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -110,7 +115,7 @@
       "title": "Becerra names former LAUSD administrator as California’s first education commissioner",
       "summary": "Becerra names former LAUSD administrator as California’s first education commissioner EdSource",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlBwNnJxTGlaSF9Lb1J5bzVhYy1pc1NnQnRiYjhRbkRqeWU2N25aODJvOUdmMVNMa0dEMGtEYVF1OUY1amZIMENGazZkNjdhVUNBQks3ZDB4R1ctMkxyeUtFcDk0R0hlWDV1NURYWHZrUERLd2ptdl9MY2psZXRwcy00UVdpUWc?oc=5",
-      "published": "2026-12-23T20:13:09+00:00",
+      "published": "2026-12-23T20:20:10+00:00",
       "beats": [
         "Schools"
       ]
@@ -128,18 +133,6 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Xmas comes early for Heated Rivalry fans, another steamy gay import to stream & all the best LGBTQ+ releases this week",
-      "summary": "Xmas comes early for Heated Rivalry fans, another steamy gay import to stream & all the best LGBTQ+ releases this week Queerty",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdjBGbGxaSHlLdGdOYVNvNGtqY1gtdmp4TVhQeDY5Q1E4cU41QS03UTl1ZHNCLVEtNlNFNTc3S1pWbElGTnFoTHZaZ2J5VHREV0k2bW5hMGZiOE9CaEJkR0ZUdS0zRC1LMGpZdUVFRXZ6MkNKMURrMlpSbFZmZ1VyT3hrSXF2NjI2MjJEZWkyOW1JcFRWZlFGVE5tdzV5Rl92aWVfZUI0SEVnM3U5VUVSYnRjZmVzU1RrdmJ3TS1yZWtPX2tfVGFHOVQ3Qk8yU0lHc1lOT0cwUUsyMkNGVmhKbkxB?oc=5",
-      "published": "2026-12-23T19:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
@@ -152,15 +145,15 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "summary": "Snow and heavy rains are making a mess of Christmas holiday travel NPR",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dDhGRWRsaw?oc=5",
-      "published": "2026-12-23T17:19:49+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Amid spending scandal scrutiny, Ron DeSantis replaces suspended state attorney with LGBTQ+ Democrat",
+      "summary": "Amid spending scandal scrutiny, Ron DeSantis replaces suspended state attorney with LGBTQ+ Democrat Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RNG5nQkVLV2dwQXh5UU1QMVltdlNEc0pBdktTUVpSU2V3bDBGNGYydExXUFZ6NEh0RjhMc1ZKOEhGWjJzaGEzaEgteEhUcHlwSGwtN3V4aWp3WEdMeFljMXE1RkpONS1BaEU2ejgwYUUxUmRVVS1neWVnNm4?oc=5",
+      "published": "2026-12-23T17:17:04+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -190,42 +183,6 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98 NPR",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ud0pZc2RVV293d3JxaTd2T1RCMXlITHZ3VEdLUmlYQ3dBSVpjdV94aUF1ZzlyRHd4WVQyQ2lQUGt1MEFZeDR3OHpfYWZpVkdlQU1HS1RvcHllbnc1TDhhdnVEV3QyTTFoMmJ0eGxR?oc=5",
-      "published": "2026-12-23T15:06:47+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-      "summary": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96 The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
-      "published": "2026-12-23T14:11:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Early morning earthquakes in Danville felt across East Bay",
-      "summary": "Early morning earthquakes in Danville felt across East Bay CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTNDdHZuQlNvNE1ZbUIyNmwteG5uR1B3ZGNyTlZoTjVHc0pKRkxfNjU3RkI5VzlCcW13czNDbjZHeVFhUDhIamN6ajU0djdaVHZKTE5MM3N0OFdCX3pQNm1hMEQzZjVWbW91ZWZiZGhOSEZxd0l0dlljdVQ0a0hqS0pVWUlBeXYwWFhWTEtJTWd0SW1WWE1VZ1pPOA?oc=5",
-      "published": "2026-12-23T10:53:13+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
@@ -251,61 +208,25 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
-      "summary": "Did your holiday flight get delayed or canceled? Here's what to do first NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1RxTG9rRmZqbFR0SGllbHplVmxQem56RXB0ZnJZM3ZsWFdXUXBVRmhTckFxSjYya3FlNlBudThSanVVaFJpbEhFTzZlMGgzbkxFa0w4WUV0Y1A5c1UtQ3dmUXVjd2J4dWJQb3lJS241ZGxhUFd6dUtHdVdEeFlSMV9laW9oelZQclQycTFUU1llNldFa2V1UHVMNFZMYXZqTjRVQXo4Nl8?oc=5",
-      "published": "2026-12-23T09:40:59+00:00",
+      "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+      "summary": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96 CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0lHa0ZZNjgyTng5UElsYThwNk9UUjRES3lzamJ4R0lVc1Y4cjlZU3lhRnBqVERzSV95RzA4a1llQk9RTnRaOE5ablFlbGxzZlUybVRWN1M2S3B2S3NsYU1QeGpHdGhENWZTWHJNeXNfcWhXME5yUDdjY1VKMzNzVHBiWHpFSXVYeGc?oc=5",
+      "published": "2026-12-23T02:01:00+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Kinky man with a non-kinky partner asks other mixed couples how they make their sex lives work",
-      "summary": "Kinky man with a non-kinky partner asks other mixed couples how they make their sex lives work Queerty",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQW5aeFdRRndBSFFWNWZQXzAtRVRLLVdkaUZ2d3ZfU0RZV3U4bW16Sy1TQk1kb3pPLWNOaEtRZnhBREhmdkxKSENLTHc4YzJIUkxVVmFENmpjTGk0c3pselh3TU9KUVluaDl2bEZ0VzlEbTBRaUdNYVlTZEFwLVJadGlOdEt6ZVhkbDR6N0hFTnJlZWdIMDdNNC0zMmNMb3RCR28wclZPRWNiUFpnR3c?oc=5",
-      "published": "2026-12-23T01:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Driver shot along I-580 in Pleasanton dies of injuries",
-      "summary": "Driver shot along I-580 in Pleasanton dies of injuries CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOWdXVWJ4UzJvWE1STEZ4RUJLbTNHUWFJNjhFc19ocFd3NHpFV1dkR0t6XzhpTW5Pdmw5T1NuSVdqZk0zTFRxSXJHUnRfb2Y0XzRUSl93SHB2aXFDRW10WTdJR1RzZlg0UXBkWHZZUnEyNld0SHgtYUFFQWdzNWdQWkpsRjNCbUVHd0hnVXpGYkZoNmRMTHl3VA?oc=5",
-      "published": "2026-12-22T23:21:20+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Rachel Maddow refers to Donald Trump's actions as \"flaccid\" in blistering yet optimistic interview",
-      "summary": "Rachel Maddow refers to Donald Trump's actions as \"flaccid\" in blistering yet optimistic interview LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODBDNllwRkF5bTMwMnk5aUlCMzY2Slp6UlM4OFRLMFFsak1WeXZfZkF4UmNvbVFkQTdhLTBYQVRLWW1sSTZSWUNBT0ZlbVhzRzF2aXI5YV9yX0xid3FXeFoyRkxvVW5ZZ2U0NThfMGhJRGtmZmxUQXl6RE1sVVVnbWppeDlNVGNMTEhZckRKeWFyTzFxMlZaTXNXbU5kbUpfNHZHci1ybHJweHVBeDVrTjllWlBBTF9aZ1UyREEwNG91dw?oc=5",
-      "published": "2026-12-22T23:00:49+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
-      "summary": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVdoZ3NZNHEwSGJBbFJkemN4TW1RVjAwWXU0Vmc4TS1lcGx2Z0NkOWZuejZ1Vm4tSE94dld0eHFvT3NZNnFsV2xtZ1FURHlqUVhCODZJRFkzYVZ6QjJYSkJVM25DR0piYmNaOU1pSkhzRS1PX3lyXzQ4WHZiYWhkcG81RDYwV2s4Z0Q3ZGpqbFQwRDlTa2E3Z0o3Q092V0ZheURRcnhEMXNrRjg?oc=5",
-      "published": "2026-12-22T22:00:00+00:00",
+      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+      "summary": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96 The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
+      "published": "2026-12-23T01:36:34+00:00",
       "beats": [
         "Politics"
       ]
@@ -321,18 +242,6 @@
       "beats": [
         "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
-      "summary": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
-      "published": "2026-12-22T17:59:16+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -360,6 +269,18 @@
       ]
     },
     {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
+      "summary": "U.S. ramps up military activity near Cuba as tensions with Havana escalate CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RVkdKYWg0eTZDcVk0U3l2YmF3OG1TOUI4NDJBWC1WSUJvSjBlTDc3Q2dnVVJtc0NQNFBhN3hWek9lQ0RDTHA3X2QyakNSY2FTVWpSLW44NXk3OVNMdW1LcF95SURZUFlnQ19scEhremdnS0c4RXhMemFoV1BHUQ?oc=5",
+      "published": "2026-12-22T14:22:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "Education Week",
       "source_feed": "Education Week",
       "lane": "General",
@@ -382,6 +303,42 @@
       "beats": [
         "Politics",
         "Schools"
+      ]
+    },
+    {
+      "source": "K-12 Dive",
+      "source_feed": "K-12 Dive",
+      "lane": "General",
+      "title": "Seclusion banned in Missouri district after DOJ investigation",
+      "summary": "Seclusion banned in Missouri district after DOJ investigation K-12 Dive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSXhpVDhPSDhON2k3WjdaUnFlWWRaSGV5bUJVWnpVNlEwZFFtSVFvcHgxVGk0eF9pemkzOWM3LVVGQ1lZcElYOVdhS3dWMHBra3N6ak1DX3lvVlJ4dHhiVUUxcEtMTGpEVTFRajU3NEsyOGVwZ0trbWxfalU4NTVLb19uM3BWYUtYdWF0NDdRNldtTmZyLTVvbEM1c21GLWs?oc=5",
+      "published": "2026-12-21T22:39:14+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Big Tech Settlements Could Mean New Funding for Schools. Here’s How",
+      "summary": "Big Tech Settlements Could Mean New Funding for Schools. Here’s How Education Week",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NWeklRbVdLSm54NzI4QXZlZkZjbE1rMFc0R0RxUTVSc3lEVFZoYi1mcGZIa0l3MDB0M29uUkZ6ckEzVHNCNHktS1FlYjRwcVh0WExCMWxVYnp5b3ZWZl90QlhEZWZJUWx1OUd2OGRDTTkzdjZDakZOZDA4YU15ckhfbk9hN01hZ3FsVFhBbEtZQjBrUEJhMzZfOWxZUGdjRnN4ZXBUaGR5Z2pFamxTNnZB?oc=5",
+      "published": "2026-12-21T21:09:14+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Christians are trying to raise $565K for Kim Davis but no one is donating",
+      "summary": "Christians are trying to raise $565K for Kim Davis but no one is donating LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYUFKWnpFYUFZOXRWQUk4ejM1QW1xOFVxRVpiVTdpeFdrdkxXSG1oZzNjRUM3U0VWYldEYjhZb1hIMlY2a0xhSmU1WURPMGRES0lyYTFZREJCOW01Q1B4SjZtdFI4XzZWeDNhSkNtcmtLR01pQ3RlYmlBcml1N2V4OW5PVTYzWUtlaWYyT2I5dTlHYzFUeHEtdVI3T0gteGN1N0U5ZUVsc0pzaW43N3c?oc=5",
+      "published": "2026-12-21T21:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     }
   ]
