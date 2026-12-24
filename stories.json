@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:09:51.276629+00:00",
+  "updated_at": "2026-12-24T01:42:15.732181+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,15 +20,87 @@
   "errors": [],
   "stories": [
     {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
+      "summary": "Judge Pauses Trump Administration Effort to Deport Somali Refugees The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2tBMFBaazVaeENTb2cyYTlxVGFRTjJJeXhIQUZ2a01zT2RKMHdEOHZ4NWJqU3ZWSmE4ZlljUTBQcGgta0tUcllBb1FfYndLcHQtTERKeHFsSmx6U3N4U1dBeHYzaFJlLUVoeUNqSTFDMjhGOWgzRExoYWRZODh1SVN3OW5EejYyYkdVVUlvQUJ0U00?oc=5",
+      "published": "2026-12-24T00:05:57+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "summary": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxUSllNUVU4bzlNem1RTHUySjZLQzNFZWVHdTFNbHNZcmlKQ0ZoMjlFUkpHZWs4OXBDSFlsTno5bG9xR0tFQTlXZmxYclVJSmZ6LTRZM190VXpNQWllSXU3bFVZQTNsd3dKTkFwM193WmkxNnFiR2NwdEVhY2JmYy1oNmFVRjRWSmfSAY8BQVVfeXFMTVJhZm8ybk9Xc1FnTVU2Zlg3UHNUbktKb1dMZzNwUWZjTUVjQUFaaHh5dXl6WHphUzNMak5fSFB2Y3FzTkdGUGwyRmU0UmJ5UnJiaHpwSUdTdmtoOVlPdFVyVmE5RFJkRERaWGx1UlNiS3RSbU84aEFlS195aXZCMC1reXlvV0ZiUnpRRjdOWGc?oc=5",
+      "published": "2026-12-23T23:58:09+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
-      "summary": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia CNN",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
-      "published": "2026-12-23T19:58:00+00:00",
+      "title": "3 killed, 2 injured in Texas after warehouse under construction collapses",
+      "summary": "3 killed, 2 injured in Texas after warehouse under construction collapses CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5",
+      "published": "2026-12-23T23:17:47+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+      "summary": "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings CNN",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LVFBjSk9kUHo3MUk3YmRJdGxJMzRpSXQ1Z3M0OUNjY2oyQWU2MldOYklOamVFVjRSY2ZMdzBqdDFsU1RwTjJoTUQ0amJNdnEtTTgtOEF6UTVhS0Q2LUE0NzlMdVNoNEVXejZQWGM5RWhVZw?oc=5",
+      "published": "2026-12-23T22:15:58+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "US and China extend trade truce by another six months",
+      "summary": "US and China extend trade truce by another six months CNN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
+      "published": "2026-12-23T21:41:20+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill CNBC",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
+      "published": "2026-12-23T21:05:15+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "Becerra names former LAUSD administrator as California’s first education commissioner",
+      "summary": "Becerra names former LAUSD administrator as California’s first education commissioner EdSource",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlBwNnJxTGlaSF9Lb1J5bzVhYy1pc1NnQnRiYjhRbkRqeWU2N25aODJvOUdmMVNMa0dEMGtEYVF1OUY1amZIMENGazZkNjdhVUNBQks3ZDB4R1ctMkxyeUtFcDk0R0hlWDV1NURYWHZrUERLd2ptdl9MY2psZXRwcy00UVdpUWc?oc=5",
+      "published": "2026-12-23T20:09:18+00:00",
+      "beats": [
+        "Schools"
       ]
     },
     {
@@ -44,64 +116,15 @@
       ]
     },
     {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect?",
-      "summary": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect? Education Week",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2hHX3BxcUk5RUE4M0RFSDhIQWNpZHNiQThqUHFnOEFRWDdPLUs4RFF2Njk0WFhkdTI5eVBmREhvWXhWeTJJRHhIRmstX1QtVEVWQWVSMlBqRDN4aU9ZZzFhdDFmWnZXRGxFTE8wMnVRX0c2a21Ud2laVDg3enZVeFFVUV9Ham42Y29EVWgtU3JocDNIelpjdW53NlU1cTJza284X2VCTjV0RjNKZ24zRUx6OWZyT1YzQXNPLUF3?oc=5",
-      "published": "2026-12-23T19:39:00+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Trans girl sings stunning national anthem at Minnesota Timberwolves game",
+      "summary": "Trans girl sings stunning national anthem at Minnesota Timberwolves game Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91SERHZUNJQ25hQlVlZ1otR3BfdFREaDEzSFJ4eGpJVml1dUw1RWMwNVNBOGZLUnE1dFVrVjJvMXFjZDZOQUNGRFVtWmo5RzVtbHRjSU8zZUYwcVVKQlNRRV9VV2NzcU5Dem03Zm5PTnNoaFRRbzVCdg?oc=5",
+      "published": "2026-12-23T19:15:04+00:00",
       "beats": [
-        "Schools",
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US",
-      "summary": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US CNN",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEZLVkx4aE9VVmN1VzBWcTNkb1lrMHZOX2FlSGNSRXpYeURTVjJSenQ1ejg1SElaOENuOV9wc1ZMWmp6NFdod1R2aFJ5UU9HakZic3hXNWlrUnhxTktuR0hjZklpQmNtUTJfNU1kRlJLQzMtSXVXd1lZWGxZYS1kdU5GcnJJLUNlOElITFlmX2U?oc=5",
-      "published": "2026-12-23T19:37:56+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "Becerra names former LAUSD administrator as California’s first education commissioner",
-      "summary": "Becerra names former LAUSD administrator as California’s first education commissioner EdSource",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlBwNnJxTGlaSF9Lb1J5bzVhYy1pc1NnQnRiYjhRbkRqeWU2N25aODJvOUdmMVNMa0dEMGtEYVF1OUY1amZIMENGazZkNjdhVUNBQks3ZDB4R1ctMkxyeUtFcDk0R0hlWDV1NURYWHZrUERLd2ptdl9MY2psZXRwcy00UVdpUWc?oc=5",
-      "published": "2026-12-23T18:45:15+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "summary": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5",
-      "published": "2026-12-23T17:56:08+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "summary": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84cDJaaGFIako2Ym0xY2hGY3F1anBxbERObkpENm85QTRpaHdKTWpYanJyNUVjQ1hHLU5fQkY5dVNwbWJXYjZPZ3JNSHpfQng0SmhsRDJaZnpTNVROc3lkTDJ30gFnQVVfeXFMTWhGektrMExDcWlaWjRyNnNBY3VPV0JwdGVlMGpGNWltSU4zbjhTSGVHV2RoejZNbV9sb2dFQm1MR1RaVDYwcDFSbjM1UjNtZktob1lJcDdHdFdlbGhpcmxpNEp6b1hVdw?oc=5",
-      "published": "2026-12-23T17:36:45+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -117,25 +140,26 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Mahmood Habibi, American detained in Afghanistan for years, declared dead by US government",
-      "summary": "Mahmood Habibi, American detained in Afghanistan for years, declared dead by US government CNN",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVU5QSnFXVEJQUTYwb0cxT21IYkZJN1J3a19ucjg3T2ZkQ0hyNVdYWWc4ZjM0WmNkYVNvbkNMZ1psVDVENnpqeExHZHBLa3JVMkp6QV95QS1NRnY0WUd2U1JLdlBKelpfS2RoTVA5NU4tRUswSWRmYzl1c3JqMTdta3hpNU5WbkdK?oc=5",
-      "published": "2026-12-23T16:33:23+00:00",
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Lauren Boebert slammed for her bizarre \"smokescreen\" excuse for quitting Congress",
+      "summary": "Lauren Boebert slammed for her bizarre \"smokescreen\" excuse for quitting Congress LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVppVFBCSkM0WklNWmhvZG9QemNrc2RFMU1CcHZvSVRVSTVQanY5UE8yM1dnVHZva251YUpMaGJaeUNDYm0tbGcySHY0TndQZldhWmxMUnFyQVZ0b0ZTOFBVZnp6Zm1yYXFibEFWaGs2ZXBkT2pJWXJFY3R6cThEemVZVS02OGhSYUJjS1ZsWDhXN1h6MUV2R2lUeDdjclZnSkpzenZRU2ZaSHJSeEpFVlc1WmNVcVZPTEF6WXRGOERIUlZo?oc=5",
+      "published": "2026-12-23T15:54:03+00:00",
       "beats": [
-        "Politics"
+        "Politics",
+        "LGBTQ+"
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
-      "summary": "AI brain devices could enable \"mental surveillance,\" some experts warn CBS News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ?oc=5",
-      "published": "2026-12-23T15:34:48+00:00",
+      "title": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
+      "summary": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVEVTSk1BTWZ1X24xQktsVzdIc0o3ZUhBNHQzMERhVE5qMmZObkh3clBINlhnMGlJejlQdUtIUHB5LUJQZGY3Y1JhN3VNU3RYX0lMc1FuREJydHlfUzZnWlNkSzNNbWZCV1J1MmhZMnpCSjlqUkRVVm9aa0owNDJFT0hvRDhDeXdUNjlHNEc0RTlyRDZIUXE0V1NxeWNtMk5naThwMGJPTTRGVkJNdHdDX2Qwdi1CZTFVX3JacUFFZk8?oc=5",
+      "published": "2026-12-23T15:24:27+00:00",
       "beats": [
         "Politics"
       ]
@@ -165,6 +189,18 @@
       ]
     },
     {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+      "summary": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5",
+      "published": "2026-12-23T14:17:06+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
@@ -174,6 +210,18 @@
       "published": "2026-12-23T14:11:00+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Early morning earthquakes in Danville felt across East Bay",
+      "summary": "Early morning earthquakes in Danville felt across East Bay CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTNDdHZuQlNvNE1ZbUIyNmwteG5uR1B3ZGNyTlZoTjVHc0pKRkxfNjU3RkI5VzlCcW13czNDbjZHeVFhUDhIamN6ajU0djdaVHZKTE5MM3N0OFdCX3pQNm1hMEQzZjVWbW91ZWZiZGhOSEZxd0l0dlljdVQ0a0hqS0pVWUlBeXYwWFhWTEtJTWd0SW1WWE1VZ1pPOA?oc=5",
+      "published": "2026-12-23T10:53:13+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -228,30 +276,6 @@
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "Rachel Maddow refers to Donald Trump's actions as \"flaccid\" in blistering yet optimistic interview",
-      "summary": "Rachel Maddow refers to Donald Trump's actions as \"flaccid\" in blistering yet optimistic interview LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODBDNllwRkF5bTMwMnk5aUlCMzY2Slp6UlM4OFRLMFFsak1WeXZfZkF4UmNvbVFkQTdhLTBYQVRLWW1sSTZSWUNBT0ZlbVhzRzF2aXI5YV9yX0xid3FXeFoyRkxvVW5ZZ2U0NThfMGhJRGtmZmxUQXl6RE1sVVVnbWppeDlNVGNMTEhZckRKeWFyTzFxMlZaTXNXbU5kbUpfNHZHci1ybHJweHVBeDVrTjllWlBBTF9aZ1UyREEwNG91dw?oc=5",
-      "published": "2026-12-22T23:00:49+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
-      "summary": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1VzajJYdFlEa043YVRubHNTaS1wVVptNlM2TzR4Y2ZxVjN4V0lwVEI3VGVSVGhwc0plNmxQM3RhQ19qcUI4cWZFM2o0cDZLZ0JIUHdDV2tQeXJPSnh4dlFnR0xtNERFdzVpR3dUaWRMb2kzUjE3TUZfdFpPNFFDcC1vcC1Ybk0wM3V4ZmdsZEJNdGdKcUZuMUUxX2lwSFdIemtLM094Rks5SFpkOEtUOU9R?oc=5",
-      "published": "2026-12-22T22:08:28+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
       "title": "GOP lawmaker wants to regulate AI… by banning marriage",
       "summary": "GOP lawmaker wants to regulate AI… by banning marriage LGBTQ Nation",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTBnTXZBQ1JKUWd0OTFodnVGMjZ6ajVTbnltRlh0cVlVSW9KeHdoajV6WUdaV1VhVkh2bXl1N1RBdjhpbHdyVXpTckhRUUNRdEtROUd4MU1IckNkS0JsN2VPT18tdDE3cXlOeGI5T1hHc25vZmJwbVc3Xzh4aUhqWU1KTXpNdUd4a1BPOHhoMWFxa3NRTDB1d0I0NFJaUllNWGhFTjZCQnZBMTBLdFUzVm1PVEZVOTROM0JpWk44QVBwNE1KSS1mcmJQMlQ?oc=5",
@@ -270,18 +294,6 @@
       "published": "2026-12-22T21:12:06+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "summary": "U.S. Chips Powered Iranian Drones That Attacked American Forces The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjaEZicFVyNk92ano4cEsxY3JlTjBZSm5tZUxYRDVqRGpPUGp5eC1vTmxPQjBoVVB0Nk1NS1A1RndaV2xoZ2Zqd3JxaG1WWm9HQkhXRUpQUHBXZ2RuUzM3RkE2ZzZtT2JRZnZhRGtUREVaaVBqckVyMld4aWhpdUk?oc=5",
-      "published": "2026-12-22T21:00:05+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -359,29 +371,15 @@
       ]
     },
     {
-      "source": "EdSource",
-      "source_feed": "EdSource",
+      "source": "Education Week",
+      "source_feed": "Education Week",
       "lane": "General",
-      "title": "UPDATE: Parent reportedly arrested by federal agents outside LAUSD school",
-      "summary": "UPDATE: Parent reportedly arrested by federal agents outside LAUSD school EdSource",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXEyM3B1Z0d2VzEwZ1NXSXBpWXpzVVE1TU8tNE5oZGRVTkVidTRFMGt0QUZtZmlvclZrNVV6WEJCelVPZDh4Z1piS1BZSWY1ZWtFQ0ZCT2ZsYnY3aVp6RkJjRnpOeVRSUVozWEY4Z0xUeDNPOGJkeDA5T3I1RjJBbENFZURmeGt2VW5SWldNSHpQa2JzZ0p3UVdR?oc=5",
-      "published": "2026-12-22T04:05:13+00:00",
+      "title": "How to Support English Learners Who Have Had Little to No Formal Schooling (Opinion)",
+      "summary": "How to Support English Learners Who Have Had Little to No Formal Schooling (Opinion) Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ05VRlAwS2o3MmIyLWxTSXhmQ05rNTk2TUNJODg4dGhuM0lQMVV5dEJ4S3RUdXFlcW5lSHRBaWRXY2Nnd3c3dVN2SGhYSjhGdHVfTHBuWHZ1UmNhY3VqSGc4WnJ0NkU4VklBV1F3Z1hQUFFuTXJOMENjUlhDWlVtWWdLekFkMUxIQVFqMmhuV3lNbmI5aS1fTVFwcWlUQTNGNDZHUXlrOGVBZThxTWJnckVVLVA2MnFlRHFOOG8xQjNXaV9YbncybEdjTQ?oc=5",
+      "published": "2026-12-22T07:24:04+00:00",
       "beats": [
-        "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Senate rejects Trump pick for EEOC who wouldn’t say pregnancy discrimination is illegal",
-      "summary": "Senate rejects Trump pick for EEOC who wouldn’t say pregnancy discrimination is illegal Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jeGRBWGtoTERsQzVDLWs1bGNYb1kwbG1aSGVkNzM1YzU4dWU1UVRJMjk5a0FCalR5MW1XaFMwc3hiMVQxWDhSVXNvN2lMUjgyZldzU2Q1eVJ3OU5BU0VzN1B4T2hLVDhmTm53cmotOTU1NjZPT2ZJczJvc1dxR3c?oc=5",
-      "published": "2026-12-22T02:30:08+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
       ]
     }
   ]
