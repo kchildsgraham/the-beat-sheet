@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:34:36.806011+00:00",
+  "updated_at": "2026-12-25T08:41:38.752026+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,6 +20,54 @@
   "errors": [],
   "stories": [
     {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "California encourages Colorado River states to follow its lead",
+      "summary": "California encourages Colorado River states to follow its lead NPR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGhUZENhQmhIc3RIeldkQnozTTc5MENPUjJEWHM3MFpMUWYyeXVvcWl1WC1pbUVPOFd6QVFuWEpPMVdmaVMtYmJqMEFWQ0stSHlVYzY1OWxTZWtHWTZJd2FGdVRSZy1uMmpNVkxnc1R0M3ljRXFvc09fQ0kyaGxYVmcxUVg5bDVOM1BPYUtfUVExS0l4ZGJqMWpB?oc=5",
+      "published": "2026-12-25T05:01:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Japan to boost support for US military bases by 50%",
+      "summary": "Japan to boost support for US military bases by 50% CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
+      "published": "2026-12-25T04:50:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church",
+      "summary": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xY3UzakpGZ2tPc3kyeDItbjNxa3JyWllUczdTbldzYVcwN2dzdXJBcHpRU0xCNmZ2NTIxVm0xWVFVNTNUY0U4YTJuckhwWXUxN0tEU3ZzcXZMWk5sRVhzdTRReDB0aGZjdXl2THF3?oc=5",
+      "published": "2026-12-25T01:08:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "summary": "AI chatbots quickly abandon safe medical advice when pushed, study finds NPR",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUZjeEpvYVYwVTJvTkhVNUpNTzhCLXpwRmJIUUpMRVdFLWV6djVsMl9LdGFMRjE1b2hlQkxXY29KLUlOMWJxUEJ6bGFSTzJYdGVYN2dXMnc5ZjZZQXpJUmZzcDlBQ0xPWW5UMmFQelZiVm1KUzZFUHN0ZlFGdFRqdFozYnRPTDdjd2xVZHd2ZkFKMFY1bVM2OENVMVNxMi1IS3NFUDdQUlhPR015aGRWOUJEMmtDX1E?oc=5",
+      "published": "2026-12-24T22:41:50+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
@@ -32,25 +80,13 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide",
-      "summary": "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
-      "published": "2026-12-24T21:56:13+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "summary": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel NPR",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEwtYWhVMWRxZ0E4bFJDSzd6bEN2dzRwWjAwNkxMUGdEdHhHMkRwX2U0dnMyam44SGVxUVZtTW0tOHhZSkViSWJsM0xxYTVYOUtQNmc1NnFMVlE4WnpxdlZOZ3FqSTFQUWZkOGF6azNOODJZX3gwM0ZqamdmNlFjcVpXQ2FRQmwwZzVYbG5yamxlMnNXNU9seTUyaUZuNHRZV3dNOEctdTJKa3A5?oc=5",
-      "published": "2026-12-24T21:27:24+00:00",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "summary": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWJlOU1ZNHR6LWJDZWRsYmpCRVYwX1BZeTlkV285TFRxTGRnem9peklNeWU1LWVxaFdMNjJBUV9yeFp6R1RoWTBqZnNKUHlOcnNacTRZV0xPNkNyMU95VlNDdjFsTFo4LXBxQzlic0xrUnZSNXFVUEcxTkp5NlNKVEVyS05HQk9UaUxIZHluSlEyMGtzdUFsUlUwblQ5XzhnaENNMTh2Zm1hVW1oYW9FRjk3T3dPcC1rTG5ZSg?oc=5",
+      "published": "2026-12-24T21:33:59+00:00",
       "beats": [
         "Politics"
       ]
@@ -65,42 +101,6 @@
       "published": "2026-12-24T21:23:37+00:00",
       "beats": [
         "Business"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-      "summary": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained CNN",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DenJrTG5qMk5rRC1pU1M5TFB3RjhtbEFPbWUwZ0kzMHJlcW5fOExKaXBlT3p1VllnUE9tSWdjUi1lTm1kM2gwNVFJTTBTLUs0TkN4eWRPVEVxalFGVngwaDE5cHpoY3dvcnpiVnpvLW90SkhMd3c?oc=5",
-      "published": "2026-12-24T21:05:29+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry",
-      "summary": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFhSaU9xVUJlSlV6ZTI2NV9NS0ZNQUhVa1UzeEF2ejdFOVJDRzhGVmtoaXFSTlJZQWQ4WlFxUS0yZWF4VjNjeDk2VmJTNFk0UmlObHJ0eXNJak5LSjcxcHo0UF9SRDM1ME9ZV3o2TndfdGhJcVA1d0RsbFMxSVdmeHhKV2VmQmNGcFRUaVlRLTd6X2RSWXpvdHlTd3REZVdvM251eUV3czkzTXlDVVkyOGx1X2o?oc=5",
-      "published": "2026-12-24T20:35:10+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene",
-      "summary": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene Queerty",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlBmVDE5bFdTa09ZZ2YwYTBRMnRUdVNCOGtHZ1NoUmFpOFR5WkpzQkFWUTEzNHdsT1V0VS1EODA5TjZVWWVHeWIwTFpmd2Nrd2Q5dWZZamxSVkZua3dDVlNTZ0g2b3dQdlhVZTlpVGc4TU84VUM0UmdzRVhlWUlwUWk3Zm1hMUJibExKaUpIQk1fdUh2QjRUeDkxZUgzSEhrWU11eHRoOTRXbDdiZjBUVmI3OUlMR3ozdEhOVG01bEtWRGI5LVFyVmZ3OHY?oc=5",
-      "published": "2026-12-24T20:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     },
     {
@@ -131,22 +131,22 @@
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
-      "title": "The 20 LGBTQ+ characters from 2026 we couldn’t get enough of",
-      "summary": "The 20 LGBTQ+ characters from 2026 we couldn’t get enough of Queerty",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa21ycUV4My1kTEcyanJlV1JzN1RBc0U3WmpvVUF2dTJDTFpUa0ZQdUwyMC1waGF3WWlyLV9UcFhaSWpzaTFWWGNKajZnc3VhRnhtYUpteElfanplVy1sQUl6VkYyVGFyVHBJMjJPRmVUTGR1dTV6WkQxQ3ktUVdlOHhmRTVNS1RSZmc5QkhwZXJWWGllY3ZB?oc=5",
-      "published": "2026-12-24T16:00:00+00:00",
+      "title": "Caked-up Santas through the years, for your viewing pleasure",
+      "summary": "Caked-up Santas through the years, for your viewing pleasure Queerty",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWIyMXFqbFQzcURpYmtDT216bnFfdU5GQS16U3RwbWN3Uk5rZ2RVQUVUQlZ6SkRqd1hJdmZrMlZwMjBfb212aU8wVXVvTURhV2k3d1Y2YVdlUS1mdTZqTlRmWnlGQThRTEpiWTJFby1Ma3B1QWs5ZzY3eXQxcnFQV0ZEQVlncUVmQVJaSDJaR2dNU3da?oc=5",
+      "published": "2026-12-24T18:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine accuse each other of violating Christmas ceasefire NPR",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUNZTG5UeVFMNFZIa1ZqN25lOFJDZ01KRUVBN3ZpS0c3VGpDYk5TemhZZTBubWpWWVlXV3dJSEU2RXhMLU54SVBjS05kdGd1SDVETzFPWW9zRFNIVUViRlhfNnp0SVpBaW1lVVJiYXdGNmdIU2ZsclM5cnpxVmdUR295QXNXbi10Z2E5SW9UWXU5TEJwUWstbjVsMjRVc3l1SXpHdjZPcFhRR1p1eXVyV1ZucS0?oc=5",
-      "published": "2026-12-24T14:40:34+00:00",
+      "title": "Maybe Santa came early: What investors are watching heading into the final week of 2026",
+      "summary": "Maybe Santa came early: What investors are watching heading into the final week of 2026 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzRibUktOUtIQkFDd1BDS0pRa0JMWnJXSlp3ZUtkSTh2cWhJOXdrY1N2cFRkcjFFMUJHVGQxZzlXcVZINi1MdGxZM0VCREtvYnFnNUxHMVZQOVFrdnhpcGgtWXRjRV8xRVczYkpsZjEtb1ByVUdxeGtRbnU0YlowS2ZRSDdpazBLY2hZWm45UWpfN3B2NUdDdXFR?oc=5",
+      "published": "2026-12-24T17:09:16+00:00",
       "beats": [
         "Politics"
       ]
@@ -159,18 +159,6 @@
       "summary": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ CNBC",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5",
       "published": "2026-12-24T14:19:17+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "summary": "OpenAI to resume internal use of AI model whose agents planned wedding CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODZnXzRuYi1SbXJxSjQ3dnpLVWQxSllHU19fc2QzNVA2WkYzWlp3ZVNPYUlnamhJMlJ0X2U5N05ZY0Q0eHNTQjBnaDlpNUJDWjV3dVk2ZXdZVmJzbmhGSGQyWGlpTUNid2NWYlpWd01BUWJKTmNoUXBmclE2UWI1Y0tDUlRuOVZZa3JLSHVxcjFfVlZTTjRpeTRkN1FCNWY5a3lWcXk2azBNTm_SAbABQVVfeXFMTWFOTXhja1dyWXA5NVc1eFRPU3NCN05RRVZkNzVnZng2U2pWZ1p1LWVYVHFGNTY2QlhpbC1od0stTzlQOFJ1QzExaG9hNXhPZEZKaC02elZGdWctVTVxTmRBRE1hbk91Y2ljVkk4dExETTVwT0lia1J1X19RRWNjSEEtalRuVm8yM1JvSEpuMGF3WTBJMWZfUEh5Q0lMMWN6Tkc2cmlLa3FWSUNjUXpVT08?oc=5",
-      "published": "2026-12-24T13:10:13+00:00",
       "beats": [
         "Politics"
       ]
@@ -191,6 +179,18 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
+      "title": "Opinion | Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+      "summary": "Opinion | Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYOTU0R3FER0RPbXl4QmtETXNqZ2g2TzB3WWIwZkp2YThPdkNHUHhTQVRTRHNqcTZ4RWNPU0NnNFp4VE9OM1g1RjNCd19XTVZaTHFQMTJLVHFVd05qSUliZjNxQ09VODhZRXJWYjY5Ry1FMGJMaEFDeWRneGE?oc=5",
+      "published": "2026-12-24T11:00:12+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
       "title": "Opinion | Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint.",
       "summary": "Opinion | Poverty. Simplicity. Plain Speech. Big Tech Could Learn From This Saint. The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzlzaWVIdkpOang5ajhHVDZWWmh5UmE0WHJWWndDNlN4Q1FJT291T2I5b0UyUlpRS2xkTWlNZ1FDQWVublhPWFZaeWtGTklXb0tPMk5ic284N213XzZseW1zc0IyTXVxUnZtdExsZER4YXVFeG9Hc1JnbFB2TzhNdWRhbWlGdUlz?oc=5",
@@ -203,12 +203,24 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Opinion | My Investigation Into This Strange British Christmas Sandwich",
-      "summary": "Opinion | My Investigation Into This Strange British Christmas Sandwich The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkJpYmNYb2dqYV9MQmFLV2haOUVXaF9IQXFSMkZIWlQ0c3EwWDh3TlhWN1hUT29ramk4OFFIaDR1c3d1OGFGYTdMYjVUeXM0XzdHU01KMDRhOENzSEU0Y0tiMzBoanRTNzIzczR0YkY2N3BaaVoxaFZ2Sm5Fc3gxNmpnV1NfTngtNGVVblFMWXlTOGNtWXhsSw?oc=5",
-      "published": "2026-12-24T06:00:05+00:00",
+      "title": "Michael Jordan had a next-level work ethic. The reason why reveals a key to setting goals - The Athletic",
+      "summary": "Michael Jordan had a next-level work ethic. The reason why reveals a key to setting goals - The Athletic The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEtwblFVVVVMbEJiSzI5TDBkdG5tZmRwb29kdDZXNHoyYmkxalpyWmgxSkVyS01oR2E0OVJmLWlOdHUzNG1BSUs4RnZvNUpsVGVyN05mZWhXLUJIMXdtTk5IZkxvYVlFUGtVdjBhbmFlN2RFRWJTYnVIS1dFYTVGWDlwcUJDbUx5MVBFbzVjZEZWVHkzRTdoNEN1Qko?oc=5",
+      "published": "2026-12-24T10:30:15+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Bay Area DA charges 2 drivers in CHP officer Karson Wheeler's death",
+      "summary": "Bay Area DA charges 2 drivers in CHP officer Karson Wheeler's death CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREEtTGpLdFF1RGFIVHFhSHlHMUFPWG5FelNXMHFwR3B1UFNOVm5Ib2NXcUI1bUViTkVHR1JZT0pwb3dfU3V3VVRhOGFJT1gyUHFOVFBrT2dDbnQwb040djlUZTJKOG5GTHlKMm1OSVVzZXV2WEdBdWpucFF2TUYtOEloMEJKRTNUalI1OFNmWHdaNlg4UDNsd01aX01rdWJ0ZlNIUFUwZkxlQQ?oc=5",
+      "published": "2026-12-24T01:52:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -236,27 +248,14 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Human remains found by hunters in Westmoreland County identified as missing man",
-      "summary": "Human remains found by hunters in Westmoreland County identified as missing man CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41RTlLMWpRUWg4OHFrTnlmbGRYZ3pBZlg3X0R0aThBSGpZSTJiQVVHRDN3b1p6Z1U0NGphMFV4RDF3dmM3M1gxQzdiRkRmMi1aQy1jR1NmdnROZkRYRDhLeEpvZnNETW5mMExtWDRYRXl3bnB6U29HXzU1UVBrQQ?oc=5",
-      "published": "2026-12-23T23:19:14+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
+      "source": "Queerty",
+      "source_feed": "Queerty",
       "lane": "LGBTQ press",
-      "title": "After election loss, Lauren Boebert resigns from Congress early to make Cameo videos",
-      "summary": "After election loss, Lauren Boebert resigns from Congress early to make Cameo videos Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOURIVWNXZ3BUTEVNMjhuVl92YWxBS2pzWHJsb1FwYVYteVVGZldCZUJCc014V1ZlckU0eHRabTJqamdUelpvWjVvV0lPS3dpb2theE1VSHB5YXdxM2tXemVpaTkweWRiZDczUlNhMjRUbnpZd3o3N2k1cjJzZnJSSmlOaw?oc=5",
-      "published": "2026-12-23T23:05:33+00:00",
+      "title": "Gay model horrified to wake up to breast implants instead of the pecs he ordered",
+      "summary": "Gay model horrified to wake up to breast implants instead of the pecs he ordered Queerty",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE1SZFRmRVIzMm02YWVadU1hY2tGWHFtdlRKblpFZjZFeHpPN3NldS1TSi1rcDNxSUFjOUF3eVgyRURyOUFjRE5xWlVtTWV6NHdFenlwYmJPRzlMZjNRSWpJRkZEaDNWb1hSZmZDRG4wd1A3MjBOV2pvYnhFOHdzX19ZSG5CWEJOTVRGczgtbFo0dTlGU0NEaGJqd3lnSWlYdXZYcDlMYlJ3LVR2emJYZlZSbUQ?oc=5",
+      "published": "2026-12-23T23:00:00+00:00",
       "beats": [
-        "Politics",
         "LGBTQ+"
       ]
     },
@@ -273,14 +272,15 @@
       ]
     },
     {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "\"Complete insanity\": Trump rages at people who doubt his \"effective purchase\" of Greenland",
-      "summary": "\"Complete insanity\": Trump rages at people who doubt his \"effective purchase\" of Greenland LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHR4ajN5V3gxanM2ZUsySWVuc3FEb0x1bDdCT05TSkRhQTdjM3pueWEzNExFVHpqVGx1MlZqenZfUnN2WFdFbDdsVFFTWjhVZktONDRUdjBsdG9hN2ZkUTF6NTdqbTRoWkxjclVLTkUwRVNHSVV4amFMOTFxYXRUUVNTU2h0U2I5SXNFaXc3a2p1cURNTFpoeS1qUUlBclgzY3NMOVpJYWh6RnJVZUdZR3kzNjRNRUMyOU94OEg4TFlieDVR?oc=5",
-      "published": "2026-12-23T20:01:23+00:00",
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect?",
+      "summary": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2hHX3BxcUk5RUE4M0RFSDhIQWNpZHNiQThqUHFnOEFRWDdPLUs4RFF2Njk0WFhkdTI5eVBmREhvWXhWeTJJRHhIRmstX1QtVEVWQWVSMlBqRDN4aU9ZZzFhdDFmWnZXRGxFTE8wMnVRX0c2a21Ud2laVDg3enZVeFFVUV9Ham42Y29EVWgtU3JocDNIelpjdW53NlU1cTJza284X2VCTjV0RjNKZ24zRUx6OWZyT1YzQXNPLUF3?oc=5",
+      "published": "2026-12-23T19:39:00+00:00",
       "beats": [
+        "Schools",
         "LGBTQ+"
       ]
     },
@@ -297,15 +297,28 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-      "summary": "Judge Pauses Trump Administration Effort to Deport Somali Refugees The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2tBMFBaazVaeENTb2cyYTlxVGFRTjJJeXhIQUZ2a01zT2RKMHdEOHZ4NWJqU3ZWSmE4ZlljUTBQcGgta0tUcllBb1FfYndLcHQtTERKeHFsSmx6U3N4U1dBeHYzaFJlLUVoeUNqSTFDMjhGOWgzRExoYWRZODh1SVN3OW5EejYyYkdVVUlvQUJ0U00?oc=5",
-      "published": "2026-12-23T18:50:52+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Trans girl sings stunning national anthem at Minnesota Timberwolves game",
+      "summary": "Trans girl sings stunning national anthem at Minnesota Timberwolves game Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91SERHZUNJQ25hQlVlZ1otR3BfdFREaDEzSFJ4eGpJVml1dUw1RWMwNVNBOGZLUnE1dFVrVjJvMXFjZDZOQUNGRFVtWmo5RzVtbHRjSU8zZUYwcVVKQlNRRV9VV2NzcU5Dem03Zm5PTnNoaFRRbzVCdg?oc=5",
+      "published": "2026-12-23T19:15:04+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "UPDATE: New president appointed at College of Alameda",
+      "summary": "UPDATE: New president appointed at College of Alameda EdSource",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZmRFVlpRSWNRa1k4TWk3dG10VkF2M1NyNlMwLVVRdUZ4bldGU09oV1JsX2FGclZ0ZFF1Qlczb3MzSnlncHN4dHQyMElxNEEtLUx3MUFIT0x5ZnZBbDVEaVR6STdEQk4xR0NkbmNsb2NwS0t6dW4tNjZQbkRNS00?oc=5",
+      "published": "2026-12-23T18:20:15+00:00",
+      "beats": [
+        "Politics",
+        "Schools"
       ]
     },
     {
@@ -368,18 +381,6 @@
       "published": "2026-12-23T09:46:00+00:00",
       "beats": [
         "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Magnitude 3.8 earthquake hits in Danville near San Ramon quake swarm location",
-      "summary": "Magnitude 3.8 earthquake hits in Danville near San Ramon quake swarm location CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ09iYjJuVVhCb1NMcnB2VFNuYzU5Q3Jza3hmMktKWTA5TmRRWnl6dlNRajNQZHJzV0RDSjVtN0h5QTYxYXpUemxmRWJFdlluNFhGeThybmZDVmhvQ2hjM0ZiUFczQlpxa1NCeEZ2WEVQV1NiZlpJLWJIdXBWNnVYQlkza3VXaDJk?oc=5",
-      "published": "2026-12-22T23:32:00+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     }
   ]
