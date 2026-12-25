@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:41:38.752026+00:00",
+  "updated_at": "2026-12-25T16:18:01.610194+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,73 +20,37 @@
   "errors": [],
   "stories": [
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "California encourages Colorado River states to follow its lead",
-      "summary": "California encourages Colorado River states to follow its lead NPR",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGhUZENhQmhIc3RIeldkQnozTTc5MENPUjJEWHM3MFpMUWYyeXVvcWl1WC1pbUVPOFd6QVFuWEpPMVdmaVMtYmJqMEFWQ0stSHlVYzY1OWxTZWtHWTZJd2FGdVRSZy1uMmpNVkxnc1R0M3ljRXFvc09fQ0kyaGxYVmcxUVg5bDVOM1BPYUtfUVExS0l4ZGJqMWpB?oc=5",
-      "published": "2026-12-25T05:01:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Japan to boost support for US military bases by 50%",
-      "summary": "Japan to boost support for US military bases by 50% CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
-      "published": "2026-12-25T04:50:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church",
-      "summary": "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xY3UzakpGZ2tPc3kyeDItbjNxa3JyWllUczdTbldzYVcwN2dzdXJBcHpRU0xCNmZ2NTIxVm0xWVFVNTNUY0U4YTJuckhwWXUxN0tEU3ZzcXZMWk5sRVhzdTRReDB0aGZjdXl2THF3?oc=5",
-      "published": "2026-12-25T01:08:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-      "summary": "AI chatbots quickly abandon safe medical advice when pushed, study finds NPR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUZjeEpvYVYwVTJvTkhVNUpNTzhCLXpwRmJIUUpMRVdFLWV6djVsMl9LdGFMRjE1b2hlQkxXY29KLUlOMWJxUEJ6bGFSTzJYdGVYN2dXMnc5ZjZZQXpJUmZzcDlBQ0xPWW5UMmFQelZiVm1KUzZFUHN0ZlFGdFRqdFozYnRPTDdjd2xVZHd2ZkFKMFY1bVM2OENVMVNxMi1IS3NFUDdQUlhPR015aGRWOUJEMmtDX1E?oc=5",
-      "published": "2026-12-24T22:41:50+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
-      "summary": "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy CNN",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRVRYYldDTjQ5OURKTGkzUmx5dThiYnZydmt3LU1UQVNTUVRYNDFkZnpTTkh0TjdKWjJZcUd5M3BZRUloMGtyQ3V1MXl3WlF1YjN5b21KTlR4Vl82SVJNS0hFWHhnWm5xSEZQQ09zNzVUX19FNi1uWGZQRUowZG8?oc=5",
-      "published": "2026-12-24T22:41:16+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "summary": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWJlOU1ZNHR6LWJDZWRsYmpCRVYwX1BZeTlkV285TFRxTGRnem9peklNeWU1LWVxaFdMNjJBUV9yeFp6R1RoWTBqZnNKUHlOcnNacTRZV0xPNkNyMU95VlNDdjFsTFo4LXBxQzlic0xrUnZSNXFVUEcxTkp5NlNKVEVyS05HQk9UaUxIZHluSlEyMGtzdUFsUlUwblQ5XzhnaENNMTh2Zm1hVW1oYW9FRjk3T3dPcC1rTG5ZSg?oc=5",
-      "published": "2026-12-24T21:33:59+00:00",
+      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+      "summary": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVhycnFWWVoxR0VyUzBRYmM3cVJSZFFTcnhHSWFQQk16bUMzZ2R5eTlrcklhckNKVUV2ZHBpUVdYUlJkVXU3MFE2cU1HLUhqRlhYajRHeUVvYXdSclBQazJFbXZXRGxBdkx3Y20yNXJpOGFIMUhsTUZzemJneVhvZVpEdU1CN1hYX1FoYnQ2YUJscERqbmJfX3lWSWJTdlE?oc=5",
+      "published": "2026-12-25T13:59:48+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "summary": "Finland says it shot down a Russian cruise missile that violated its airspace CNN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
+      "published": "2026-12-25T12:53:34+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "summary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message NPR",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kanhoU3ZRZ2Ftc1dEZHI0R3JaT0RmYnJNYUgxRXYzUGI1TWlJQjFablVid01FSGJnYm84R1JtNFpkSnVyZFlaVzNwT3VCMDJoMlhYeDBUMWliT1lHN2l5b0pVUFRycjBudGVubE4tRmVFZC0xWUdtMQ?oc=5",
+      "published": "2026-12-25T12:21:37+00:00",
       "beats": [
         "Politics"
       ]
@@ -95,24 +59,108 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5",
-      "published": "2026-12-24T21:23:37+00:00",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "AI is accelerating cyberattacks. The playbook looks familiar CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+      "published": "2026-12-25T12:00:01+00:00",
       "beats": [
-        "Business"
+        "Politics"
       ]
     },
     {
       "source": "NPR",
       "source_feed": "NPR",
       "lane": "General",
-      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-      "summary": "Small fixes helping cities like New York recover faster from heavy rains and floods NPR",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWMtNXF5QU13TWktOHlhT1V6SnlUOVVfSzh5LW5jSXhpT29SWFl0dnlGQ3l1UjZJN1B3RmFKb214RUlwTDZRMk9HLXFQQ0tYdF9RWXo1eXNJRTdtaU9xQkdUQmhxRzVCRUg5Z0IzaW53M1hpQktuUU9SYWpHTWNzeUk0VTlhUndVSnh0YnczbDBxaUJYc3VKTDZFOGJEVXlpUTdReHRyWXlPREcyOUdzVTNFLWo3Vmt1cGcyMGpYczFiYWx6?oc=5",
-      "published": "2026-12-24T19:39:49+00:00",
+      "title": "How AI companies can avoid paying their fair share",
+      "summary": "How AI companies can avoid paying their fair share NPR",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWxoU3NkYjl0ZFRKUk5TWnQzRU1YTVN1VWlSMFhmOUZwLU12U3pTRVBBUlRUWmMxMmtKOGN1NmxHcjF3YWpxQ0xrWVV5MUVUWmhSQm1aRC00VVpHUkc4RGxMcWJCbFVwTS1oeFVkN1JnSHVxd1R5VFh2aFJxY2RlOW1BdFMwOGZBc0hFSXg3Tm1nYTRtaWg4QkpPYXY4SlNWeWFNTGUyRllaMUwweDNROHJLYkc2czJ4?oc=5",
+      "published": "2026-12-25T12:00:00+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
+      "summary": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
+      "published": "2026-12-25T11:18:12+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "summary": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips NPR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YNXgtQUk4N09YOUZfbmxnamdublVxckFRZk9ZOXRjU1UyY1NrZkVWcmVWdTBQMkhyN3ZPZzdzdG9QNUVHZzhQcm9md3UyRnBBSHNBTEptUmhCWlQ4dHI3M1U0ejZkRERDNHJqSW5HR0V3eGs2T0RodzB1dS00UQ?oc=5",
+      "published": "2026-12-25T10:56:42+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "‘What the actual heck?’: US superstores surprise international visitors",
+      "summary": "‘What the actual heck?’: US superstores surprise international visitors CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5",
+      "published": "2026-12-25T10:00:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+      "summary": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3JGS2JCUU9ZZGtmWWhQNGVmdzVFWWJQaEZQVWpwb2VjMkpsM1Y5SG9LY3paN1Q1a0xhVlMzb1czWjFCUnp5YWV6R0R3VTBsWG11V0FoSEVBOEdWYzY2R1NuMk1pb3R5TWJJZXItdGkxOUdtbmd3QllDdElNWUNkeXJHUG1pZ2ZOUGYtOFU2b2N2NVZWMmxKOC1XdzBDUWY2RjBjTGRZNkFDaVRvVG14STNFb9IBuAFBVV95cUxQR04wUDhPSmw5aFp0LVU1VW5mazhtcGptbWFfSDNoT2lOQlkzZkRYbjZUVWN5NEczUkJrVy1sMGE4U1F2TVU2MlhMZGJUaERHbXZoeUh3a3hYTENOMmFTUW5qZjRqTW9ieG5WbUIwTUFZNUtybjJxYlhsVHQxWHQ2dmxXRlQyNEVxMzE5N0JKa1lXRkRiNE0xOGVMYW9CbXlXcUp6YjdSZHExdml1UjhPY2Vma1R2ZkZv?oc=5",
+      "published": "2026-12-25T05:49:54+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "summary": "Copper faces a $332 billion mining investment gap even as prices slide CNBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5",
+      "published": "2026-12-25T02:26:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Teen driver of stolen vehicle in San Jose dies after high-speed crash into multiple parked cars",
+      "summary": "Teen driver of stolen vehicle in San Jose dies after high-speed crash into multiple parked cars CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHNQTXh1RnZKdmNuYS02bVB6anM5ZlliM1JZUzdhVlJGc193VTNuTk5SZFJHOFpHbVlKVkZSMkdmWXZJd0xuS3dIV0dKLVdobEY1RkVGTS1KRmJreTBQTTBIVHN0T0NKVkRXTG1ZQlZoMlFJZDFkak5GZmJReGR5X3V4X1lHSV9WMnNLR0ZBajVYZw?oc=5",
+      "published": "2026-12-24T20:16:28+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene",
+      "summary": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene Queerty",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlBmVDE5bFdTa09ZZ2YwYTBRMnRUdVNCOGtHZ1NoUmFpOFR5WkpzQkFWUTEzNHdsT1V0VS1EODA5TjZVWWVHeWIwTFpmd2Nrd2Q5dWZZamxSVkZua3dDVlNTZ0g2b3dQdlhVZTlpVGc4TU84VUM0UmdzRVhlWUlwUWk3Zm1hMUJibExKaUpIQk1fdUh2QjRUeDkxZUgzSEhrWU11eHRoOTRXbDdiZjBUVmI3OUlMR3ozdEhOVG01bEtWRGI5LVFyVmZ3OHY?oc=5",
+      "published": "2026-12-24T20:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -140,49 +188,13 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Maybe Santa came early: What investors are watching heading into the final week of 2026",
-      "summary": "Maybe Santa came early: What investors are watching heading into the final week of 2026 CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzRibUktOUtIQkFDd1BDS0pRa0JMWnJXSlp3ZUtkSTh2cWhJOXdrY1N2cFRkcjFFMUJHVGQxZzlXcVZINi1MdGxZM0VCREtvYnFnNUxHMVZQOVFrdnhpcGgtWXRjRV8xRVczYkpsZjEtb1ByVUdxeGtRbnU0YlowS2ZRSDdpazBLY2hZWm45UWpfN3B2NUdDdXFR?oc=5",
-      "published": "2026-12-24T17:09:16+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
-      "summary": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5",
-      "published": "2026-12-24T14:19:17+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
-      "title": "He helped prospective parents with their surrogacy journey. Then their money went missing.",
-      "summary": "He helped prospective parents with their surrogacy journey. Then their money went missing. NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUNxdk1Wa0RESzFoRWE3UWhtejZJNWkydEFOTjV3c3hzNkhWMzBvX3RWUEpZY3ktNEZjODJfRzlHdW52amZCVGV5SFV4dHVWajM1QVJkMENJczhrZ2FKT3RoT0wtaHFDV205QUxkRHVob3kxT1pHTHhUVFRsRWZmVU9oQjVVTDlCNzQxd3hiYml5WmowRTd5U20tVlN5cTBNT1doYW15cXRYd1V3MVlYVQ?oc=5",
-      "published": "2026-12-24T11:00:42+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
-      "summary": "Opinion | Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYOTU0R3FER0RPbXl4QmtETXNqZ2g2TzB3WWIwZkp2YThPdkNHUHhTQVRTRHNqcTZ4RWNPU0NnNFp4VE9OM1g1RjNCd19XTVZaTHFQMTJLVHFVd05qSUliZjNxQ09VODhZRXJWYjY5Ry1FMGJMaEFDeWRneGE?oc=5",
-      "published": "2026-12-24T11:00:12+00:00",
+      "title": "Trump will sign sweeping export controls bill despite reservations",
+      "summary": "Trump will sign sweeping export controls bill despite reservations NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+      "published": "2026-12-24T17:38:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -212,15 +224,15 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Bay Area DA charges 2 drivers in CHP officer Karson Wheeler's death",
-      "summary": "Bay Area DA charges 2 drivers in CHP officer Karson Wheeler's death CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPREEtTGpLdFF1RGFIVHFhSHlHMUFPWG5FelNXMHFwR3B1UFNOVm5Ib2NXcUI1bUViTkVHR1JZT0pwb3dfU3V3VVRhOGFJT1gyUHFOVFBrT2dDbnQwb040djlUZTJKOG5GTHlKMm1OSVVzZXV2WEdBdWpucFF2TUYtOEloMEJKRTNUalI1OFNmWHdaNlg4UDNsd01aX01rdWJ0ZlNIUFUwZkxlQQ?oc=5",
-      "published": "2026-12-24T01:52:00+00:00",
+      "title": "Opinion | My Investigation Into This Strange British Christmas Sandwich",
+      "summary": "Opinion | My Investigation Into This Strange British Christmas Sandwich The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkJpYmNYb2dqYV9MQmFLV2haOUVXaF9IQXFSMkZIWlQ0c3EwWDh3TlhWN1hUT29ramk4OFFIaDR1c3d1OGFGYTdMYjVUeXM0XzdHU01KMDRhOENzSEU0Y0tiMzBoanRTNzIzczR0YkY2N3BaaVoxaFZ2Sm5Fc3gxNmpnV1NfTngtNGVVblFMWXlTOGNtWXhsSw?oc=5",
+      "published": "2026-12-24T06:00:05+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
       ]
     },
     {
@@ -248,18 +260,6 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Gay model horrified to wake up to breast implants instead of the pecs he ordered",
-      "summary": "Gay model horrified to wake up to breast implants instead of the pecs he ordered Queerty",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE1SZFRmRVIzMm02YWVadU1hY2tGWHFtdlRKblpFZjZFeHpPN3NldS1TSi1rcDNxSUFjOUF3eVgyRURyOUFjRE5xWlVtTWV6NHdFenlwYmJPRzlMZjNRSWpJRkZEaDNWb1hSZmZDRG4wd1A3MjBOV2pvYnhFOHdzX19ZSG5CWEJOTVRGczgtbFo0dTlGU0NEaGJqd3lnSWlYdXZYcDlMYlJ3LVR2emJYZlZSbUQ?oc=5",
-      "published": "2026-12-23T23:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -269,6 +269,18 @@
       "published": "2026-12-23T21:18:23+00:00",
       "beats": [
         "Business"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "\"Complete insanity\": Trump rages at people who doubt his \"effective purchase\" of Greenland",
+      "summary": "\"Complete insanity\": Trump rages at people who doubt his \"effective purchase\" of Greenland LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHR4ajN5V3gxanM2ZUsySWVuc3FEb0x1bDdCT05TSkRhQTdjM3pueWEzNExFVHpqVGx1MlZqenZfUnN2WFdFbDdsVFFTWjhVZktONDRUdjBsdG9hN2ZkUTF6NTdqbTRoWkxjclVLTkUwRVNHSVV4amFMOTFxYXRUUVNTU2h0U2I5SXNFaXc3a2p1cURNTFpoeS1qUUlBclgzY3NMOVpJYWh6RnJVZUdZR3kzNjRNRUMyOU94OEg4TFlieDVR?oc=5",
+      "published": "2026-12-23T20:01:23+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -319,18 +331,6 @@
       "beats": [
         "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Amid spending scandal scrutiny, Ron DeSantis replaces suspended state attorney with LGBTQ+ Democrat",
-      "summary": "Amid spending scandal scrutiny, Ron DeSantis replaces suspended state attorney with LGBTQ+ Democrat Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RNG5nQkVLV2dwQXh5UU1QMVltdlNEc0pBdktTUVpSU2V3bDBGNGYydExXUFZ6NEh0RjhMc1ZKOEhGWjJzaGEzaEgteEhUcHlwSGwtN3V4aWp3WEdMeFljMXE1RkpONS1BaEU2ejgwYUUxUmRVVS1neWVnNm4?oc=5",
-      "published": "2026-12-23T17:17:04+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     },
     {
