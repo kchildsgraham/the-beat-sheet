@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:33:04.664525+00:00",
+  "updated_at": "2026-12-26T08:16:55.498901+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,15 +20,63 @@
   "errors": [],
   "stories": [
     {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+      "summary": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
+      "published": "2026-12-26T05:05:44+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "US warship spotted off the coast of Cuba",
+      "summary": "US warship spotted off the coast of Cuba CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
+      "published": "2026-12-26T04:01:41+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+      "summary": "Russian missiles and drones pummel Ukraine as Christmas truce ends CNN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
+      "published": "2026-12-26T03:43:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
       "title": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic",
       "summary": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeW83X19jTVZrX0dFQmdOUGJjeVZtaDVBZW1Ibm92aHYtNVVwTi1paXhfQS1MdndTejNyNUUxcENRelN3aEczaWlRc1ZDNE0zRVNmRVpCNFoyVzBXcVJNVlhtM0ZvcV9GOWVTVWhqTENJdWh3RHFUbW1CV29Ea0UwQ3AyemJhbC1heU5XeFl0aGJuR3B6ZVdJaWluejY3bUthWkIzMA?oc=5",
-      "published": "2026-12-25T23:10:00+00:00",
+      "published": "2026-12-26T00:19:59+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "summary": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction NPR",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnBHTy1ldjNVcjZIVkRZMUdWVjVQY2VuaF9Mc3RXMFpIUTEtQkNNQVVlZHhCdUpFLXhLM25McjZmeG5OVVdIaXVId3FTdGNHWDBJcGh3Um1OZjFSSzVQMERIM2JiS0xZNmFENUllalhPb1VPVEF6amlnbjJlVFc0WmJVaGpGS0NiN3duc0xneHd3TVNfTDlzTUpCM2VnOUdkc3N5WUFEc2d3bFdVWF8ydkQ3bDVXbmpzNG5sc0I1ZzV1SzlPS3Bz?oc=5",
+      "published": "2026-12-26T00:01:13+00:00",
+      "beats": [
+        "Business"
       ]
     },
     {
@@ -44,13 +92,13 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-      "summary": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks CNN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5",
-      "published": "2026-12-25T19:00:08+00:00",
+      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+      "summary": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcxbXMxMmRJNW1Sa3V5emRwRDVEejdFS1hvdnhDZFBxZkVrd2FhdlRZQlJHNHhFTXNQd1dJSVk1aDlYMzVRZVBOekhPM2RKbXEwajBjdXU1bVlpU1I1WTNCbXhYM0JycnAybTZvXzRrR1JJd2RzUVhmMXNkaGJ2Qm1KMkw?oc=5",
+      "published": "2026-12-25T19:51:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -68,37 +116,37 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Meet the new generation of Mexico’s criminal underworld",
-      "summary": "Meet the new generation of Mexico’s criminal underworld CNN",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5",
-      "published": "2026-12-25T18:14:19+00:00",
+      "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+      "summary": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeDNjbVhCZ2tCQ3d6NHl3ZzdJVkR0MlNSU0lUQkRURUpnTWNGZHkyX29mMlc1d0c4aG1BdDVjYnZqdzE2RVdaZ245OVkzQ2pzVDdHMHM5OUUwYkN4OVNPRGxteHRGRkJ4RmZnT0dsWjBVaEtnVTdhQndTcDY5LW15MXZHbGpoVzhudFdiZjdTZWRteS0zQ3BXcXR3VGM4RVJBSWY4c2dNNWh1UTBnNWZqUw?oc=5",
+      "published": "2026-12-25T18:26:43+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
-      "summary": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve CNN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5",
-      "published": "2026-12-25T18:00:59+00:00",
+      "title": "I Transformed My Home With Gear From 1996. It Was Nostalgic. And Annoying.",
+      "summary": "I Transformed My Home With Gear From 1996. It Was Nostalgic. And Annoying. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zcld6TjlOV296dHJ1bFdnMENaa2N6Z0lnYXBIZGN0eGVlTUhxUGM5OUw3Vm9EUVYtTUpQZEc2VzF5aUZPOEpVX3dlRlJjTS1EQXNPQjZGR3JxRWVzUWRnenhxWGF5RVRTM1FEUmQzVEJZQQ?oc=5",
+      "published": "2026-12-25T14:15:21+00:00",
       "beats": [
-        "Business"
+        "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-      "summary": "Finland says object it shot down earlier this week was likely a Russian cruise missile CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVNhcFpOd1p5S1VndHFPSkotN2VRMU5GWVBkYkFRLW4tcmc1Ry1kVWE4NzQxQnJtZ2Q0czd4RThQb3UzdGRubEZ6VjB2cmZuSkJGdC02dmpBa0tJMHRjWFRkWEtKNDVQLW9tUkdxc2JVNXVVWjdUT2hzbWhOTjlQdHBfYktfenJWQUVuUVVtdnZ0MG5zcmhBSWU2ZWpidkowOHYzMUp4V013bFVNZWUzMmhCUXZYU0lDbG5KOWRxTFjSAcYBQVVfeXFMTWY3WkJveU5rYlRfaGZ1cjB5S3lIamh3RGE1OG5FZFcxZFpiTU5NcGZjcU9qelZWM2dRSmtQUnNJTVh1eUNRM2hHMFBUQWE4di1vWFRoLXpoNFBzSEdRRU5xZE1zR3B1Z1N5dWFpbmRfaDhoemJpSVlwN1ZrYUlJMUV6aEQ5Z1JRakNxaWtrVkt0d3J0ZE1KOUtRMUFVSkkwSFh6Y3FNSk5mV3hmejBlbklVOHg1ZlZkNG9CcVFZeUVnbGhXaEhR?oc=5",
-      "published": "2026-12-25T16:38:12+00:00",
+      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+      "summary": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVhycnFWWVoxR0VyUzBRYmM3cVJSZFFTcnhHSWFQQk16bUMzZ2R5eTlrcklhckNKVUV2ZHBpUVdYUlJkVXU3MFE2cU1HLUhqRlhYajRHeUVvYXdSclBQazJFbXZXRGxBdkx3Y20yNXJpOGFIMUhsTUZzemJneVhvZVpEdU1CN1hYX1FoYnQ2YUJscERqbmJfX3lWSWJTdlE?oc=5",
+      "published": "2026-12-25T13:59:48+00:00",
       "beats": [
         "Politics"
       ]
@@ -107,22 +155,10 @@
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
-      "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
-      "summary": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI CBS News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5",
-      "published": "2026-12-25T13:00:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "summary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message NPR",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kanhoU3ZRZ2Ftc1dEZHI0R3JaT0RmYnJNYUgxRXYzUGI1TWlJQjFablVid01FSGJnYm84R1JtNFpkSnVyZFlaVzNwT3VCMDJoMlhYeDBUMWliT1lHN2l5b0pVUFRycjBudGVubE4tRmVFZC0xWUdtMQ?oc=5",
-      "published": "2026-12-25T12:21:37+00:00",
+      "title": "Finnish president says downed object was \"highly likely\" a Russian cruise missile",
+      "summary": "Finnish president says downed object was \"highly likely\" a Russian cruise missile CBS News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0dtTklWR19PVzBaTHozSXUxczZNbXU3ZU9MbElzdXdMc1V2U2s5R2V4ZDBWaUlWWnE3Ykh3VkktQVNiSnNSYmRudkFJMkMyU3VJSWJvOVVHQVh0dWlPQVJOaE54ODI3RXRsc2VxdmtNY2NWQlU2OHp6ZGJ2c1pKQkNNaDVNTkZoSTZxVW9FWTVuLXVmVFc0Q01ZWmFiMU84RHlHZlc0dTFFQU9jZ0E?oc=5",
+      "published": "2026-12-25T13:58:50+00:00",
       "beats": [
         "Politics"
       ]
@@ -143,10 +179,22 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "For This 89-Year-Old, Pickup Hoops Never Gets Old",
-      "summary": "For This 89-Year-Old, Pickup Hoops Never Gets Old The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWpIZkp0eUsyTzVNeExXc3k3dkg0ZURfMndsWUROLWp3M3doRnQxek8wcGlSTDI2a0JOcWpjN2JJS3ZoNEFGd0kxUEFFSm1VOUVVZ1h4STNuSXVPRUtBaktNb1V1UEROWGNSdFNUdUxiampuZ2R3TWFtaS03VUd4TFY0SGw?oc=5",
-      "published": "2026-12-25T08:00:15+00:00",
+      "title": "‘Harry Potter’ Used to Be Magic. Now It’s Toxic.",
+      "summary": "‘Harry Potter’ Used to Be Magic. Now It’s Toxic. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWppTzhCTzlCdVAyYW9kQ3o0d0tXVmhrS05JTzVQbTIwN1FWc2tOUlhUb21sMjU3VXRSdFdkVFNLajc0Y1N6dXQ5TXpnN0szeTN2bERER0diNG1ZX0thelY0dU9WWUFNenktR0U3aEtMQUZacjA3ZUFjS2lpV0JkQWdsaw?oc=5",
+      "published": "2026-12-25T10:01:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+      "summary": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3JGS2JCUU9ZZGtmWWhQNGVmdzVFWWJQaEZQVWpwb2VjMkpsM1Y5SG9LY3paN1Q1a0xhVlMzb1czWjFCUnp5YWV6R0R3VTBsWG11V0FoSEVBOEdWYzY2R1NuMk1pb3R5TWJJZXItdGkxOUdtbmd3QllDdElNWUNkeXJHUG1pZ2ZOUGYtOFU2b2N2NVZWMmxKOC1XdzBDUWY2RjBjTGRZNkFDaVRvVG14STNFbw?oc=5",
+      "published": "2026-12-25T05:49:54+00:00",
       "beats": [
         "Politics"
       ]
@@ -164,27 +212,15 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Pope Calls for Peace During Christmas Eve Mass",
-      "summary": "Pope Calls for Peace During Christmas Eve Mass The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGd3QzMybkpycVFaQS1DQ3JDcDdXZXJFeTlYRVc3Y2NuTkFhTm9OczVCOUFxdUtqa2EwcFhtUGJqLWF1Tm0zOHFXc3ZOM2VFVzY5ZnQ2bTN2SW5xVnpqN1Rvd0NBU1lEX2lsS3Q1azI2aDhmWGVqN0VwODVfYm5FSEFJUmVNNXM?oc=5",
-      "published": "2026-12-25T01:34:38+00:00",
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Have you seen the sexy surprise hidden at the 58:08 mark in the Heated Rivalry Kingfisher yule log drop?",
+      "summary": "Have you seen the sexy surprise hidden at the 58:08 mark in the Heated Rivalry Kingfisher yule log drop? Queerty",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLXZTdmRhNl9IOXFRLWd6WlFhQkZaMGJ5MWRPaUVaX3lIemNIZFJyTEFicTJwdFFwdVpvYlUzSHZJZVo1cXc2N0ZwY0R0RV84QVNBU1BJNEREb1hWNlJOLWhGV1kyeUx6bkJqd0p5aVloajlTdEc1d2dqWFVXUkN4c3pzY1lqdmlESHFCQVNXM1RNNVlydGFERlotdXpRTl9oTERqbDFrVlpwZ1EwZ0Q1T1dFa1RSSlAwUC0wQWtjUHBrNE9JZ0hxYVJMWQ?oc=5",
+      "published": "2026-12-25T01:00:00+00:00",
       "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "summary": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWJlOU1ZNHR6LWJDZWRsYmpCRVYwX1BZeTlkV285TFRxTGRnem9peklNeWU1LWVxaFdMNjJBUV9yeFp6R1RoWTBqZnNKUHlOcnNacTRZV0xPNkNyMU95VlNDdjFsTFo4LXBxQzlic0xrUnZSNXFVUEcxTkp5NlNKVEVyS05HQk9UaUxIZHluSlEyMGtzdUFsUlUwblQ5XzhnaENNMTh2Zm1hVW1oYW9FRjk3T3dPcC1rTG5ZSg?oc=5",
-      "published": "2026-12-24T21:33:59+00:00",
-      "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -198,18 +234,6 @@
       "beats": [
         "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry",
-      "summary": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFhSaU9xVUJlSlV6ZTI2NV9NS0ZNQUhVa1UzeEF2ejdFOVJDRzhGVmtoaXFSTlJZQWQ4WlFxUS0yZWF4VjNjeDk2VmJTNFk0UmlObHJ0eXNJak5LSjcxcHo0UF9SRDM1ME9ZV3o2TndfdGhJcVA1d0RsbFMxSVdmeHhKV2VmQmNGcFRUaVlRLTd6X2RSWXpvdHlTd3REZVdvM251eUV3czkzTXlDVVkyOGx1X2o?oc=5",
-      "published": "2026-12-24T20:35:10+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -232,18 +256,6 @@
       "summary": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene Queerty",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlBmVDE5bFdTa09ZZ2YwYTBRMnRUdVNCOGtHZ1NoUmFpOFR5WkpzQkFWUTEzNHdsT1V0VS1EODA5TjZVWWVHeWIwTFpmd2Nrd2Q5dWZZamxSVkZua3dDVlNTZ0g2b3dQdlhVZTlpVGc4TU84VUM0UmdzRVhlWUlwUWk3Zm1hMUJibExKaUpIQk1fdUh2QjRUeDkxZUgzSEhrWU11eHRoOTRXbDdiZjBUVmI3OUlMR3ozdEhOVG01bEtWRGI5LVFyVmZ3OHY?oc=5",
       "published": "2026-12-24T20:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters",
-      "summary": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters Queerty",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc05fSDZyMVloWml4d3Vkc25sWktXTldoVjZoUzUwX1FXekJESTloNS0tcGxMZ0pSQVQwXzFmS0FJVDc3bFNJeUpsbjhQZUlXRHNnRHNoelI2b0UycEV1cWVFUUg5Tk5kV1lLQjlUWW9raHJIS3JqQzZVRnhJcjNZS01Id05jemdWSWRvcmFYRGtPSU9MbFJVcy1HSjFKUjhUXzBGOXZPZENNTUltWDhFdUVCVmxsYXpNUUVCOXdjLURVMk54eGhsbUp6ZFA1TnpVUWc?oc=5",
-      "published": "2026-12-24T19:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -306,18 +318,6 @@
       "published": "2026-12-23T23:51:11+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Human remains found by hunters in Westmoreland County identified as missing man",
-      "summary": "Human remains found by hunters in Westmoreland County identified as missing man CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41RTlLMWpRUWg4OHFrTnlmbGRYZ3pBZlg3X0R0aThBSGpZSTJiQVVHRDN3b1p6Z1U0NGphMFV4RDF3dmM3M1gxQzdiRkRmMi1aQy1jR1NmdnROZkRYRDhLeEpvZnNETW5mMExtWDRYRXl3bnB6U29HXzU1UVBrQQ?oc=5",
-      "published": "2026-12-23T23:19:14+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
