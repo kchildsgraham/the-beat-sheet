@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T19:36:04.383238+00:00",
+  "updated_at": "2026-12-26T23:26:06.586324+00:00",
   "lookback_hours": 72,
-  "story_count": 0,
+  "story_count": 30,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,20 +17,370 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [
-    "The New York Times: HTTP Error 503: Service Unavailable",
-    "NPR: HTTP Error 503: Service Unavailable",
-    "NBC News: HTTP Error 503: Service Unavailable",
-    "CBS News: HTTP Error 503: Service Unavailable",
-    "CBS News LGBTQ: HTTP Error 503: Service Unavailable",
-    "CNBC: HTTP Error 503: Service Unavailable",
-    "CNN: HTTP Error 503: Service Unavailable",
-    "Education Week: HTTP Error 503: Service Unavailable",
-    "K-12 Dive: HTTP Error 503: Service Unavailable",
-    "EdSource: HTTP Error 503: Service Unavailable",
-    "LGBTQ Nation: HTTP Error 503: Service Unavailable",
-    "The Advocate: HTTP Error 503: Service Unavailable",
-    "Queerty: HTTP Error 503: Service Unavailable"
-  ],
-  "stories": []
+  "errors": [],
+  "stories": [
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+      "summary": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June CNN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+      "published": "2026-12-26T21:38:24+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "US flexes military muscle amid talk of potential Cuba attack",
+      "summary": "US flexes military muscle amid talk of potential Cuba attack CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
+      "published": "2026-12-26T20:50:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+      "summary": "Brazil retirement home fire kills at least 14 on Christmas Day CNN",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
+      "published": "2026-12-26T18:21:28+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "‘There is nothing to appeal’: Judge rejects Pentagon bid to force trans troops to serve in their birth sex",
+      "summary": "‘There is nothing to appeal’: Judge rejects Pentagon bid to force trans troops to serve in their birth sex Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cFpDc0R5UWRZSEVyVlZ0emlxN0tldFg5LVdGVkg0OUFZeVY1RTBOOFotWmhYV1V1SmVEUTJLRzUyUXhuWGdLRjJHbm1oOE83eExXWWZBeER3U0RnUm50bG1YOGJDdmY2b2Q3T0JHREpHTnEwcEM3WDRZVUk?oc=5",
+      "published": "2026-12-26T17:29:30+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "summary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news NPR",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOElUcVgycVgwM3BzTjNJMmstUUVoWW9HTmdPYjVHbmw2OEFYWFhwX2pVREpNcmozSHZTOGplb3Z6a25qMHdfX0RzdHhJT21IYkhRYzhvdjROQTBWTmhRRFFGVUZycGlhQVRkeHpsT3hHMG16R3FVaUlGNVdfUVhpaTEtZW5IamVlWGdlckJNWU5qVTlra1NkcjZ3OEJxTTJxUlg5NG82bklkb1dmN3BOS2V3?oc=5",
+      "published": "2026-12-26T17:13:16+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "These gay couples’ Christmas portraits will make yule swoon",
+      "summary": "These gay couples’ Christmas portraits will make yule swoon Queerty",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmNaOUY2S3ZnZjFpZFd3VmtYSDF1d3VCbjJvUFZlNG5QZEo3Yks4cXdDQ0dLb1p5Nlg1dnJrY0Y4NHRHaVp6SXpxYWtuTnJoTUNmR0lqYnN5OU5pTENDc0dQWjZqazZyVjItSjhEMXVHWnA2Mjgya3Noc2pVQUE5YXFLVHNJcjBmUDIyRXdRVXFHb3lHV3kw?oc=5",
+      "published": "2026-12-26T17:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "U.S. Navy warship spotted off Cuba as fears of a strike grow CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNFVDMW5sNkJGUTBvbHJIdkhuUkZpUERGWTZwazhEbWlqSWFab1Q1M3dwa2RvR3hwLWpab0pTM0RXVzY1ZWJoeE9TaFF6VWVWUW1CcHA5NWpfckdFcFJWaDFkbU5fM05P0gFuQVVfeXFMTW5xd0RPRTIxYk1NT1NKQUFyWE1sNEFTWV80RzhjOG92YkI5cF80OVJfY082c0lSd2VHMGU1NXphQmJwNjBfaWJGeEplRGVVeWFfaVBTd0dPRzlqVmlfM2FlRVB5cDVhUUFiWTVTcXc?oc=5",
+      "published": "2026-12-26T16:55:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "summary": "Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5",
+      "published": "2026-12-26T13:56:32+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "summary": "Buffett's children remain in control at Berkshire... for now CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJZandMWEsxZmJHREhLYk9Tbi1hYnktdk9TcnZCXzdvN1RPV21NTGk3d2hFY1ltTWtLWUZHSzdTUkVGZE5UZ2RwX0l3VVRrajhhblN0LVlyeGdhNlI4QXpRUVBHLXV2UmRlYnVRTll2T2VIQ2ZFQm1FN09RU0lkeUdneXdoOS00aXQtcjMyVHotQkpRc1J2ZdIBngFBVV95cUxNZ29vd19RbGM3UUJ0eVRvSW9pcDl6UXhlN01HeWxOS0RYVXIxMU5pMTVYckZZRWhxTDRjWUM1QVU2S09mRll3UXAtVDZXSkNaZndrRF84cHVWQk5sUC0yblg5Uy1sdU4ySUlneW9HQ1BaOWFpUi1sdnlFYTM1UGQ2Q0ZWVVQ3dENTdV9xMVpDMEZQU1dOQVhmUUhNSnpQZw?oc=5",
+      "published": "2026-12-26T13:52:10+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Texas dad's holiday season disrupted after \"relatively uncommon\" cancer diagnosis",
+      "summary": "Texas dad's holiday season disrupted after \"relatively uncommon\" cancer diagnosis CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjBhZVBnOGR0cmNwU1JGVU0zTDJsdmJxVnhqQ0tSc0JDNEJmemNRTl9HUTJ2VzBQRnNfaU5QQnMxOFJVZmI1eTRLRjdvcFRDbEhVVXJpSWRNYWllazRSUU4xeWM1SEFXamdpUFN2ME9NVk5DSVNRRVhwQnZ1d3FtMjNoTUtzZw?oc=5",
+      "published": "2026-12-26T13:00:17+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "summary": "Perspective: Another year, another chat with the man in the big red suit NPR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHFPSEhuZUk0S3p6SFd1N0xNNmhIT3J0THh6TEpPNU5KVVBIcm5fM0tYVWlaNVBwRzZGTUxRdndFZnRyV2h3VkkxczBwNlJEU29TZF94UnlGN1hOd0hXMHlYQkJ5bGRyNURISXphWlhDdUNqNmFVSHlXVFd3a2RmZXRONFpJekwyNS0wRHNTX0dZVnl2YU4wQlIwLThZem5QVGJuUl9aQzJaZE5iUjNFbVZ6VUZfQQ?oc=5",
+      "published": "2026-12-26T13:00:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "5 standout nonfiction picks from NPR’s Books We Love",
+      "summary": "5 standout nonfiction picks from NPR’s Books We Love NPR",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmZYVE51elA0a0hIWFRYZ2V1UFkxSVBXT3Yyb0xSaFpzMUdiRXdXUEZpVFNOMVFnMkoxMmIySERBNXEyU21yOU1BZHBiR2thOWRPaS1PX29fNExOcWN5MGVIM2VnNllmRHltOFFiTzJOcFVwY1IzOVlRQTlRWTVLb1F5YlpsUkNJQ3NwdmFfZi1nUUkyd2plWGZ4R28?oc=5",
+      "published": "2026-12-26T12:38:10+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+      "summary": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He? The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd19xV005Zk5jUEExbDg0azh0UF9iQ1lld0NaT3FsQmN1eVBWMHFJdmhoTUVSRC1ockRTeUJxcjg5RE9EV2dJRFR6UlVSdmdUR0lGRElZakRhVEdYcmN0azRaeUZhVHM5dXRmaThTeGdjNzBxRkphWm5MNEp3SjZYd1E4V2c0Nk56?oc=5",
+      "published": "2026-12-26T08:00:08+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "The Gay Sisters, from Chicago's South Side, shaped gospel music alongside legends",
+      "summary": "The Gay Sisters, from Chicago's South Side, shaped gospel music alongside legends CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjBjQ0pwTkpRUlVkSmp2ZmstRDdvenUyeEtQTHhFZjZLUi11VXVKem9xVTE0S2YyU0otT3FjQkN3RS13TC15eWNoUUpmWGR6RVYxbi1qVXprZGpaRThkMGdIcUxLMi1ib09uUml1d1BqOXlTeERPbi1MdV9JSUphS1gwZWpLV2cwa1E?oc=5",
+      "published": "2026-12-26T04:32:54+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1",
+      "summary": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5",
+      "published": "2026-12-26T00:46:03+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic",
+      "summary": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeW83X19jTVZrX0dFQmdOUGJjeVZtaDVBZW1Ibm92aHYtNVVwTi1paXhfQS1MdndTejNyNUUxcENRelN3aEczaWlRc1ZDNE0zRVNmRVpCNFoyVzBXcVJNVlhtM0ZvcV9GOWVTVWhqTENJdWh3RHFUbW1CV29Ea0UwQ3AyemJhbC1heU5XeFl0aGJuR3B6ZVdJaWluejY3bUthWkIzMA?oc=5",
+      "published": "2026-12-26T00:19:59+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say",
+      "summary": "Stampede at Christmas charity event in Nigeria kills at least 19 as crowds gather for food, police say CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcxbXMxMmRJNW1Sa3V5emRwRDVEejdFS1hvdnhDZFBxZkVrd2FhdlRZQlJHNHhFTXNQd1dJSVk1aDlYMzVRZVBOekhPM2RKbXEwajBjdXU1bVlpU1I1WTNCbXhYM0JycnAybTZvXzRrR1JJd2RzUVhmMXNkaGJ2Qm1KMkw?oc=5",
+      "published": "2026-12-25T19:51:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+      "summary": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeDNjbVhCZ2tCQ3d6NHl3ZzdJVkR0MlNSU0lUQkRURUpnTWNGZHkyX29mMlc1d0c4aG1BdDVjYnZqdzE2RVdaZ245OVkzQ2pzVDdHMHM5OUUwYkN4OVNPRGxteHRGRkJ4RmZnT0dsWjBVaEtnVTdhQndTcDY5LW15MXZHbGpoVzhudFdiZjdTZWRteS0zQ3BXcXR3VGM4RVJBSWY4c2dNNWh1UTBnNWZqUw?oc=5",
+      "published": "2026-12-25T18:26:43+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "The gay Christmas family movie has a nearly identical straight version… but why?",
+      "summary": "The gay Christmas family movie has a nearly identical straight version… but why? LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjA5aGo1VG4wTFJMMFlmWDd2akttSmdKcVZDTTVGSEJsZ0VPbnNhczVKVkVvTlVyb1NDSlgxUy1oM0o5MURRcnBISkwxa3I1M1RPSDVlRGRDN0dTZFh6Wlc4NTZqUFVOVm5Tb0QwLTBZam4yREplUzZfbm9BMzRxZkJmaWVVRkpMbXdWblh6SEVIaVU0ZGhBd2dMRjlyUUhYbmN4NmgxSU1IY1dYSWpYWFktd25UUQ?oc=5",
+      "published": "2026-12-25T18:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Adam Lambert, Sam Smith, & Ariana Grande just gave some big holiday gifts to LGBTQ+ non-profits",
+      "summary": "Adam Lambert, Sam Smith, & Ariana Grande just gave some big holiday gifts to LGBTQ+ non-profits LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREhJaG4zbXFJalFfNlN3cHhmdy04bUFnX0pCVld0TlkwQTJ6TFVIVzd5enl4eVV0eEZueFlLS0x4UHZyLVZieE16ZDIwczdYOXJzVXQ5ZXkza2ROS1VNcy15eGJGakd1V3B3anc1RzdIaGpqMmpnWmtQc2sxRm55c0R1NFowZkg0NGZpOFVaU0FsVlFpN1VoTXI1emkyenNxNGVBSlFxdnFlVDBnYnVfSms4MVY1Z1NjX2EwVVhRaw?oc=5",
+      "published": "2026-12-25T13:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "‘Harry Potter’ Used to Be Magic. Now It’s Toxic.",
+      "summary": "‘Harry Potter’ Used to Be Magic. Now It’s Toxic. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWppTzhCTzlCdVAyYW9kQ3o0d0tXVmhrS05JTzVQbTIwN1FWc2tOUlhUb21sMjU3VXRSdFdkVFNLajc0Y1N6dXQ5TXpnN0szeTN2bERER0diNG1ZX0thelY0dU9WWUFNenktR0U3aEtMQUZacjA3ZUFjS2lpV0JkQWdsaw?oc=5",
+      "published": "2026-12-25T10:01:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "How Can K-12 Students Spend Federal School Choice Funds? New Details Emerge",
+      "summary": "How Can K-12 Students Spend Federal School Choice Funds? New Details Emerge Education Week",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXdnRFJzUUVVLS1GQ05aV25jRk1Bc291ZlhHWkwteDNuX1NUbm95ejBHbG4xaDMzREd0eW15aU5qQ3M1ckhCQU1FMzBCaGk2WmhDV2ZsNzJxWWZzajh4TjU2dnh4dVNYTjh4bmhodkR5d19HdW1vOU83Tmx5NWNjalNBRG5XMEFuVF84YnoyN2d4SGRYaWhJd0JkRHNyODY0MGUwSnhlWkY0dS1OOGV3bWtvOG1vVERNRjdpU3VR?oc=5",
+      "published": "2026-12-24T21:21:43+00:00",
+      "beats": [
+        "Politics",
+        "Schools"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Stephen Miller gets lawsuit summons from family of Renée Good, queer mom killed by ICE",
+      "summary": "Stephen Miller gets lawsuit summons from family of Renée Good, queer mom killed by ICE LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2R2M3RIUTlJdmtNTDBwZDNFNElQN0JHOXEtV3I5Y3VDNHNQRWJjeWVmU2xBWTRqZ2NsTURxejcwdXJfcFdTVkxHT0lqbk1RbkxyZDYwajI5SWxZZS1hMFJ2V2NrN1BjNTNpYmVWN2thU0I0RzUxX0NNMVpxTzByanFYRzFCZ0JUaG5UQ3d1OVd0QXgtRHlNWDVoRVZJNXdsZWV6ZXFKb3BMSU0?oc=5",
+      "published": "2026-12-24T20:29:15+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Teen driver of stolen vehicle in San Jose dies after high-speed crash into multiple parked cars",
+      "summary": "Teen driver of stolen vehicle in San Jose dies after high-speed crash into multiple parked cars CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHNQTXh1RnZKdmNuYS02bVB6anM5ZlliM1JZUzdhVlJGc193VTNuTk5SZFJHOFpHbVlKVkZSMkdmWXZJd0xuS3dIV0dKLVdobEY1RkVGTS1KRmJreTBQTTBIVHN0T0NKVkRXTG1ZQlZoMlFJZDFkak5GZmJReGR5X3V4X1lHSV9WMnNLR0ZBajVYZw?oc=5",
+      "published": "2026-12-24T20:16:28+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters",
+      "summary": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters Queerty",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc05fSDZyMVloWml4d3Vkc25sWktXTldoVjZoUzUwX1FXekJESTloNS0tcGxMZ0pSQVQwXzFmS0FJVDc3bFNJeUpsbjhQZUlXRHNnRHNoelI2b0UycEV1cWVFUUg5Tk5kV1lLQjlUWW9raHJIS3JqQzZVRnhJcjNZS01Id05jemdWSWRvcmFYRGtPSU9MbFJVcy1HSjFKUjhUXzBGOXZPZENNTUltWDhFdUVCVmxsYXpNUUVCOXdjLURVMk54eGhsbUp6ZFA1TnpVUWc?oc=5",
+      "published": "2026-12-24T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Caked-up Santas through the years, for your viewing pleasure",
+      "summary": "Caked-up Santas through the years, for your viewing pleasure Queerty",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWIyMXFqbFQzcURpYmtDT216bnFfdU5GQS16U3RwbWN3Uk5rZ2RVQUVUQlZ6SkRqd1hJdmZrMlZwMjBfb212aU8wVXVvTURhV2k3d1Y2YVdlUS1mdTZqTlRmWnlGQThRTEpiWTJFby1Ma3B1QWs5ZzY3eXQxcnFQV0ZEQVlncUVmQVJaSDJaR2dNU3da?oc=5",
+      "published": "2026-12-24T18:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump will sign sweeping export controls bill despite reservations",
+      "summary": "Trump will sign sweeping export controls bill despite reservations NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
+      "published": "2026-12-24T17:38:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Nancy Mace compliments trans journalist's makeup, misgenders her in same tirade",
+      "summary": "Nancy Mace compliments trans journalist's makeup, misgenders her in same tirade Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0JGU0JQNHdMUnhvRDMxNTdnVjNhY0otQmlPaHZBUENIZlRNaURySFJWTDJnN1VIb2dWX3J1OTBGdkVRRWdfVVlsMzFQMmFhRF9pc3hSLVlvcVFWQnB2VXFzd2c5RUVMU0NleWFsbjdqcHBtMzdOVkRYek1DY2toVUtFaw?oc=5",
+      "published": "2026-12-24T16:24:36+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "What Tops Teachers’ Wish Lists for the Holiday Break?",
+      "summary": "What Tops Teachers’ Wish Lists for the Holiday Break? Education Week",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0ZPbXU2bWxBbmZ2U3Fua2JIN2ZPOUhranZLS283V2o5aTVEb1N1VXN1YzdUd0NSZ0Q1QkFJYnhnMm4tTEFpS0E1aDk4eHVkQXBOQjRFMlVfdFBnbnZZLWh1QndXWk01cmtaUVZXd3N1VFg1ZXFWeGdMUjg4XzJOYUhJdU56TEhWS2VLaFc2WVAzNHMxOWR0d3daNnJob29MdWc?oc=5",
+      "published": "2026-12-24T16:09:58+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Federal judge lets lawsuit over Maryland school district’s gender identity policies proceed",
+      "summary": "Federal judge lets lawsuit over Maryland school district’s gender identity policies proceed Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6cFpqY2ttb0g2TWFqQmVWYmlmQWxiWE5xVFJFSFZGLVNVUHpHMHJ5czBLUklfRld0LUJJWTZnM2dBQzdxMHBuM05PUUlyRkUwTkhHcHpFdk96cVBkVW1LOUh3SFN1b0o3OTVkeHZNNFQyajQ?oc=5",
+      "published": "2026-12-24T15:31:04+00:00",
+      "beats": [
+        "Politics",
+        "Schools",
+        "LGBTQ+"
+      ]
+    }
+  ]
 }
