@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:16:55.498901+00:00",
+  "updated_at": "2026-12-26T15:05:57.425399+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -17,16 +17,78 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "K-12 Dive: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-      "summary": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-      "published": "2026-12-26T05:05:44+00:00",
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+      "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires NBC News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
+      "published": "2026-12-26T14:45:49+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "summary": "Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5",
+      "published": "2026-12-26T13:56:32+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "summary": "Buffett's children remain in control at Berkshire... for now CNBC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJZandMWEsxZmJHREhLYk9Tbi1hYnktdk9TcnZCXzdvN1RPV21NTGk3d2hFY1ltTWtLWUZHSzdTUkVGZE5UZ2RwX0l3VVRrajhhblN0LVlyeGdhNlI4QXpRUVBHLXV2UmRlYnVRTll2T2VIQ2ZFQm1FN09RU0lkeUdneXdoOS00aXQtcjMyVHotQkpRc1J2ZdIBngFBVV95cUxNZ29vd19RbGM3UUJ0eVRvSW9pcDl6UXhlN01HeWxOS0RYVXIxMU5pMTVYckZZRWhxTDRjWUM1QVU2S09mRll3UXAtVDZXSkNaZndrRF84cHVWQk5sUC0yblg5Uy1sdU4ySUlneW9HQ1BaOWFpUi1sdnlFYTM1UGQ2Q0ZWVVQ3dENTdV9xMVpDMEZQU1dOQVhmUUhNSnpQZw?oc=5",
+      "published": "2026-12-26T13:52:10+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "summary": "Perspective: Another year, another chat with the man in the big red suit NPR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUHFPSEhuZUk0S3p6SFd1N0xNNmhIT3J0THh6TEpPNU5KVVBIcm5fM0tYVWlaNVBwRzZGTUxRdndFZnRyV2h3VkkxczBwNlJEU29TZF94UnlGN1hOd0hXMHlYQkJ5bGRyNURISXphWlhDdUNqNmFVSHlXVFd3a2RmZXRONFpJekwyNS0wRHNTX0dZVnl2YU4wQlIwLThZem5QVGJuUl9aQzJaZE5iUjNFbVZ6VUZfQQ?oc=5",
+      "published": "2026-12-26T13:00:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "summary": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU9DUnVuXzlReW5LTklDMjd1TzNkOVpqbi1ka0pDdEhndVBiQjNUY3JwS21CVVhUOUtRWnJuSTVUdHZlNU1XRENkdmdoX2Z0TWhZS3dMQ01mUFdNNGhJSXVwMTloTkNIWHljWkxuMG4wRmxYemV1N25zcnhpazc2MHhvejIxXzdDV2hVaTdBSXUtZFhNVi1TUkFNdHQyNEp2UVJvbg?oc=5",
+      "published": "2026-12-26T12:08:40+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "summary": "Boko Haram attack kills dozens of Chadian soldiers NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmpQZ0laZzVJNGhpRk5Mc3RxMU5SM0czSS1DSFZFd1BSa19USXR6eEtfQlh2ZXRLQm9SQXo2dEJ2UVVId2pRX3E0MzRKaXZFUjRKSDZNdmM5Rnh0Ny1nZ29VMXN3U3NaSkx4ajJFLXp4dFZoc3ViRVdmVEZuLVE2YWxZMDdiTjB6dXdKeVdQTWRxdzJtYkZ1bw?oc=5",
+      "published": "2026-12-26T11:32:03+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,10 +97,22 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "US warship spotted off the coast of Cuba",
-      "summary": "US warship spotted off the coast of Cuba CNN",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
-      "published": "2026-12-26T04:01:41+00:00",
+      "title": "Five questions about the 2028 race that will be answered in the new year",
+      "summary": "Five questions about the 2028 race that will be answered in the new year CNN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMmVrcHQ5OGxlYjBaNWJTaENnaFNzdUdRUk5zSW1rZWZqOTYyb0NuNDhIb3JFY0NUNWJLQWVnclpWVTREWGstVUtmRG9mT1hncU5vejlpejN5blg3YnR4TDZfa2t5bHFOM3BFU1B6QUxKWjAxbE0zaGhRTGdOb05CSVJmMGU?oc=5",
+      "published": "2026-12-26T10:00:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "summary": "How one family went from auto shop owners to environmental campaigners NPR",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhoLVBINWZ0cmF1NXFxS2VIdkJKWnpfRFUxbmxSSXdjN01UbE1pcnNMOWNkWFJlajRQMTZJZHhnQ0J1a3hEaHlSd1BIWWxHRDdVLTdwWGhjTlVuMHZhZFljMlJjb0RNRE1MLWsyV2N3NVlHYWM3SkxRWjEyYm1DNVhTaW9MQQ?oc=5",
+      "published": "2026-12-26T10:00:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -47,10 +121,46 @@
       "source": "CNN",
       "source_feed": "CNN",
       "lane": "General",
-      "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
-      "summary": "Russian missiles and drones pummel Ukraine as Christmas truce ends CNN",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
-      "published": "2026-12-26T03:43:00+00:00",
+      "title": "New heart disease guidelines change how doctors calculate risk — and how you can lower it",
+      "summary": "New heart disease guidelines change how doctors calculate risk — and how you can lower it CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGVPNXd6OHN2WFY4bGk3YWxMcU16X2EtbGt2QVlVVEJKbUlnVzczc3VWV0JHcmtNdTJqZ1B3QWxPdGc1Q3RmaHNxem5uZ2pqUnBTY2RFUHJkS2s5QVd2a3ozUWc2X1l5Ymlqb3hXSVlTY25Jak8yeExrTTdRVmFtOHhFVQ?oc=5",
+      "published": "2026-12-26T09:00:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder",
+      "summary": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder CNN",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14MThCdE5Pd2ZrXy1ZLVVPdXJ1UHJVdXM5SzdIaFdvRHYtZC1lLU5ycmw0ZFN3eW1mcjdpdmRNNUtOV2RCUGxHbFZpenZpUXZFTWtYTFRpS3RVYjVONWc3MWlua2hVNnUzQWpxNEVSYjVkYXFlZEE?oc=5",
+      "published": "2026-12-26T09:00:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "summary": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027 CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RY2Z1QkZDeDAwQkFDTWlZUlpXQTJXSzBwMnFzRTQ3LVpDUGZHZVJzdmMtMWpYMmZJaU5FTEFqcTBSOGZWOVBsaG8xYjd1VVR3RjNYNXRMRGpJZTBGTk95Mk0zdVlYVWNTbHA1VWlOZXFjTDJlLU5r0gF8QVVfeXFMT3lNYXJOdmNzd0VpT0t0SnBCN3dhZWJKbjdBNl90dldHblpfTURWajB5dVBkYnZHb29OSHpYNDNwTTdoSUY2Q2w1RUZQakgzOElRUHZhczlSOUFDWmxmeW5IUFBkamY0QWdybHJUZ0daUHQyaHJJcDA1TE1iMw?oc=5",
+      "published": "2026-12-26T06:00:01+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1",
+      "summary": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5",
+      "published": "2026-12-26T00:46:03+00:00",
       "beats": [
         "Politics"
       ]
@@ -59,34 +169,10 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic",
-      "summary": "Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeW83X19jTVZrX0dFQmdOUGJjeVZtaDVBZW1Ibm92aHYtNVVwTi1paXhfQS1MdndTejNyNUUxcENRelN3aEczaWlRc1ZDNE0zRVNmRVpCNFoyVzBXcVJNVlhtM0ZvcV9GOWVTVWhqTENJdWh3RHFUbW1CV29Ea0UwQ3AyemJhbC1heU5XeFl0aGJuR3B6ZVdJaWluejY3bUthWkIzMA?oc=5",
-      "published": "2026-12-26T00:19:59+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-      "summary": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction NPR",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnBHTy1ldjNVcjZIVkRZMUdWVjVQY2VuaF9Mc3RXMFpIUTEtQkNNQVVlZHhCdUpFLXhLM25McjZmeG5OVVdIaXVId3FTdGNHWDBJcGh3Um1OZjFSSzVQMERIM2JiS0xZNmFENUllalhPb1VPVEF6amlnbjJlVFc0WmJVaGpGS0NiN3duc0xneHd3TVNfTDlzTUpCM2VnOUdkc3N5WUFEc2d3bFdVWF8ydkQ3bDVXbmpzNG5sc0I1ZzV1SzlPS3Bz?oc=5",
-      "published": "2026-12-26T00:01:13+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Faith leaders warn AI personhood would harm society",
-      "summary": "Faith leaders warn AI personhood would harm society NPR",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-      "published": "2026-12-25T22:23:20+00:00",
+      "title": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they’ve grown up - The Athletic",
+      "summary": "What we learned on NBA Christmas: Victor Wembanyama, Spurs show Knicks they’ve grown up - The Athletic The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWJQMHJSeW15YzhpNWtONXVyaVV1WTZOTGNwUFh4Zm9vMzExXzAxQnR5MExOU0QtNHM4QlhWTjdXOFRaU3ZsX2dVN2lYZFIxRzRRamxSOTV2dzE4REx1YW9DdVpJcG9Va0xlNW9ZY241enBTQ0tjQ1QxTE5MbjIzaHlnLUZJZDZua3NaLVM5bUZ3dVI3X3c?oc=5",
+      "published": "2026-12-25T19:56:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -104,54 +190,6 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-      "summary": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp NPR",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5",
-      "published": "2026-12-25T18:50:32+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-      "summary": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeDNjbVhCZ2tCQ3d6NHl3ZzdJVkR0MlNSU0lUQkRURUpnTWNGZHkyX29mMlc1d0c4aG1BdDVjYnZqdzE2RVdaZ245OVkzQ2pzVDdHMHM5OUUwYkN4OVNPRGxteHRGRkJ4RmZnT0dsWjBVaEtnVTdhQndTcDY5LW15MXZHbGpoVzhudFdiZjdTZWRteS0zQ3BXcXR3VGM4RVJBSWY4c2dNNWh1UTBnNWZqUw?oc=5",
-      "published": "2026-12-25T18:26:43+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "I Transformed My Home With Gear From 1996. It Was Nostalgic. And Annoying.",
-      "summary": "I Transformed My Home With Gear From 1996. It Was Nostalgic. And Annoying. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zcld6TjlOV296dHJ1bFdnMENaa2N6Z0lnYXBIZGN0eGVlTUhxUGM5OUw3Vm9EUVYtTUpQZEc2VzF5aUZPOEpVX3dlRlJjTS1EQXNPQjZGR3JxRWVzUWRnenhxWGF5RVRTM1FEUmQzVEJZQQ?oc=5",
-      "published": "2026-12-25T14:15:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-      "summary": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVhycnFWWVoxR0VyUzBRYmM3cVJSZFFTcnhHSWFQQk16bUMzZ2R5eTlrcklhckNKVUV2ZHBpUVdYUlJkVXU3MFE2cU1HLUhqRlhYajRHeUVvYXdSclBQazJFbXZXRGxBdkx3Y20yNXJpOGFIMUhsTUZzemJneVhvZVpEdU1CN1hYX1FoYnQ2YUJscERqbmJfX3lWSWJTdlE?oc=5",
-      "published": "2026-12-25T13:59:48+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
@@ -159,18 +197,6 @@
       "summary": "Finnish president says downed object was \"highly likely\" a Russian cruise missile CBS News",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0dtTklWR19PVzBaTHozSXUxczZNbXU3ZU9MbElzdXdMc1V2U2s5R2V4ZDBWaUlWWnE3Ykh3VkktQVNiSnNSYmRudkFJMkMyU3VJSWJvOVVHQVh0dWlPQVJOaE54ODI3RXRsc2VxdmtNY2NWQlU2OHp6ZGJ2c1pKQkNNaDVNTkZoSTZxVW9FWTVuLXVmVFc0Q01ZWmFiMU84RHlHZlc0dTFFQU9jZ0E?oc=5",
       "published": "2026-12-25T13:58:50+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "summary": "AI is accelerating cyberattacks. The playbook looks familiar CNBC",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
-      "published": "2026-12-25T12:00:01+00:00",
       "beats": [
         "Politics"
       ]
@@ -188,27 +214,27 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-      "summary": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3JGS2JCUU9ZZGtmWWhQNGVmdzVFWWJQaEZQVWpwb2VjMkpsM1Y5SG9LY3paN1Q1a0xhVlMzb1czWjFCUnp5YWV6R0R3VTBsWG11V0FoSEVBOEdWYzY2R1NuMk1pb3R5TWJJZXItdGkxOUdtbmd3QllDdElNWUNkeXJHUG1pZ2ZOUGYtOFU2b2N2NVZWMmxKOC1XdzBDUWY2RjBjTGRZNkFDaVRvVG14STNFbw?oc=5",
-      "published": "2026-12-25T05:49:54+00:00",
+      "title": "For This 89-Year-Old, Pick-Up Hoops Never Gets Old",
+      "summary": "For This 89-Year-Old, Pick-Up Hoops Never Gets Old The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWpIZkp0eUsyTzVNeExXc3k3dkg0ZURfMndsWUROLWp3M3doRnQxek8wcGlSTDI2a0JOcWpjN2JJS3ZoNEFGd0kxUEFFSm1VOUVVZ1h4STNuSXVPRUtBaktNb1V1UEROWGNSdFNUdUxiampuZ2R3TWFtaS03VUd4TFY0SGw?oc=5",
+      "published": "2026-12-25T08:00:15+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
       "lane": "General",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "summary": "Copper faces a $332 billion mining investment gap even as prices slide CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5",
-      "published": "2026-12-25T02:26:00+00:00",
+      "title": "Pacifica coastline withstands king tides after significant preparations by residents",
+      "summary": "Pacifica coastline withstands king tides after significant preparations by residents CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZEhEd0dYcG15ZVBKVTlxb0kwNDZRMS03eEUxMTF6amg5cDlsLWlKZXRWWUwyeHpGMEVFQ0FFRlJTVkJRX3FGZENhMFA2LVFQNE1uU3M4SkkzZlpmM3BKTm50aWRjTVllSU1Jd3kwSjVrTEpqNG5QbGZfQjZZdEd2TTEyc0xfaWY2SnN5WUY3Sm5kYURjOUVtZHNKcFlPSHRyRXU0Q2RrU1ZkcGM?oc=5",
+      "published": "2026-12-25T02:33:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -256,6 +282,18 @@
       "summary": "The gay hustler, the closeted director & the real Hollywood secrets behind Cliff Booth's opening scene Queerty",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlBmVDE5bFdTa09ZZ2YwYTBRMnRUdVNCOGtHZ1NoUmFpOFR5WkpzQkFWUTEzNHdsT1V0VS1EODA5TjZVWWVHeWIwTFpmd2Nrd2Q5dWZZamxSVkZua3dDVlNTZ0g2b3dQdlhVZTlpVGc4TU84VUM0UmdzRVhlWUlwUWk3Zm1hMUJibExKaUpIQk1fdUh2QjRUeDkxZUgzSEhrWU11eHRoOTRXbDdiZjBUVmI3OUlMR3ozdEhOVG01bEtWRGI5LVFyVmZ3OHY?oc=5",
       "published": "2026-12-24T20:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters",
+      "summary": "Crumbl co-founder Sawyer Hemsley & boyfriend Tony Bruno receive hilarious gifts inspired by their haters Queerty",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc05fSDZyMVloWml4d3Vkc25sWktXTldoVjZoUzUwX1FXekJESTloNS0tcGxMZ0pSQVQwXzFmS0FJVDc3bFNJeUpsbjhQZUlXRHNnRHNoelI2b0UycEV1cWVFUUg5Tk5kV1lLQjlUWW9raHJIS3JqQzZVRnhJcjNZS01Id05jemdWSWRvcmFYRGtPSU9MbFJVcy1HSjFKUjhUXzBGOXZPZENNTUltWDhFdUVCVmxsYXpNUUVCOXdjLURVMk54eGhsbUp6ZFA1TnpVUWc?oc=5",
+      "published": "2026-12-24T19:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -334,30 +372,6 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Gay model horrified to wake up to breast implants instead of the pecs he ordered",
-      "summary": "Gay model horrified to wake up to breast implants instead of the pecs he ordered Queerty",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE1SZFRmRVIzMm02YWVadU1hY2tGWHFtdlRKblpFZjZFeHpPN3NldS1TSi1rcDNxSUFjOUF3eVgyRURyOUFjRE5xWlVtTWV6NHdFenlwYmJPRzlMZjNRSWpJRkZEaDNWb1hSZmZDRG4wd1A3MjBOV2pvYnhFOHdzX19ZSG5CWEJOTVRGczgtbFo0dTlGU0NEaGJqd3lnSWlYdXZYcDlMYlJ3LVR2emJYZlZSbUQ?oc=5",
-      "published": "2026-12-23T23:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Trump signs sweeping 5-year farm bill at Mar-a-Lago",
-      "summary": "Trump signs sweeping 5-year farm bill at Mar-a-Lago CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IdmlvckQ3NEVwU2NQQXhCSk1oZ0ZFOVEtYldSNTFmTlFCX09ySWJMZlg5UHJXV3NHY1BTMmtUb0Ixako4M3RQeDZUX3BtWEJGZDdxM1NFUXMtNEwwMUZkSw?oc=5",
-      "published": "2026-12-23T22:03:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
@@ -366,19 +380,6 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcHR4ajN5V3gxanM2ZUsySWVuc3FEb0x1bDdCT05TSkRhQTdjM3pueWEzNExFVHpqVGx1MlZqenZfUnN2WFdFbDdsVFFTWjhVZktONDRUdjBsdG9hN2ZkUTF6NTdqbTRoWkxjclVLTkUwRVNHSVV4amFMOTFxYXRUUVNTU2h0U2I5SXNFaXc3a2p1cURNTFpoeS1qUUlBclgzY3NMOVpJYWh6RnJVZUdZR3kzNjRNRUMyOU94OEg4TFlieDVR?oc=5",
       "published": "2026-12-23T20:01:23+00:00",
       "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect?",
-      "summary": "Voters Approved Trans Athlete Bans in These 2 States. Will They Take Effect? Education Week",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ2hHX3BxcUk5RUE4M0RFSDhIQWNpZHNiQThqUHFnOEFRWDdPLUs4RFF2Njk0WFhkdTI5eVBmREhvWXhWeTJJRHhIRmstX1QtVEVWQWVSMlBqRDN4aU9ZZzFhdDFmWnZXRGxFTE8wMnVRX0c2a21Ud2laVDg3enZVeFFVUV9Ham42Y29EVWgtU3JocDNIelpjdW53NlU1cTJza284X2VCTjV0RjNKZ24zRUx6OWZyT1YzQXNPLUF3?oc=5",
-      "published": "2026-12-23T19:39:00+00:00",
-      "beats": [
-        "Schools",
         "LGBTQ+"
       ]
     }
