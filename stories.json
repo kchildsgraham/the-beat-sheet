@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T16:50:07.271789+00:00",
+  "updated_at": "2026-12-27T21:16:23.700061+00:00",
   "lookback_hours": 72,
-  "story_count": 30,
+  "story_count": 28,
   "sources_requested": [
     "The New York Times",
     "NPR",
@@ -17,18 +17,56 @@
     "The Advocate",
     "Queerty"
   ],
-  "errors": [],
+  "errors": [
+    "NPR: HTTP Error 429: Too Many Requests"
+  ],
   "stories": [
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-      "summary": "Israel kills Hezbollah military chief in major attack in Lebanon NPR",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
-      "published": "2026-12-27T14:56:47+00:00",
+      "title": "Trump says he plans to ban money transfers to Somalia",
+      "summary": "Trump says he plans to ban money transfers to Somalia CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JQVFkXzJzR1VkU215Zk9VekZGODhIdENib0RSQ2pFVVZjM3V5QThjZTV4WVVZaURPcmN3RXQwZmo0U3hYVUJyejlXNkJxZlB5aDM2RlZITzRLVG05aFNYTEV4WTZ2elFLcUlZbFk3TEJLNFRucWlDWDZkWko?oc=5",
+      "published": "2026-12-27T18:47:22+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+      "summary": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+      "published": "2026-12-27T17:06:55+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "summary": "Secret Report Found Air Force Was Unprepared for Iran War The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2w5RGtua3lNbDVPeGE3VUZTazFXU2FsMm1oRVBfX2ZBeE8zakV6TV9Eb1BqOVJpLTQyZUx3dFJLR2ZUWUhBcVZLT1BsS0ptRE1aUDJ0eTA2aW5rQS1oMG5sU2tWRXl0QVgta0Nmb2JFRGp2QXBrQ0w2d2x3bnFUVVJR?oc=5",
+      "published": "2026-12-27T15:53:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+      "summary": "\"Hail and Farewell\": A tribute to those we lost in 2026 CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFE1aDZ2aXlSMWU0UlFEaW1pWkF2TFBYczljTURQR1hWUjhlUXVld2JjYXVVZGtjVU9mUXM0VjFZSnMyS0U3b3FJWXRoN1k0Q2Yzck5vcW5ZRWZkTWlnSGhGRXl4d0VqejFhN1FjejhvSFZQUk5tU2JJYVJVa2dKOEktaWdlbkY4X2c?oc=5",
+      "published": "2026-12-27T15:11:00+00:00",
+      "beats": [
+        "LGBTQ+"
       ]
     },
     {
@@ -51,42 +89,6 @@
       "summary": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says CNBC",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
       "published": "2026-12-27T13:42:06+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "NPR staffers recommend their fiction picks of 2026",
-      "summary": "NPR staffers recommend their fiction picks of 2026 NPR",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjV0NWs1VG5qMnNTZlEwSEVudWNUV0hFUTh4dFVxRUs0dFJOd2I3NXh1X3JndG5sbm1DeThnbFFyYTlHU0ttU2xRNUk5TVY4TV90aHBISjJYQXFwRFJQTVVfbmJHaU1wT0paX2tBaHluY2FtY00wR2ZRQlQzeUEwUmRjV2xTSmFEX2lSVDB4U1h1eGVXTm4tYzh6WQ?oc=5",
-      "published": "2026-12-27T13:09:47+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
-      "summary": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper CNN",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5",
-      "published": "2026-12-27T12:21:24+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Sunday Puzzle: new names in news",
-      "summary": "Sunday Puzzle: new names in news NPR",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcnc2RG9VckFieHlwYnNwUFZSRmxsU2hTZVgtbUloalQ1WkJsa0hZQXMwUTZHSUFCUGVpRDE5azJYY3BpSDFZVWoyeUJTYV9KWVUwTmd2UlRnR2Vhd0RaNUdlNTV3SGdLb3ltRGxTaVlIZUI0UTZSa2oxWVYwQkpwMWZB?oc=5",
-      "published": "2026-12-27T12:00:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -116,13 +118,25 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "ohio-legislature",
+      "summary": "ohio-legislature Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sWkpCT2VIUGt1aVFfamg4Q2lDZGVtVUdLNjNGT1FwN05EQlZrV19tT3huZk53RUh3eDZ5SjFKSGI4VTRwc3hacVhSNGljMUlYWk4tc0VOcWE?oc=5",
+      "published": "2026-12-27T09:06:30+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
       "lane": "General",
-      "title": "1946 versus 2026… three presidents and a very different country",
-      "summary": "1946 versus 2026… three presidents and a very different country CNN",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5",
-      "published": "2026-12-27T10:00:21+00:00",
+      "title": "Opinion | The Year 2026, in 10 Charts",
+      "summary": "Opinion | The Year 2026, in 10 Charts The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVQkljRGdQbWhoVjVtcDFxYllPczg5dm1rSnR5c1l5YXJfUmhRRW5TczVydjlsRS14TFJ5LV8yRl9ld2l1WEs0ZEJQUThubUIwNU04OWltYWxWSXVyd3FlQXBzSXV2WUxxcU9Dc2t3VHNRWFFHeGQ0Rl8zUmZsc1k?oc=5",
+      "published": "2026-12-27T06:00:12+00:00",
       "beats": [
         "Politics"
       ]
@@ -140,18 +154,6 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Orange County priest arrested on suspicion of contacting a minor for sex",
-      "summary": "Orange County priest arrested on suspicion of contacting a minor for sex CBS News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc0dDdE1rb0NfbVc4WGVERlFYWnhaWWEyWWtIRzBXZ1BESGlBYU9qem5xYlBSMnN1OHRDNWw3Vlh6RnVZMjdjUk5SZTlXb3VOejNuaEJtTXNPalJnS2o1U255SlVYRlRtdjB1U1Y5LXNHS01SQW5rcFo4Z2FFalNHeVo0LU5fM19jbHFLUkVBdWtOUXM3a3p1SVJVNVk?oc=5",
-      "published": "2026-12-26T21:36:30+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -164,15 +166,15 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "Tornado warning issued for Half Moon Bay, El Granada",
-      "summary": "Tornado warning issued for Half Moon Bay, El Granada CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3QxRXJtUkZvSFJHSTFGUXRlbkhPUmpSRGc1a1daVXM3em1hSnFSSDZ4NWZpcndsd1huR0xZXy1samRZeXFDblVGaUJtaHFJejBJMTVfdDctVmcwOHFIWHQxTjRMYjdUdk1sdFdnYkZHUzFiTVpyTzEyd0wxWDJ1amJySlZEZ3F2NDN5Nmwwb2VibF9NcndFUEhR?oc=5",
-      "published": "2026-12-26T20:03:00+00:00",
+      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "summary": "Israel’s latest anti-government protest turns violent as new leader warns against incitement NBC News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdlpnb0ZZZ25DdmR4cnZlYXJMMWo4QUhvN1d0ZlNtaGZ4NVdGalM5NjJ1TkZURDJLSFhMd25vS0hrb1hFS3I0M2txakNLRjd1b0VQMXJsWUhjWkxBYnFJVWNaX0ZPN0tzLVB5eTR2R0g3WlI4TzhqeGFHOUY2Z19oN0VtVkR2QQ?oc=5",
+      "published": "2026-12-26T20:14:39+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
       ]
     },
     {
@@ -272,25 +274,13 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CBS News",
+      "source_feed": "CBS News",
       "lane": "General",
-      "title": "Opinion | Social Security Showers Money on Our Wealthiest Generation",
-      "summary": "Opinion | Social Security Showers Money on Our Wealthiest Generation The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1lKeklnOWFZdnZFV2h3UHZ0WG1hSVlKSzdqRThseGNFUEpxUjZkSlBkSExmNkpSZE5FME1GQkQ3RXJJc3BkcDNVZkNSdGZpbkw2RUI2cjNyb3ltMHZsUjZQbHpOblIydmZqRGJYTG9SUU5LY0IxckJYWUx4YXl2LThEWUFHdWJvakZ0RTJUdlk5SzhqX2h4dDE3akZOUQ?oc=5",
-      "published": "2026-12-26T12:00:24+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | What I Hate Most About A.I.",
-      "summary": "Opinion | What I Hate Most About A.I. The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xSmFpckllSHlubmZFZXVyY2FYT2tHa2I2Wno0RlNUdE5ramlZVVEwSm9sRW9JM0FETTgtYW1nc1BRcDFxcUpMRVN0QnJ1QUkxU3ZmRkRRM0JVRkRnbFNYMVFnZkhWZ2d3Ulc0WkZxT3I?oc=5",
-      "published": "2026-12-26T12:00:05+00:00",
+      "title": "Texas dad's holiday season disrupted after \"relatively uncommon\" cancer diagnosis",
+      "summary": "Texas dad's holiday season disrupted after \"relatively uncommon\" cancer diagnosis CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjBhZVBnOGR0cmNwU1JGVU0zTDJsdmJxVnhqQ0tSc0JDNEJmemNRTl9HUTJ2VzBQRnNfaU5QQnMxOFJVZmI1eTRLRjdvcFRDbEhVVXJpSWRNYWllazRSUU4xeWM1SEFXamdpUFN2ME9NVk5DSVNRRVhwQnZ1d3FtMjNoTUtzZw?oc=5",
+      "published": "2026-12-26T13:00:17+00:00",
       "beats": [
         "Politics"
       ]
@@ -320,6 +310,30 @@
       ]
     },
     {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "The gay Christmas family movie has a nearly identical straight version… but why?",
+      "summary": "The gay Christmas family movie has a nearly identical straight version… but why? LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjA5aGo1VG4wTFJMMFlmWDd2akttSmdKcVZDTTVGSEJsZ0VPbnNhczVKVkVvTlVyb1NDSlgxUy1oM0o5MURRcnBISkwxa3I1M1RPSDVlRGRDN0dTZFh6Wlc4NTZqUFVOVm5Tb0QwLTBZam4yREplUzZfbm9BMzRxZkJmaWVVRkpMbXdWblh6SEVIaVU0ZGhBd2dMRjlyUUhYbmN4NmgxSU1IY1dYSWpYWFktd25UUQ?oc=5",
+      "published": "2026-12-25T18:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Adam Lambert, Sam Smith, & Ariana Grande just gave some big holiday gifts to LGBTQ+ non-profits",
+      "summary": "Adam Lambert, Sam Smith, & Ariana Grande just gave some big holiday gifts to LGBTQ+ non-profits LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREhJaG4zbXFJalFfNlN3cHhmdy04bUFnX0pCVld0TlkwQTJ6TFVIVzd5enl4eVV0eEZueFlLS0x4UHZyLVZieE16ZDIwczdYOXJzVXQ5ZXkza2ROS1VNcy15eGJGakd1V3B3anc1RzdIaGpqMmpnWmtQc2sxRm55c0R1NFowZkg0NGZpOFVaU0FsVlFpN1VoTXI1emkyenNxNGVBSlFxdnFlVDBnYnVfSms4MVY1Z1NjX2EwVVhRaw?oc=5",
+      "published": "2026-12-25T13:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -342,42 +356,6 @@
       "beats": [
         "Politics",
         "Schools"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Who actually wins when America ‘wins’ the AI race?",
-      "summary": "Who actually wins when America ‘wins’ the AI race? Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLVlWTWVnQWlPcC1hbkZWZHNINW83SGtMZHVHcGNTTFZQQVBYOHdxUFo5T0Q3OXRGYWhBakZXZ2FtTkZyVUJtZ0ZtSUdxNjYzOUdlbmxEaDVCWmJENXlqS08za1BPMTY3QTExUmVB?oc=5",
-      "published": "2026-12-24T21:11:04+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Wow. \"Proud transphobe\" Nancy Mace actually said something half-nice about a trans woman...",
-      "summary": "Wow. \"Proud transphobe\" Nancy Mace actually said something half-nice about a trans woman... LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWkwbXh5M05hYktYSi1QWWpJcU5nYTZBTUMyRVY5LUMzYkVIeHdjMWp1bWhMbVFjdUY1bWNGRWJfT01UYUJ5Mm0yRlZUQUFuNktrMllEeEQycWVFeUtsbXhTRTY2M21OU1lwM1FiTGlldzNyY0J2SFdIQmVWUG9ra2RUN29BUHl0YVNvbzNkbi1mU2VqdFFZYVNGQzRTcjhabXd4MWNDc3Y5emYxQU1keHRzOVRObWs1eWpzU1BDZw?oc=5",
-      "published": "2026-12-24T19:05:39+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Trump will sign sweeping export controls bill despite reservations",
-      "summary": "Trump will sign sweeping export controls bill despite reservations NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
-      "published": "2026-12-24T17:38:00+00:00",
-      "beats": [
-        "Politics"
       ]
     }
   ]
