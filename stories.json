@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:49:12.549747+00:00",
+  "updated_at": "2026-12-29T10:32:21.398767+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,13 +20,85 @@
   "errors": [],
   "stories": [
     {
-      "source": "NBC News",
-      "source_feed": "NBC News",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "U.S. launches military strike on Cuba",
-      "summary": "U.S. launches military strike on Cuba NBC News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
-      "published": "2026-12-29T02:34:00+00:00",
+      "title": "The future of data centers is tiny",
+      "summary": "The future of data centers is tiny CNN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+      "published": "2026-12-29T09:00:22+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "Grade Levels K-12",
+      "summary": "Grade Levels K-12 EdSource",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNbERvbjBsUUhva3BsM1lhWUpGQlE2TmJqc3ItUUd6LUJLaFlmMXRqWi1nYnpiUlRjVEJyQ3NHd0dMaE9yNnJWN0JfTWdZSWFKOE9IQmd5RV8xZU1LaVQwZkQySl9vUXJaaGJSZ2hRak5xUGhYbEdfZ2hBREg1cXJmQkdFUlBRMmpjajlzRGFQWjlDSEczd21kZ1ZGbk1ZUDRvZHM5dFRGQTNwU0hsT3dPZEx1c3M5QW5abVFCQkt4MmFjckxGZ3NmeFlaa1JkdUxaVTNFLVhVWC00N2I2YmhhNUpyZkhjaXZIMWFfQ2pyVG9kZjBrZTlod3IzczBOb3BJSTUzbzVzZWh3djVVTWJHVl9VWUpBTGFPZ2Z2MkNjWDJoZlhTTkhDX200NmVPd183NURv?oc=5",
+      "published": "2026-12-29T08:44:42+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "EdSource",
+      "source_feed": "EdSource",
+      "lane": "General",
+      "title": "The California education stories readers couldn’t stop reading in 2026",
+      "summary": "The California education stories readers couldn’t stop reading in 2026 EdSource",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9veGY1elFITWNMX3JIQkp6YTdzSTFYOGFhZkJKWFFlOVFibDhJVlAxTmQ4cFRma3pGZkxmX2c1bDUxU2hYZ3A5SDdOV00wWmZRX1NIaE5VOUozYzNQTzJhcnVFN0o5LURXUjRDVkd3cENESnB4eHhF?oc=5",
+      "published": "2026-12-29T08:22:44+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Analysis: Do Trump’s Cuba strikes send a message to China on Taiwan?",
+      "summary": "Analysis: Do Trump’s Cuba strikes send a message to China on Taiwan? CNN",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+      "published": "2026-12-29T07:54:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "Education Week",
+      "source_feed": "Education Week",
+      "lane": "General",
+      "title": "Dual Enrollment Grew for Every Student Group. But Gaps Remain",
+      "summary": "Dual Enrollment Grew for Every Student Group. But Gaps Remain Education Week",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0RqSHhJNEJFWVFqWEI0RUhjZ0VKXzZzR3BhTnFxWDZpMndrTE95TUQtSHZjUHNiRzJISnFnUXpPOGp6dzNGTHZrc0tYS2xjTWNZU0JxcERrcWFlMkFfcFlxRmVjdFM4OWdFZjNuemV1enhkbGdWcU01ZWVjbWZ2QmVmVGJZT0l2SkFMdjJaMFFWLVdYWkZJcGxDMUNvZlBKSFgyV2hwWFY3N0tqTFE?oc=5",
+      "published": "2026-12-29T07:22:09+00:00",
+      "beats": [
+        "Schools"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
+      "summary": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident NPR",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5",
+      "published": "2026-12-29T06:29:50+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Several dead as powerful storm hits East Coast with rain and snow",
+      "summary": "Several dead as powerful storm hits East Coast with rain and snow NPR",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pSmVmd1Z5YUpnMkNhN2psdXhCbndsNDR6VEJjM3p1M29TY0xPdlZGeTc5MEpJXzRnMnphdTVheUcyTW84dXMtam5SSlVId0FzRzRiMllXS1pYcVRNNldaV1B6RmoxdEtMZmdjb0FOUUJTeEV4U2QyYWdn?oc=5",
+      "published": "2026-12-29T06:16:19+00:00",
       "beats": [
         "Politics"
       ]
@@ -35,10 +107,70 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "summary": "The Iran war tested crypto. Here's how Dubai and bitcoin fared CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5",
-      "published": "2026-12-29T00:21:00+00:00",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "summary": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwSGRiNXJfWmJvc1B5TU5tek9QRDJpaVRVVERJLXd1Q2NLZjlHMkNzRVRwQ0J0cnlnWTFtQjRZeHktM0xrSFpDRUZSeGdpNTNCeXdrUUgxak51WmdkS2FvODV2czIwUlFzX0MyUDlic0J6UDhm?oc=5",
+      "published": "2026-12-29T06:00:01+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "US strikes give us ‘hope’: Fidel Castro’s exiled daughter says",
+      "summary": "US strikes give us ‘hope’: Fidel Castro’s exiled daughter says CNN",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHhveTBGUkNtdW9rQXlhbjNxQkZVaVAxUTBJZ0pHcFo1MjdSMmV0cUFFNmIzd1FLekJZYkQ0OGRaZUx3aS1LTTQtWm9Ud0R3ZnhPOG1XWUpFUUlCb0hKb1JZMXFHTlRQSUJHaV9jYjFVTDNSRzZIdmh2eDdONnRMXzRGbFZnNnJySXdYVjJBZTBsRnp4d2pnT3M3LUJGX3JzRU5xaERxN0NpVW1ieHdHVkRoWVpCOUdm?oc=5",
+      "published": "2026-12-29T05:39:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "summary": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRHg3ck1ibkg1UDRRTzc2bmZDc2Q4ZU9XUXRfVkNhSUZXUEgzemZLcnkwVk9fNUhxNFFaYUttU2FBbFFuc19xMm1aam1uR2lseWxkNnRmcmZwcU94RjBDY2tWUjVQN1FyZXfSAW9BVV95cUxOcWpMSTI5cmZKUWVpQ3p5a0h5M0dUZ3ZaVnRPMnBtaERlSE5GRmNyaUZtMWZfWXRFNkRWOW02aEI3dDYxRnNEelk0ckR2N0Y3eEJsQi1aMkJMclNhc0NHaGVHSjZibnJDbnRPeEUwM2s?oc=5",
+      "published": "2026-12-29T03:59:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "summary": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+      "published": "2026-12-29T03:53:00+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
+      "summary": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+      "published": "2026-12-29T02:57:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland'",
+      "summary": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland' NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTFzOS16cE9CWHhOU1AtTGowV09vdTFYQTVfTTJqdWE2NUVZd01jYmxnNzBWdHkyZHBhbnViR193TTIxYl9PVkdUTHVMQk4weWNiUFBOcWZrOW5wZGFoVURWakNGc1BxcnNlMjUxR2FEUFMzclN2WnFpZWVmVjlfRHlKTkQxUVZCNFdYTEFrRWpRRjlPbERINUF3LXNOeGgxOVh6OWUyUl83cF84MGZoSkw0SHZ5VHdEaVEyQjVlaTFwRTg?oc=5",
+      "published": "2026-12-28T23:32:13+00:00",
       "beats": [
         "Politics"
       ]
@@ -56,51 +188,15 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-      "summary": "Tuesday's big stock stories: What’s likely to move the market in the next trading session CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWNjaVl1bGVCWjhBMDBiaFV2aTVXSzEzZzRRNGR6NGdKNnlhUFNwTFI0bGM4cUxiVlRta3VUazBidzZCRkdhT05Ueml2blVveG5NU3dZSmtTYkRQZDRHSldnTGR5eDlpeGV6VzFscmpjd1ppVFBHR1F2MGtsQzJ5RE9IUVF0LWk0NVRVbGpxOEFlMkpyaE5JVzE3UQ?oc=5",
-      "published": "2026-12-28T22:59:41+00:00",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Trump links Cuba to progressive movements like BLM following airstrikes",
+      "summary": "Trump links Cuba to progressive movements like BLM following airstrikes Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTi1XS216ZHBuRHUzMV9nb0xKcE5hd1VWS25ackp1SXVOWXBUWHpJTUU1aVdpTGlwVzJabmxxWF9HbTVma2NGamJXQXc1X09sOFhFa2dsdkE1MEc0WUZxWVlScTd1NmxjZFZWSEFvWnBYbXNWUzdsMzlIbDBEMWc?oc=5",
+      "published": "2026-12-28T22:57:15+00:00",
       "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
-      "summary": "Cuban-Americans react to U.S. airstrikes on Cuba NPR",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORkpPeDQ0ODhLVGhFcUdGSmRkb3lfUUhuLWdqQnowM0czTzQ0RGRSUUdoZTZOX0NSX0ppNjNOOVpLNVkyZkV0UzJmQlhOdnZKbEY2bU5CWjQySFI0MkY5STJ6cm9sbEptZDU5RXdHRWRWblRhMS00UlNYWEdFdVQtR1BvaE5hM2M3MUVMa2UyS0JwUVBoSC13?oc=5",
-      "published": "2026-12-28T22:18:05+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "New blood test can detect changes associated with Alzheimer’s disease",
-      "summary": "New blood test can detect changes associated with Alzheimer’s disease NPR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPai1GeVprdkgyNmRTS0NQODQ4eUNRd1M0WF9WQUttdnE3MkpUTjhnUzZrOXhRWUZTb09fWG9uOF9odldEMWFmRC1udkdNdFBwajNJdy03NWtjTWZtYUtJVzJKSlJoN19jVWpyZ0pLMG5Qalh0eUYydFpiaXg3Sk1OVWM4VEcyZ2RtMmJncUdsbVJzemFaNV95V1JZcmtGSk94YmhjLWhnQWJGZHZpaFZWN1QzNXY3dWc?oc=5",
-      "published": "2026-12-28T22:04:32+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Who runs Cuba? Inside the island’s power structure",
-      "summary": "Who runs Cuba? Inside the island’s power structure CNN",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3BqbG5lVU1fcTV2SnZLRndHM09xUzJGUEEyallFTm1rS0pmRmUzYmJuZHpHSUt0TkJ1UUpQVWtNRnRJSTdiQWlxNUhHdWF1ZVlzT09Hdl8xZjVPRDNEME02cS0yQnNUeTB6N0Y5dTlKWlRXV0FOYk50ejZmUDdfag?oc=5",
-      "published": "2026-12-28T21:08:19+00:00",
-      "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -113,54 +209,6 @@
       "published": "2026-12-28T20:32:38+00:00",
       "beats": [
         "Schools"
-      ]
-    },
-    {
-      "source": "Education Week",
-      "source_feed": "Education Week",
-      "lane": "General",
-      "title": "Dual Enrollment Grew for Every Student Group. But Gaps Remain",
-      "summary": "Dual Enrollment Grew for Every Student Group. But Gaps Remain Education Week",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0RqSHhJNEJFWVFqWEI0RUhjZ0VKXzZzR3BhTnFxWDZpMndrTE95TUQtSHZjUHNiRzJISnFnUXpPOGp6dzNGTHZrc0tYS2xjTWNZU0JxcERrcWFlMkFfcFlxRmVjdFM4OWdFZjNuemV1enhkbGdWcU01ZWVjbWZ2QmVmVGJZT0l2SkFMdjJaMFFWLVdYWkZJcGxDMUNvZlBKSFgyV2hwWFY3N0tqTFE?oc=5",
-      "published": "2026-12-28T20:31:14+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power",
-      "summary": "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power CNN",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
-      "published": "2026-12-28T19:51:20+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
-      "summary": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next CNN",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNW03a2NvemRQcnU1d2g5eHBoNHV1cm9uSUNMVVdBTzBxOG1VOUl2UEpUOEZQNU9sRzNVMFhCZExBMFNvU3FlcFdVdEpCc1NJVmhGS3pjZlkwNlV2VUNpZ3BWblh5RElWbFZKNg?oc=5",
-      "published": "2026-12-28T19:25:29+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-      "summary": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors CNBC",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakxGbURvZ1NPbGdWcU81VldhSXF3Tk5WN21ZWWNrM3RjWldkejQ0Tzl6U0poMndNWnVVa2ItelF3bVk4cWhDRjNKM19QczBLSk9Yd0xCQVB2U1YwTG5hYW43UGRYNy1URU1LbzU0Nlk0aGlZS0pOUEVaX2ltZHZwNEF1enpqdFh1MjdtVkFzdFRTR3ByZ3RhcmYzbFB6UFJsRUxwMDdKVm81RWpkOHVrYzFIbUpNZEVNQmVzZ21iaw?oc=5",
-      "published": "2026-12-28T16:54:21+00:00",
-      "beats": [
-        "Business"
       ]
     },
     {
@@ -197,6 +245,18 @@
       "published": "2026-12-28T15:00:00+00:00",
       "beats": [
         "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump calls Taiwan part of China and is met with pushback by the island",
+      "summary": "Trump calls Taiwan part of China and is met with pushback by the island NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
+      "published": "2026-12-28T12:36:22+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -239,18 +299,6 @@
       "source": "The New York Times",
       "source_feed": "The New York Times",
       "lane": "General",
-      "title": "The 30 Greatest Living American Songwriters (Encore)",
-      "summary": "The 30 Greatest Living American Songwriters (Encore) The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmtKQWRjNmYzQy05YW5acmtzMjlSY1ZTN0o2Yy1hTW1mN21sdERmUGJvaUk5c0gxVEVoRUlOM3VKY1l2VjhXNWZmYXg1dFpBdElTTEhsS1dldnRudmZLVDJzWXlUX01VdTJJVENlb0JubkdyVEJ5Ry05Zk5fVGJNeEtfYl9SQ2cxWmlJWGo3cXIwdzAyWXc?oc=5",
-      "published": "2026-12-28T11:17:28+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
       "title": "‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?",
       "summary": "‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad? The New York Times",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzB6Yk1kcmkzWXpJZ09DeEczZHVfcmZrZzdKY29KMEhuZWRqanFkcUJoOXJIMnFyajhoLXctakJneEJ5RThja2ZmUDFtTHlYZHlKMjVXTFhZX01BTHhYZWxNbU1sS3Btc0t5VjdrLXBFLTY1a2RuYmNIRWNUUWptWjF0aGV2dXRxa3IxZndramVLZw?oc=5",
@@ -282,18 +330,6 @@
       "beats": [
         "Politics",
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-      "summary": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGNOWDV0S3Z1Sno2YnR5cUwzaHdSajJ4WllWYUdKOHg4V1BuWGxFLTBxX1kwZDRuRnFIdUF2bnk1Z0c5R1F4Z2ZVM0Q1LThobDJ0T0QtN0pFb1lUc01UUGFUdXlHOHRVMjJNaEtVdWMyYUo2TmJoWnBsbW9uWTJLcU5ydlRyZlpveXRzOFVOMVhpUHlBN25MUTNYZHNWZzQ4YmVUX0FKMm1KZTFaa3RkX1hKOENyaTJWbXRBbTh1QzRBNi15dXF4dQ?oc=5",
-      "published": "2026-12-28T00:15:03+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -342,43 +378,6 @@
       "published": "2026-12-27T18:26:00+00:00",
       "beats": [
         "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Baby Jane, a royal romcom & furious First Wives: Gays name movies they never get sick of watching",
-      "summary": "Baby Jane, a royal romcom & furious First Wives: Gays name movies they never get sick of watching Queerty",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMk9KNThLQzZiUDBfcWt0TlBhOWVQbC1Sc0JMeUloaXh2S2hCNTh5NjI3dTdKLTFkeGFsYnlmeS1kZVhwZmhxVG9yRzd3azRqWnRXSHR4RVlrY3FWamRYeGFYLWl1Y2VFWndWNUpvVEhjd2ktR1FUeGZIRGN4Qk4tWDIzaDEtTFBuU3dGaERlcDZDei1kRUJXclZXTk5lcks3S3lHdmVzSEJtYjBzcTJ0ZTJHV1lMYlU?oc=5",
-      "published": "2026-12-27T17:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Uganda's president's son calls for an end to \"Kill the Gays\" bill but stresses \"I hate homosexuals\"",
-      "summary": "Uganda's president's son calls for an end to \"Kill the Gays\" bill but stresses \"I hate homosexuals\" LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWRPbVpJak9DQ3FKRG51U0MyQk9oQU9yY1Nod005RXZDV19seXVPSUN2TlhqSEkwNHR6dWhiLV9uUWtBaEc5N2c5aVQ1N25DU3JtQW1fX3FFU3hFUDItYUltZkJUdG5SNF9WdjQxbEdQOGx0SkpZZmhFUWlaMjJvSGk2T1BpcnRhZ2V2WDdzanNjRkJtTzZ2aWhodE9SNjN0ZmNpS3dQWUVtZHRzMGhIS3RpaUhkalNlM2x5YXdUQVBoa0U?oc=5",
-      "published": "2026-12-27T16:00:00+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-      "summary": "\"Hail and Farewell\": A tribute to those we lost in 2026 CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFE1aDZ2aXlSMWU0UlFEaW1pWkF2TFBYczljTURQR1hWUjhlUXVld2JjYXVVZGtjVU9mUXM0VjFZSnMyS0U3b3FJWXRoN1k0Q2Yzck5vcW5ZRWZkTWlnSGhGRXl4d0VqejFhN1FjejhvSFZQUk5tU2JJYVJVa2dKOEktaWdlbkY4X2c?oc=5",
-      "published": "2026-12-27T15:11:00+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     }
   ]
