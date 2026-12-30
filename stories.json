@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:12:01.399621+00:00",
+  "updated_at": "2026-12-30T07:00:11.214790+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -18,7 +18,6 @@
     "Queerty"
   ],
   "errors": [
-    "The New York Times: HTTP Error 429: Too Many Requests",
     "Education Week: HTTP Error 429: Too Many Requests"
   ],
   "stories": [
@@ -26,12 +25,60 @@
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
-      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
-      "summary": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters CNBC",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJmYk0yMlo0dENWVEhUcGcwcHF4ZlNlZ3AwTmZZT3FXblNhUFZrMXluMklocmdxYkM2bG1DMjdiY18xcnZkMUNaRS11clZJbUdrOVFuMEdtY3pBcU1CSUhVTmtJNUNBNExxVnVDemh5S1F6eWt1UFhjX1ZSUGdCbVdlTVZPNl96N0dMQlJ6QVVOcFHSAZgBQVVfeXFMUDdaeExzbnRPeUlMUEFGSmlzeE9ySEZkeHJlOUkweTNabU5EZXd0S0QwaEQyTFloa1p0VXU0WWpvSXFqMWp6M29fbnd5S1RfRFl2TFJ3dXo1c2hPaXZldVBpQlpHX00zNmFnVWEydFZxRjhKTjA2T1U0V2pjUERIb0V2Tk1MSTdoTFdTTUZYX01JUUxXazRjQkM?oc=5",
-      "published": "2026-12-29T22:58:16+00:00",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "summary": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5",
+      "published": "2026-12-30T06:23:11+00:00",
       "beats": [
         "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Questions Congress should ask about the Cuba strike",
+      "summary": "Questions Congress should ask about the Cuba strike CNN",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWt4ZFgwUzFMRmh3cGpTNW42RnRpNThzRjlBbUdVWURXNzBfNXNfR2FaTjFOY2FhaHk4UFJ6RkhRRzh0RE5kd1RoeWszcndONEYxVzlmd2dXNlJhTlIwRFVhaG1KdWRTbEJyUThodnZnajlRZVNtTl9xVkRNRUxDT085cw?oc=5",
+      "published": "2026-12-30T05:00:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "summary": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wbUVPb1RMV3hQV3o1OVlQWGE5amt5aGU0MjBabFE0SWtIRlVXYVBuZVNKNTZRWGlROGF1WTdsMXRoaFBYQ0UycFB4SUJOeHpRYUM1cnVHYzFaUVV4WUJSazZWM0hyejU5SHpnRtIBckFVX3lxTFBMOERwUjVNMG9jeHI1TEhFQldzTnVVZmxDTXduVk94X3h3SFpRRUk3VS1vcmcxYVhVY0lpeFhmSW9FY2w1NVozNTJmSjhRSjRTTVJ4WGlDa3FkcE1ZemRxb29DS2tDTGdtV3RJVXNld3BnQQ?oc=5",
+      "published": "2026-12-30T03:07:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
+      "summary": "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market CNN",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5",
+      "published": "2026-12-30T00:27:22+00:00",
+      "beats": [
+        "Business"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources",
+      "summary": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJUZ1pRN25UNXhWS0ZZSk9sX1ZzWGtJMkxzT2M0Z2ZWT0lnQkFvbUd4Tnh4UUowNWN0MmdQWVVVTWlvQWxKTi12dHdkTFNlY1ZUUW1tdHlvVk1QUWszRU9wTGZjWkJjSTlPajJ1M3lEaG1TazBGRVBaeTEzWnBTUlh2Q3lKenhNSmFHakZZZUFTQlpXSHdkay1zR1hFa0tIQmgtbGNBZEZkVmVnOVpxWHlVaGliYmdD?oc=5",
+      "published": "2026-12-29T23:05:19+00:00",
+      "beats": [
+        "Business"
       ]
     },
     {
@@ -47,13 +94,25 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "The Advocate",
+      "source_feed": "The Advocate",
+      "lane": "LGBTQ press",
+      "title": "Florida LGBTQ+ capital to lower Pride flags before anti-DEI law takes effect",
+      "summary": "Florida LGBTQ+ capital to lower Pride flags before anti-DEI law takes effect Advocate.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YV0hFQ3d1ZkpVT3JHblVibDIyeTliQkdBdWhhU25fUXFoX01ja3lyNXJfREgya2NuaUU3SUcyUlZWYW1MX25rQ3JlU1Q0QzdpWVliVk9JUVZjQjVpQUZLNXZJYzlGZVZuZVdkel8zU2h2Tkl6dnhaTg?oc=5",
+      "published": "2026-12-29T22:12:28+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
       "lane": "General",
-      "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
-      "summary": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5",
-      "published": "2026-12-29T22:08:45+00:00",
+      "title": "Texas Landowners push back against the Trump administration’s border wall plans",
+      "summary": "Texas Landowners push back against the Trump administration’s border wall plans NPR",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVQyZ0lBWkdyWnVXRFFtbGdXQ2ZoeDUzV1RHQVBOcWVOZU9CTzB3UHp4VDM5SnAtMkNMaExKSkh0WExvTE1UZy1hSVhQbXZOZ1VyeDZUdTM1NFRQZEJqWTF6Z2F2Znhobl9ub1VCWFdzeUZkak5fXzh5NzY0RGdvZU91LXlSQQ?oc=5",
+      "published": "2026-12-29T21:46:38+00:00",
       "beats": [
         "Politics"
       ]
@@ -76,8 +135,20 @@
       "lane": "General",
       "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
       "summary": "What Trump’s Cuba strike could mean for China’s Taiwan plans CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SjVmc2V2bndjdmhlT2FTT3MwTFdQdHpNWjE5SkNsa1h5Qjh2M2tYSkY4MUZ6UFhGalgxWXZOS0stdVhoMkxiMkJJelNMN2Q2dExuRy1IYTlNdmJkaTB0ODlRNmJPQ29wUGtZYdIBckFVX3lxTE5JbXR1SjJlM1VOZktHeW5zOGJ3YldOdzNlVy02d0hnR0RMdXpDbTItZ181eWlwY0lKRkJkQlpHUDhqS0NkWjZvQjRCTUVYRFlERFhGVUZjNzVrMnhDM3Z3ZGdoUzRYZ1lfV2Q4cHZmWlRldw?oc=5",
       "published": "2026-12-29T21:31:47+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "published": "2026-12-29T20:42:51+00:00",
       "beats": [
         "Politics"
       ]
@@ -95,6 +166,18 @@
       ]
     },
     {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "J&J moves forward with $5.5 billion talc settlement",
+      "summary": "J&J moves forward with $5.5 billion talc settlement CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1NFczNIT0VFQXNoVHY2QU5sbklBaGNkSHMwcVV2dHhGWGducnZiUTFMU1hrSXlmSDVJZzdiRTRKT2plMTFZX1RqX3VVaUtOdFB5V2hULWR3dmVfOXlCUlpld2x4MzZGYU8xMW1URHhSaDh1Y2RKcXpRRHAxc0szc3RCUlQ4WDA2UkY0?oc=5",
+      "published": "2026-12-29T20:16:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -102,42 +185,6 @@
       "summary": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, reports say NBC News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVRCTmVGR2llLUxtTTV3dXlZSl9ySjl3OXRQV0lQRG5iWGprTHNrV2lMNmhTY1ZBT2l1RkRwb3EwUUlXZHlScE1HT1A2bFlRSl9BenA1bFVlaVhjM29sTXFYWngtQ2JTVV95YzFYa0puT3g4dGtUOUZ6V0RoME04VTZoWVRpUnJYRTRhZ0pPNlgyMExvdHAyNEVuTFg4b0hCMXhsN25VWVVxemVjZGxR?oc=5",
       "published": "2026-12-29T20:06:07+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-      "summary": "8,000-year-old cave art under threat from mining boom in Turkey NPR",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDNFWVVrNFBIVDJtLXBOdGVWQi10S3hyV29va2xZMEFKb1dFTkJLR3dpRVRCdngzVzBpRWFMeVBXWURMUWVEa19HT3E5bXJQbnZ1RWZrRjRNMlBVZ2VELTFsZ2lRdWlMMTJPOFFNbnlRZldGY0xNd1hLNlozT2R2eVM2WQ?oc=5",
-      "published": "2026-12-29T20:01:21+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Emilie Kiser says she was ‘blinded by rage’ at husband after 3-year-old son drowned",
-      "summary": "Emilie Kiser says she was ‘blinded by rage’ at husband after 3-year-old son drowned NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVJuVTFNR1pvcy1nUko2YzlzdGtRaW5iX3hIWVFzYVdSbW4wT0NjbHJZdmZ4Tld0alZtR2dhXzNPbk1kbHhBUWJXTHVWaXhKNG1BdzNyd0JzS3Fzc25mYVJjZVR6RlpCV1VuYnpzbjNrX09nb3ZUWVlwa19oUlpTMTc3MFBFczc2RVpQbjZiN29GM254bVZXTDU2aWxLdkV6ZVhBRW1lZFlpT3NsT3BwMEFvMA?oc=5",
-      "published": "2026-12-29T19:22:51+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Their county signed an NDA. Then a giant data center rose next door",
-      "summary": "Their county signed an NDA. Then a giant data center rose next door CNN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3RpZjZPaGZDWUNaV0hTaUROcEc1MldvUlZQamNNLU1IZnVJVUxGa3J3RFZBNFJmT0hwaTFIeTVIcFFnbGtRRFpWVldvdnVrR2FRZUJmazNvNm9BeVdLZE5DSFNvRW5TNTFJeWI4Nzc0N3AyUk54NTdnS05hN05scmNDdEk1RkIyTmxfY3h0UmxudnJBTm1kT2pLUE5xNFZ5?oc=5",
-      "published": "2026-12-29T19:11:30+00:00",
       "beats": [
         "Business"
       ]
@@ -155,15 +202,15 @@
       ]
     },
     {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
-      "summary": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement CNBC",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDNKdW55Z0lXSGZkWHNmajNDM0NCZzBWa0RNOUxDU2ItNmYtbjNGb3NwdnNuOWVVV0tYMkxpUUV6bmNsbTFoWGJ1eURmSUVWYURCQ2NVWnByQmFPRzQ4NlVuZ2xRWVRaOERqRlZIT3A4bXFMTWsxYWRjNmFaMkd4bFBrdV91bWtwVVpVWDVCX3NTUdIBlwFBVV95cUxPMEs1eTFRN2F6eDhYQWRVWWR6WGxFcmFGUFFLSmUzQnVhX3VVdzJ2SkphUzVnSy02ZEE1WTl4S1pOSlE3dDNhTm1LOTVVcXM0VkM4bng3S3NJeUdyWTM4WjZxVmNKNU81UjVRVzI2RUFUODRNcnJhUWxPT3czTGhGMTNEUWs5cElUWFV3Uk1NZnJjMVdxWnNV?oc=5",
-      "published": "2026-12-29T17:05:27+00:00",
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "Man loses 2k followers after sharing a pic with hubby - but then something beautiful happened",
+      "summary": "Man loses 2k followers after sharing a pic with hubby - but then something beautiful happened Queerty",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVB2WG15MkJPbnMxdHFwNU13eEhYRHdjSXZrWU5FbFVVdzNRQlJRTzVxdHR2V2NYdVE1U1VpR0Y3LWJVamhFSm5oM0R0cExWM0FiTkFCVWdUWTNvUUtmVm1OVXRIdk53dXZqYXQ2eEJsaWh3ZC1MMmo2ZVlqaUR4RmpoemhScnA0eEFtYXlIOW96STZmcjVyMkdRQkdoRDlGZ1ZwOGUwNjF6SHlmdkFXY1A3QUljZlJ0THFtQ2llNUdZMjA?oc=5",
+      "published": "2026-12-29T19:00:00+00:00",
       "beats": [
-        "Politics"
+        "LGBTQ+"
       ]
     },
     {
@@ -174,6 +221,30 @@
       "summary": "ABC’s James Longman moved to tears by 40th birthday gift from husband Queerty",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS2FiWmVqeEdwcEM2YmJ2ejNTVWp5dWRlOXpqSmdmaXJoT0UtaTZRUThqLVllRkRScjRVOERIejJDU1ZpdnZ3ZjNwQTZJTm9ycDEwQ3JQMWcyQXBCOWk5YW9OVmVBU0NNS3FBSXNWZUZzd252M3RRcEp2UkhBWVJuRDdSWHQ3cVltNExqbTBWMmptOE1jOWtlUXRQU3pUdXhNM0lnbQ?oc=5",
       "published": "2026-12-29T17:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+      "summary": "Trump’s Strike on Cuba Could Embolden China on Taiwan The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
+      "published": "2026-12-29T16:47:56+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "Democrats just swept the midterms, but more LGBTQ+ Americans than ever want to leave the country",
+      "summary": "Democrats just swept the midterms, but more LGBTQ+ Americans than ever want to leave the country LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUTNMQ2xpcTFtc2RHRGpHaVhLZVdNWjZNRURtWWNXWWhMaS1tbWljem9BWVZSd2stUVEwWE1iRlVRbHBoOHFtVTVsbzVFN2xOMDhIREsyeUdFU2U5c0JUcEFuQ1hMQlUzaVp2bTMxeFdRR2hneTQ3X1I0SUZybHVqa0VxN0g5WXBjREhHa05OR2FQQUhaZWxxRUZaS0JYbVNaWVp5ZlpVTk5xVzhrdWFlRTk3Y080RFhnUmtEd3dmNE5TUU5uam5SQ25LMA?oc=5",
+      "published": "2026-12-29T14:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -215,13 +286,49 @@
       ]
     },
     {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Bike-versus-pickup truck crash in Santa Rosa leaves woman hospitalized, police say",
+      "summary": "Bike-versus-pickup truck crash in Santa Rosa leaves woman hospitalized, police say CBS News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeW1OTHZUaDB0b09iUmtTQ0xaVjJMeGZkZHRyUERnY0toM1gxTVFvNXVOYXFubDF3SEV6LW1IcU5XZGpFX3pkZU9XZHdscjRhWGV0M3hlUWR5YjBOWkVqS0JTVjBSRklkOWJUTFlFTHduN2NLUEljNG8wV2twc0p1ajV5Xy1xcTM5UlJ4R2kwbWkxdHZ5RlFoTXhpZm0?oc=5",
+      "published": "2026-12-29T04:58:56+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News",
+      "lane": "General",
+      "title": "Democrats call Cuba strikes \"reckless\" and urge war powers vote. Most — but not all — Republicans side with Trump.",
+      "summary": "Democrats call Cuba strikes \"reckless\" and urge war powers vote. Most — but not all — Republicans side with Trump. CBS News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnBHMXNlVENNYUtjX0tyQ3FvN1NEdjlRTU5yU2lURS15UUN5bFo3RC16Rm9ZM1JvaXU5SG9CNVRVdERvQ3NOWlczN0s2R085X2lzbUxwZXFtSWN6VFBuYlEwSFZ6czFJX3RMSWwzMFpBRzVPOU5MU0ZoWUk0TlhzY2FmUDNPNW9vVk9jU1hn?oc=5",
+      "published": "2026-12-29T00:03:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Cubans fear U.S. strikes will make life harder as power, water and food shortages worsen",
+      "summary": "Cubans fear U.S. strikes will make life harder as power, water and food shortages worsen NBC News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVnBHQXZhZ3hSYmVVNWY0a0pVX3dEZ1VPTzBXMEhUTmdJSlVBUWxKTk9lZ0FaN2xSY0FFRVpaRVlyZC1uTHJGc2FEMml6eG9HdTRndFB0d2dCV1V5MDMxX09GSlIzd3kxWkFTNC1lc1BCRVJhSzhFc1paUEU2eU1RNGU0VmlaLWg1TjR2cUx5YjJqbmNRWkpfYXI0YlRURWpFODI1b3lNaHNNTzhsWmVYSDRMb1NmZnM?oc=5",
+      "published": "2026-12-28T21:18:09+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "Trump links Cuba to progressive movements like BLM following airstrikes",
-      "summary": "Trump links Cuba to progressive movements like BLM following airstrikes Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTi1XS216ZHBuRHUzMV9nb0xKcE5hd1VWS25ackp1SXVOWXBUWHpJTUU1aVdpTGlwVzJabmxxWF9HbTVma2NGamJXQXc1X09sOFhFa2dsdkE1MEc0WUZxWVlScTd1NmxjZFZWSEFvWnBYbXNWUzdsMzlIbDBEMWc?oc=5",
-      "published": "2026-12-28T22:57:15+00:00",
+      "title": "Are anti-trans philosophers oppressed? Paper suggests they can't get published in good journals.",
+      "summary": "Are anti-trans philosophers oppressed? Paper suggests they can't get published in good journals. LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXRmeEdxWkN6c3kwN1BkV3d1VDZrLU5LYWlMNVVlb29aWXlxenpyVmhkenZCR25FR2VKUWQyZVhlaGR2N1pzSjVhY04yOFdnY3dRUFZLc0xoLW50SU1jcy15dXNIU3laVWlscU1oYW1seU1MWEV3S1pvbjZfelZFSlNLNWdJQXMyQ2pRTmRwUll1c1ZLcV8tX2xmY1pJTy1pQzRZVVhRYjhpMS01U1Bjc3c4Y1RJY3EtWUhtOVUxUE9OdDZjSGF1UUFB?oc=5",
+      "published": "2026-12-28T20:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -230,11 +337,13 @@
       "source": "LGBTQ Nation",
       "source_feed": "LGBTQ Nation",
       "lane": "LGBTQ press",
-      "title": "Ten Hours inside AmericaFest’s Fringe",
-      "summary": "Ten Hours inside AmericaFest’s Fringe LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzTkdSWlEta3poU1JPUTV0Vl8wR1RHN3V4cmdGdW1qb1hPZ0s4amxKWEVXV0NYdDhrRm1BUWg1QklqQlRqRDhuMmxwaFJZN1N3YVhCXzVkamYxQnhIVWxfZ2pzbllJYTBWNjhZVi1ERFFGMEVqQ3drVXMtQ2Z6QQ?oc=5",
-      "published": "2026-12-28T18:00:00+00:00",
+      "title": "U.S. District Court upholds injunction blocking Trump's attempt to boot trans military personnel",
+      "summary": "U.S. District Court upholds injunction blocking Trump's attempt to boot trans military personnel LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1YtbHR5MHBwZHVIUzVva0c2V2YyZWtfYTNoNDRjOHAwR051LTJ4T0xVZmJ5WVFOUXoxb2NGanRCbGZBVTVoNjJETWVEVTZWeVlETkExTWxZLVU4dzBJVXVGcG10Yno2NktiNV9sWFhhWDV6cDVqX0pvSDVMQVZUa2lkUlk3YWVueFYxQ2pleVpnLS14d0dSS1B1MWFxRUwzdmlnVEV3QW5TdWgzc1d4c01HNFh1Qk9GS0FJVEItam11Y2I3UXgzVUZOOA?oc=5",
+      "published": "2026-12-28T19:19:45+00:00",
       "beats": [
+        "Politics",
+        "Schools",
         "LGBTQ+"
       ]
     },
@@ -242,10 +351,10 @@
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
-      "title": "Longtime queer couple navigating dementia receive a surprise gift after going viral",
-      "summary": "Longtime queer couple navigating dementia receive a surprise gift after going viral Queerty",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFpCQUNCbWZvSkhBT2lwWTR2Tl9KYmNtcVN6VmdwRE5PM3pLeWYxSUdqSHJHS3VSZUZUQ0QwTk9vV3I4ZDNpR1pFYVZ4eFJtRDVQMDFNS0otMWVxWTZ5OU9mOUs0dkR6RkZjMHR6QXptUWlOYnpBd2FYMGRtaERqdUxQOVBiQU1ubGo5d042WFI4NjRuTGVXRm00b1B1bVR2ajJjRVhoUGN4dkZueDB2Tg?oc=5",
-      "published": "2026-12-28T17:00:00+00:00",
+      "title": "From juicy celebrity memoirs to unputdownable fiction: Our favorite LGBTQ+ books of 2026",
+      "summary": "From juicy celebrity memoirs to unputdownable fiction: Our favorite LGBTQ+ books of 2026 Queerty",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVpmZG8zUjBRUWtrM0w4ZHlITkx5UVJ1S25tc3ZBZVlpSnp0dkJxbVJJUzFBRHRwalRrYkVjUGVMOGh2cWR4ZTJYa2pKcDVYa2M2SnVUaHMyaWozUFFRN29URENBWGFWQjVxYkhXWjZIR1kwUEtjRW5xbkNlb0pULVNRUDRSbDAtMlRNblJ2YWl0bHk3Snk0MWpNRDF5cVI2M0c1MmhOY0o1RVI1NTVieDRTSHItc2pOOGNYWg?oc=5",
+      "published": "2026-12-28T18:00:00+00:00",
       "beats": [
         "LGBTQ+"
       ]
@@ -266,122 +375,12 @@
       "source": "CBS News",
       "source_feed": "CBS News",
       "lane": "General",
-      "title": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say",
-      "summary": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFRINnd3a2VfbFdxNXVDbTZWQThSTUxMV0o4dWtYbW1QOG5hQnRMRlg4enNkT0l5NC02ZGJGTkNBTWFUSXhtdGxKUElKeHBkTEgwS0drLU5hcHBPR1JVdW1mV1RITzZyNzNocFZBbS0yeW0tNU5SelFWZWx6V3VoREFqM1A1bUNMWUg4b0ZOaHNGd1NJQU9wV2V2RDVOd3hQRHVOZVJKMndLR25MRjNuWmZ6Nl9ydlhZWW04?oc=5",
-      "published": "2026-12-28T15:12:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Japan executes mass killer who carried out deadliest attack in country's modern history",
-      "summary": "Japan executes mass killer who carried out deadliest attack in country's modern history CBS News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWRLVUZpbkJDbktEQTlZSnZoVFRVVVRITVU5S3hKeW5JaVpOY1ZMdER3MTFwRnppWEZMT1BCSXA4WHpZUG84NDVCeVRHajdHRHdsb1BtMEloN25QOEdlUjEyTUIyZHFRajRRWVNvdGNzWEk2SXFOeHk0MFNlS0hJb3BoNA?oc=5",
-      "published": "2026-12-28T15:10:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Queerty Crossword: Dec. 28, 2026",
-      "summary": "Queerty Crossword: Dec. 28, 2026 Queerty",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91RjhMNWdEZFVrSXg5NXpwY3Mtd25tc1FGRUU0aWtUc3FGSW16a2ZpTWZDam5zSUxUZ2lSblZMUlU3T1BueHFDdDBneGNjd3BvZEk0WDBQOE1XakM1RWs2X09kQTNBMzNfdEpqVmJTdmo?oc=5",
-      "published": "2026-12-28T15:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
       "title": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\"",
       "summary": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\" CBS News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2NhTm9uNlZZOTRCZjZDWUJaREtLTWFQbGJUdS1fVnN3Qi1MOTNhSGVNZVY4a0Y1NjZKTS1pek5KNFQ3WlFqOWJXbHRZUHNQbFJnd1RQQVNnNHRiRVdJU1lJOHJsUjdSTHpGeG1jbVJreTdZU3VNVzZ2WlpScnJYMQ?oc=5",
       "published": "2026-12-28T13:00:00+00:00",
       "beats": [
         "Politics"
-      ]
-    },
-    {
-      "source": "EdSource",
-      "source_feed": "EdSource",
-      "lane": "General",
-      "title": "2026 by the numbers: A year of education data and discoveries",
-      "summary": "2026 by the numbers: A year of education data and discoveries EdSource",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yc2duZXktcTJQYzMwLThialBFN1NDZG03c29ucVJ5UndNeXpiOGsyR1BYRGQ2U1ByeW42S19HcGt6RHpYcV9mVFdjakdXSTV6c2EtaDFFcmZhVnVPVUs1RUIzNHZTdno1TjAwOGwwU1UxanBma2FDdQ?oc=5",
-      "published": "2026-12-28T11:22:43+00:00",
-      "beats": [
-        "Schools"
-      ]
-    },
-    {
-      "source": "The Advocate",
-      "source_feed": "The Advocate",
-      "lane": "LGBTQ press",
-      "title": "Trump-appointed judge joins unanimous appeals court ruling against Pentagon as trans troops return to work",
-      "summary": "Trump-appointed judge joins unanimous appeals court ruling against Pentagon as trans troops return to work Advocate.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yLUxlS0NPNU8tX1dTVjFSVFRaZWJWRUxBa0pocjI4UG81anhkQ29CQ0I0SlN0S2pEMDVTRWRWb29JVmpmOC1FLWtpd3l4ZVBEc1lPTVB2ZTRkb3hERE1ZTTlRN19uN0pEajZoTzBvR3NlRVZSRGc?oc=5",
-      "published": "2026-12-28T02:21:55+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "The Gay Dutch prime minister’s surrogate pregnancy announcement had 2 extra surprises",
-      "summary": "The Gay Dutch prime minister’s surrogate pregnancy announcement had 2 extra surprises LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPak1MRjRPdEo4bnlJMElDY0VHQkxDXzhXQTFZN3Y5RTdfa1ZGUTFTS2dZTllSUXl4akFJWjZKNHN3d0tVNmdkY2ZZU1hzeXY1NjJUZmRLWHhvMFBCdnVRcGo2QXhoOThNVkdldzQzRS01QXBBcjZTeUJHeXFGcFN5VkhYWGJzMXBlZGpzbnpOaXZhYnVRVGd0LUFtaGJjc3UxVVRQV3l6aHMybWtpN1dFSWpfb0VFeGFPSndxdkJR?oc=5",
-      "published": "2026-12-27T20:00:00+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "Redwood City man's Christmas decorations help continue \"Candy Cane Lane\" tradition",
-      "summary": "Redwood City man's Christmas decorations help continue \"Candy Cane Lane\" tradition CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTI3bkRMbWJqM3Vwb2dmUTZVX1lZR19pNzRLSFFqSThvRGxJV3c2MnRCbjlNWmpSUmFodTVHWExxQjZSdnl4QWZaeGpVUDBGY0VQQUVjY0dnaGdYdDBLaTA1WTF5UTNZUzFnVUZDUmNQTmtnWVFoVlEtVXVoel9ET0xId1F6NXJEbFFFM3J5TXNwZDZsNVY0eA?oc=5",
-      "published": "2026-12-27T17:09:19+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "Uganda's president's son calls for an end to \"Kill the Gays\" bill but stresses \"I hate homosexuals\"",
-      "summary": "Uganda's president's son calls for an end to \"Kill the Gays\" bill but stresses \"I hate homosexuals\" LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWRPbVpJak9DQ3FKRG51U0MyQk9oQU9yY1Nod005RXZDV19seXVPSUN2TlhqSEkwNHR6dWhiLV9uUWtBaEc5N2c5aVQ1N25DU3JtQW1fX3FFU3hFUDItYUltZkJUdG5SNF9WdjQxbEdQOGx0SkpZZmhFUWlaMjJvSGk2T1BpcnRhZ2V2WDdzanNjRkJtTzZ2aWhodE9SNjN0ZmNpS3dQWUVtZHRzMGhIS3RpaUhkalNlM2x5YXdUQVBoa0U?oc=5",
-      "published": "2026-12-27T16:00:00+00:00",
-      "beats": [
-        "Politics",
-        "LGBTQ+"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
-      "lane": "General",
-      "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-      "summary": "\"Hail and Farewell\": A tribute to those we lost in 2026 CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFE1aDZ2aXlSMWU0UlFEaW1pWkF2TFBYczljTURQR1hWUjhlUXVld2JjYXVVZGtjVU9mUXM0VjFZSnMyS0U3b3FJWXRoN1k0Q2Yzck5vcW5ZRWZkTWlnSGhGRXl4d0VqejFhN1FjejhvSFZQUk5tU2JJYVJVa2dKOEktaWdlbkY4X2c?oc=5",
-      "published": "2026-12-27T15:11:00+00:00",
-      "beats": [
-        "LGBTQ+"
       ]
     }
   ]
