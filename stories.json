@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:34:22.962300+00:00",
+  "updated_at": "2027-01-01T12:15:57.598730+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -20,28 +20,87 @@
   "errors": [],
   "stories": [
     {
-      "source": "CNN",
-      "source_feed": "CNN",
+      "source": "CNBC",
+      "source_feed": "CNBC",
       "lane": "General",
-      "title": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
-      "summary": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action CNN",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
-      "published": "2027-01-01T02:24:00+00:00",
+      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "summary": "China's BYD posts weakest sales growth in six years as competition intensifies CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3F0anRGSmpMeW04MmQyWnczb01WLUQyaGRGakVBcUZ1eEYtVFJ1bDVSY0g4bV9kZ3k3RUZEY3l3S09DeW93cGRsZU1hOEc0VDlWYTlSY1Nqb2dtR1h2eGRzVkVaQXp2MlMxWEFnOXNCNDBHbVoyV0J1LXpMQ3pKWkhHeDRkb0VvLXEtMERFZzhpZEtVdndr0gGcAUFVX3lxTE9pTzE0a1dTbkE1clNOZ0dHbEZjbXlMQTA0elhJS1J5LXM4ZWdUNTNBTzdnanctSHhVa2I2SWJhMVdvRzl2bl9PNVRKenhoRWR6ZHRSUl9USXVwN25zZVRxMkp6SHJ1aVB0WFZuZTEycUVYTU8xQ1ZOa2hOMHJMdnlRQ184YmxzM2ZrZWVQTFlMZUxKQlQya2MxQncxWQ?oc=5",
+      "published": "2027-01-01T10:53:21+00:00",
       "beats": [
         "Politics"
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
+      "source": "CNN",
+      "source_feed": "CNN",
       "lane": "General",
-      "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
-      "summary": "Newsom Opts California Into Trump’s Federal School Choice Program The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWdQU0E0cjlMOHpCS1VuX3BWdC00bF9SSDRRcVktM3I2aEVTS3VLVVhQMC1wQzlxSEtORXBTemVGMWdqZzJIdm5TWDRnWDhVbzl5YlFIMll4Q3prYzlGMFhDamdVa1lFMWc0bjdPM2hPLTQyaVZQaldxMHdBMXMzQUM2a2w3RXJrMkE?oc=5",
-      "published": "2027-01-01T01:02:52+00:00",
+      "title": "The Top 10 crime and justice stories of 2026",
+      "summary": "The Top 10 crime and justice stories of 2026 CNN",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvWDBLS3JuME8wcGJ2T3R3VlUyRVFkaGpYWWZZQnNxanFSMUstdmtHa0pORW1DNmEtbFZ0bzA3ZDY2dE5MLVVkc0pNcV9hYklyXzVDeXlUZy02VVpteDU5YlRBZw?oc=5",
+      "published": "2027-01-01T09:00:21+00:00",
       "beats": [
-        "Politics",
-        "Schools"
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "summary": "California high court rejects governor's request to commute hundreds of death row sentences NPR",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbzc5cVVGajdXNVFGX2M4MWtxbzRJVGMyWGhmaVFScGo3WDBxeUNfTUhBTzktakJtQmcwUWZ4ZzN3WGtZOUJFRTdNWGd5TlgwZ3llQXFNRjRqaTVqODBWdDFLLUhaSFpjb2p4eFQzUUxpeENmOTQxUHJEVEVLZDlQX0xXbmRPbWxVQ2JrVWp2eXZ2a0hJUDc5MU5HTG94LUV0RHpiWVhmMlFpRnNtUm00aE00T1pESXFkWWhzYXlyckFjMkduLUEyRg?oc=5",
+      "published": "2027-01-01T05:22:10+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+      "summary": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him CNN",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1RVeGV3dnVXYXk0S01UNmdjR1VPSENDQVZVVzVzTW9QZWZFVk5iVHhicVhtZndnLXZucVlGOUJEOTd2V0ZYVFdqel9XZm5zWUVuTUlaN1dGMTYwZGk2bTVhNm1TNW9Zd1FNZ05rSVp1ZkFnWlBJcFF0R013SnNDaU1FLV9lX2Q0anVLZXJfLTk?oc=5",
+      "published": "2027-01-01T05:07:28+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Why is Gen Z embracing a generation it once mocked?",
+      "summary": "Why is Gen Z embracing a generation it once mocked? CNN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0UnlyUEJPNmJtZHhWbHYzQms5aUdZaFlhQnNrWDBFSk1qNmwtRC15V09oelRhd3U2UnpVdUNwUE4tOThMZ09NOUdyTS1tVjdxTFEyQk5fbFNpOENUM21DLU9OSXpGemFkMXFDeHJEZw?oc=5",
+      "published": "2027-01-01T05:01:21+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNBC",
+      "source_feed": "CNBC",
+      "lane": "General",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary": "Will the Iran war end in 2027? Why experts see a prolonged standoff CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5",
+      "published": "2027-01-01T05:01:01+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "The year ahead: What the world can expect in 2027",
+      "summary": "The year ahead: What the world can expect in 2027 NPR",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcUFSRmt1NVpqOUE0bWFRRDZYd0lBRjF3UVJJbG9hSWhES1hscXlMUFgteENXSlRxS0lRX1U5YU1pYU9BX0pzdDFoSW4xM1gxbWVHR205RDF0ZEczbDg2N0tleVYzMDJET1V1TGY1VmlncWdC?oc=5",
+      "published": "2027-01-01T05:00:00+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -57,54 +116,6 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue",
-      "summary": "On New Year’s Eve, Chief Justice John Roberts praises a president who held his tongue CNN",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZldCQjBMQmg1UmIzQjh1eF9MMGk3dVVkQmZvNkNTZFpGY2cwYWg4UmRscnVod1ppeXNkVmFJZlZoRWlFLTlYMnF3c2w4T1B6U016Zm1tUHVidFBzQ04xbm5nZEZGNUpPS256UzVzdzgwcUdtd2NzVTJUTEpuaVRHejFSYXlmWmhiUVE?oc=5",
-      "published": "2026-12-31T23:00:20+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "NPR's film critic Bob Mondello’s favorite movies of 2026",
-      "summary": "NPR's film critic Bob Mondello’s favorite movies of 2026 NPR",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkpUMHNKOW1RTHNVMWpDMFIyZ2FJRm1seWxzajMyVEZMRUhiWnFHQ01GczUtNWFKaHpoWEo4MlZFdDc2NVFGbGQ0M3ptRTJRTlVkMkR5YjlYWHh5T3B4T2NIRnlYU1VEQld2WE9QLU90ZDVPd2VOc0wwQ2ZtcDVjb1d4Rk41TmRPMEFCM0RFeDFFZW5BMTM1T0c4RGRjejNI?oc=5",
-      "published": "2026-12-31T22:54:03+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-      "summary": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35% NPR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
-      "published": "2026-12-31T22:50:49+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-      "summary": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 CNN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
-      "published": "2026-12-31T22:30:00+00:00",
-      "beats": [
-        "Business"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -117,30 +128,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-      "summary": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVozUUtwSHJoRnVxMWF2MHJjRXZPbXJzbWRVNTROaW5OdExSNGFqNzJSUk4zNGpTVFhicDdZVEFLdUVESEdzZnhyaXVNTV9UNVFPSzUwQ0RsRGhVbFVabVdHVjJ4clc2LVRDMWF5ckRleXdXeDg5d0E3dXdhVE91MXh2WTREckNhMlNVYzZVUUo3RWs?oc=5",
-      "published": "2026-12-31T21:26:24+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-      "summary": "Trump taps EPA boss Lee Zeldin for acting UN ambassador CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pY24tTmJINmZNQ1A3bm55REZTbDBLU2pESUpiOFlzQ0Fnb2QxbEhkZkdVbmxOWFQ0RzBhcHMtTGlMYnQ3TXJKVU5CT3JmUnlPSmptbFdTNThPU3JFcTlwQ3BCcmo4Rm9vY3lfamc3VUtiUGUxc3fSAXtBVV95cUxNTS0zaFNQVVZITTAwSkJ4a2FJM0pLbjNrUE9rYXZaUnR3MXFXTU5kYTRMZUx2SkNOSGYzVGZGQzRkcWJFLTZCX0FkdTQ5VEFySFBvNDJRZ0ZrWXdTSEYzTmdGN3BRV0t4UWIzVTg1MFBsbEdEYnJZQnZoTEE?oc=5",
-      "published": "2026-12-31T21:18:51+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
@@ -148,18 +135,6 @@
       "summary": "FAA strikes deal for potential stake in AI firm Air Space Intelligence CNBC",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
       "published": "2026-12-31T21:14:28+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNBC",
-      "source_feed": "CNBC",
-      "lane": "General",
-      "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
-      "summary": "Kalshi held in contempt for violating Washington state gambling law injunction CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0E3MDQycHRITmN2Qm5iRVhtRGZwSlJGTVBzYmlMWl8wRDY0ZnMtdVlHdldtdWc0M0RZV3d2WHl1T0hzMmUwWVZhcUVET3hmUW1iaU5HRnpZUzUweHQtWG1UcUxzYUZPeFJNOFhNVkkzblNGdVExY3h5aWN3WTdaaU9HVFYxS2JKUGhvZVJEU1ROZFU5SUVGNGtGeERYcjd0a2N6WjBzNNIBrAFBVV95cUxPeWw4LTNvd08xalZtSlctRkhMNDB0YURhdmEwdWJOdmV6VVdMLWNuN0twQmNsMTFOT0dIMm9LeFc2X0U2dHFZekk3WTg3UUJaY0pmMEs4a1Bzc2NHOWU1bk9ZYmlEZE51QUJETElKbkEzVXkwLUduN2xUc3lUNGRkeEpFcVdzcHlYQ21nMjMwa3dhOG50V0VjQWdFb1h6Q2ttOXJYRzAwY095U3lL?oc=5",
-      "published": "2026-12-31T20:36:46+00:00",
       "beats": [
         "Politics"
       ]
@@ -177,15 +152,27 @@
       ]
     },
     {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "NYC gay bar gets death threats after showing the new Harry Potter series",
-      "summary": "NYC gay bar gets death threats after showing the new Harry Potter series LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVVQSy1HUHE1Sl9lcHFaWTBqQmNwMHhZelNXUGVfRjVLdFVET0ItZ1M0eGxFWmNDUGpnSFY3RFVjU3l4MTVOZ0pjbWoyVWpNbmFKbnNELVVjdGhPSnd1eFdyX21BWEtaQWx5anhxV0x4RmY4TzBraEJtb3lqTzFjSy02THZwODgzZUxFdUZmcjM4ekZ2bUFfQmZwNlBMMjY0VlZXeWtn?oc=5",
-      "published": "2026-12-31T18:38:15+00:00",
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+      "summary": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ09ZV3psQkJzbXF4eTFhQkJEd0NyaWVTaWFNUzJ4MGhLSnh3bDVTb2JxMi1tQUVBeGhFX2hpdEJ4WWVkTU0yRlk2ZFpXb2pqMlNvbVFzTlE5Q0lTaWlLTjFsUlFJREx2eVNDeUxmaHVuX2JNY3JpZG9uY1JaaHlqR1d3?oc=5",
+      "published": "2026-12-31T18:09:44+00:00",
       "beats": [
-        "LGBTQ+"
+        "Politics"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Opinion | Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.",
+      "summary": "Opinion | Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites. The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MSjdxNTZHN3VEVXhDcmhZVHpXWGVqNFVFWWcwa2Z5Yk4zYmU5NzVRNnBfT2YzVFB6ZU8tYWFBMXBKN0J0TmMzaUdwUHBZUDFZcTRHenBDSHFnVTR0UmI2WU40bTN5OFNHRWJ0S1ZFMHNJOGhqcGVNUw?oc=5",
+      "published": "2026-12-31T11:00:32+00:00",
+      "beats": [
+        "Politics"
       ]
     },
     {
@@ -213,6 +200,18 @@
       ]
     },
     {
+      "source": "NBC News",
+      "source_feed": "NBC News",
+      "lane": "General",
+      "title": "Trump sends formal war powers notification on Cuba to Congress",
+      "summary": "Trump sends formal war powers notification on Cuba to Congress NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5",
+      "published": "2026-12-31T02:16:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
       "source": "CBS News",
       "source_feed": "CBS News LGBTQ",
       "lane": "General",
@@ -232,18 +231,6 @@
       "summary": "Trump Weighs New Round of Major Strikes Against Iran The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
       "published": "2026-12-31T00:13:19+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CBS News",
-      "source_feed": "CBS News",
-      "lane": "General",
-      "title": "Owner of defunct golf course in Colorado donates land to Broomfield neighborhood",
-      "summary": "Owner of defunct golf course in Colorado donates land to Broomfield neighborhood CBS News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnJobTBSdFdKQngtMm1qMzBhcFFqWnBnUlhUXy1TX1ZKVy1jRTJFY1VieVVjS1ZpeUswM2RwTlI1M29lTzRiYllJSEtRUEJiWWFubDAyTGs5ZXlXVHVPang1SklRTDJCdTdBV0M1SmJwTEhXVU9vYVM5elNHSTdadjFaNU5neEpmX2RsSTdCdS1YckNtbi1YTkptOWozV29IRENmbnBWMA?oc=5",
-      "published": "2026-12-30T23:08:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -286,6 +273,18 @@
       ]
     },
     {
+      "source": "Queerty",
+      "source_feed": "Queerty",
+      "lane": "LGBTQ press",
+      "title": "A gay couple’s seasonal proposal goes viral and warms the internet’s heart",
+      "summary": "A gay couple’s seasonal proposal goes viral and warms the internet’s heart Queerty",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2pWdWdWcGpUdU1uU0x3OEd2aGoxWTlNTjF2dEtrcWJjLVdtWEJWWDNkUTNlRzNMMWFDZEJ6Rm1CUjJJV2ItaUd4LTJJMFZJb2EyMHBtOUNQbVZfT1ZFQXI1UkJjdkZhMjJ3c0k3MWJuc195d2Z2a1pzTUYyakpmM1BNT203TGx3eXBiOGFKWmFpdV9rTGpva0NtRk90dkljUGw5Q0FrVTRuZw?oc=5",
+      "published": "2026-12-30T19:00:00+00:00",
+      "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "The Advocate",
       "source_feed": "The Advocate",
       "lane": "LGBTQ press",
@@ -310,6 +309,19 @@
       ]
     },
     {
+      "source": "LGBTQ Nation",
+      "source_feed": "LGBTQ Nation",
+      "lane": "LGBTQ press",
+      "title": "2027 will bring the queerest Congress in US history. It’s still not enough.",
+      "summary": "2027 will bring the queerest Congress in US history. It’s still not enough. LGBTQ Nation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc1Zyc2pvSG5LRFlneUpURU5BcHZQNk5lR1gzd3FuMGdjcXBucXNqd0tkLXdZb3dlbkFaREkwX2c3bFRJYmRfNTE4RGxmWVY2aDZkQ1NGMUNsMXkyUXJ0TkdseHlKZFQ1Qm0wNmU5QkdVT3ViZ1RUYnNQVDFvdWZaU0lTcW9VVHBQeHR3OW1ISkxISHowNkl6eGl3d25RajhBLW1TMjJBY2tsM3RvUGc?oc=5",
+      "published": "2026-12-30T18:00:00+00:00",
+      "beats": [
+        "Politics",
+        "LGBTQ+"
+      ]
+    },
+    {
       "source": "Queerty",
       "source_feed": "Queerty",
       "lane": "LGBTQ press",
@@ -322,27 +334,15 @@
       ]
     },
     {
-      "source": "Queerty",
-      "source_feed": "Queerty",
-      "lane": "LGBTQ press",
-      "title": "Gay bears are defending Seth Rogen’s attractiveness after author trashes his looks",
-      "summary": "Gay bears are defending Seth Rogen’s attractiveness after author trashes his looks Queerty",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUFOX3FnQ0ZtYV92Z3hqSVlMcVd3YzJCSUZHTTBNVDQtN0V6MnFaTWxHVDRnOXpoazRQblVTTWNDbVdIQUJuWFJHMW9sbzF6QjRpdHdHR0gtNmo2aWQxdmpYS29FbDNOWjhpRTgtVDhFODRZUGJoM0p6bGVzaHphTVFjNHh0OU9ndXptMjVkSjc4VWdMRnpGS21Sd09YQ2lPUkl2bEx2RGl3TkNjOENGQmxmSFhtUQ?oc=5",
-      "published": "2026-12-30T17:00:00+00:00",
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "Oakley welfare check turns into homicide investigation after 2 people found dead",
+      "summary": "Oakley welfare check turns into homicide investigation after 2 people found dead CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGQtMmpfcDhsTW1ySGNpMWQ5ZDZCc3FaaHdwZHh0TTdMZTA5TENBX284akMzV3FDTXV5VW91a3VXalhEQ3RWQ28zcnRiMnJQMEF0dV9rUDVnTDlLV0hCYk84S1N2MHdrSk11UFUyaFp3OUo0X0VUbVJVODNVblVVaVRlbC1KNkhy?oc=5",
+      "published": "2026-12-30T17:31:02+00:00",
       "beats": [
         "LGBTQ+"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’",
-      "summary": "Meta’s AI chief apologizes for using a slur and calling humans ‘stupid’ NBC News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2xsTldNQWhkakdCV0RSM0JVN3JtNlBzSmgzb1pvS3I0QW9PcUJDQWF3bWtLUlRNY2s0NlNlc0wtcHVOR0R3ZV9PbUNWWm1hcGVsN2NNMVFmM1ByQWVOOGhQdzlCMjNCblREeWlpbHNsYmlMRVVSRUtaOHJHZHpyTzB2N2s2WlZFZnBYaFdyTUZkeHZycUVMRHB2MXBxcEtHMVB4cG80LWk2X3o5bUE?oc=5",
-      "published": "2026-12-30T16:34:17+00:00",
-      "beats": [
-        "Politics"
       ]
     },
     {
@@ -370,15 +370,15 @@
       ]
     },
     {
-      "source": "CBS News",
-      "source_feed": "CBS News LGBTQ",
+      "source": "EdSource",
+      "source_feed": "EdSource",
       "lane": "General",
-      "title": "Baltimore counts down to New Year's Eve 2026 fireworks over the Inner Harbor",
-      "summary": "Baltimore counts down to New Year's Eve 2026 fireworks over the Inner Harbor CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTNGMFVnRmhUY0hWaGFCNmxHNng0eHp0ZGVVTmlFY3pVMDBWSzJDeVhCQURUZ1dhVV9uQm5Kc3h6dG1QYkRZS2F4anFMTUgxRWdHbHR6d093clkwTkdEa0taMlRXa3BVSkNGbEc4QVIwWGZBOFdZdzRVOE9iR3RpbmxNZThsN2pUcHlvU1djdDgxdw?oc=5",
-      "published": "2026-12-30T15:23:00+00:00",
+      "title": "Grade Levels K-12",
+      "summary": "Grade Levels K-12 EdSource",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOHRxckZLdENiUEx3MzNVT0F3aW90NkpmT3cycGpCdER5ekh6enc2c19EOW9SV1VtdndGcElKZF8xbFc1TlQwZ3RUanRXdXN5SExWVG8teEo1eXpjTkQ3c25Lc3Eyb0hvUXZGbk5Bc0NQa19kQWZCOWpBRm9YNGVLV3ZRTkt6MXZfQVhWNWQ3T2lwZ2huMzhZS3hja2RZakl2RmN4eWVSZFlpOFlRRHhKMk5PSi1ZVTdEMkJKNWYzNlpSVmdySXJuX0pYT0NKNXNyMWNUTnp2SWd0cVFBeE9WYmZOVFdqOVpmdTRmOUJ1UlJpZUV6U1ZxcQ?oc=5",
+      "published": "2026-12-30T10:02:13+00:00",
       "beats": [
-        "LGBTQ+"
+        "Schools"
       ]
     }
   ]
