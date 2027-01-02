@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:27:35.455334+00:00",
+  "updated_at": "2027-01-02T08:19:55.323829+00:00",
   "lookback_hours": 72,
   "story_count": 30,
   "sources_requested": [
@@ -19,6 +19,78 @@
   ],
   "errors": [],
   "stories": [
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "summary": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5",
+      "published": "2027-01-02T07:53:31+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history",
+      "summary": "A new state-funded film in Russia is a hit with Putin but even state media says it sanitizes history CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wV1ZiTlp6eHNhcVFYNzFQQS0yb3hCd2FBV1J6WnBleXA4cjRFTmdLQk9XMGFBV21pak9nZ193VVh5VkY2Y1I0b1FpcUJJVnR2NUNscUk5ZVo0YWthTDhmTTlYeEpSVmJoX09tVGpTc19SejRyTlFDSzgzbw?oc=5",
+      "published": "2027-01-02T05:01:20+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "summary": "Cuba shows strike damage as U.S. intelligence offers cautious assessment NPR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVTUm03a2RsUWVDMlg3UTlKamxQclp6elY4QUdpSndSS3I0Q09laUlpNVU1S3N0bGtUd05COWU1X0FLbTd5di1BR2kybFNfOWNpY2o0aXFEakdKMzNrT29qNUhfU0xCbkNQQ3lQMlpBZVdGc2w5WTBQN1prQUpHSml0M05UbVNUZG41RXliX3FiNUVZaXNzVXBOVjRrdw?oc=5",
+      "published": "2027-01-02T03:38:24+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+      "summary": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say CNN",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+      "published": "2027-01-02T03:30:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CNN",
+      "source_feed": "CNN",
+      "lane": "General",
+      "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+      "summary": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days CNN",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5",
+      "published": "2027-01-02T01:49:00+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "NPR",
+      "source_feed": "NPR",
+      "lane": "General",
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "summary": "Rose Bowl Game postponed as severe weather pummels Southern California NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1Qxa19SLXF3LWh2U1ZoMWlMLW9tRklsWjVmUWpHTFNBenZSUnZTUHY5ZW5RRGpncWFJNzVaRGh4TmF1aUZBdkpLb1RKOG0zcU1uUWFsaTZvUnlGd3JTb2ZMd3gxMlZpSVZnWlF3OTFObXU4NnFNcTg3V19zS0RNWDEyWUJxQXg1?oc=5",
+      "published": "2027-01-02T01:13:46+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
     {
       "source": "NPR",
       "source_feed": "NPR",
@@ -56,54 +128,6 @@
       ]
     },
     {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
-      "summary": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport CNN",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0taTFxcmRDNEpwdXU4N3h0alhieHlMWHNfQkNOZTR3MXdZdjd4UlYxVnUwT0Z1bllaSXk3NnV3S3VxeXQzaDBLakV0SUtQWWJIem1CNnBVZkVSTlRUS2J3SS0xXzAzcEU1M3c?oc=5",
-      "published": "2027-01-01T22:35:09+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NPR",
-      "source_feed": "NPR",
-      "lane": "General",
-      "title": "AI is killing the web. What’s coming next? : Planet Money",
-      "summary": "AI is killing the web. What’s coming next? : Planet Money NPR",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xUldFN05ZcXVEblBDUnVDUGpoZTB4ajBMcV9KTi1SMDllcmFqOWdteHpRUWFEVERVXzU2bkF0cmp1UVNHcC05WTIxMzVTTGVQMW9wWEM2a3NNcUxkM2FxZnJxSDBWSXp6ZWlKQ2pQR1ZwTEhiWEotNl9DczFGdw?oc=5",
-      "published": "2027-01-01T22:00:00+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "NBC News",
-      "source_feed": "NBC News",
-      "lane": "General",
-      "title": "Rose Bowl postponed to Saturday as severe storms batter California",
-      "summary": "Rose Bowl postponed to Saturday as severe storms batter California NBC News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdllldUFQektHWDgtSFpZM1V0aDB3UW00YXE4UHpGS0YwY3FZeFF0ZnhKMnQ5MHcxYXBkTzR3RzNEQlB5cllna2hOSnlOYzVNLXY4dWcwRFNYZndCeW92VTVOb1k1LWJWVFk4SzNiOGNsaFE5MzRUdWNqRkJEWHMxSVpDd3c0Mm8xSjZvdUx4MEc0TEJtZnRsYzhQS0RPaXhoNUJkWV9ZTDN1TmJhT1Vldm1aaEpsdURlUFF4MA?oc=5",
-      "published": "2027-01-01T21:43:13+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
-      "summary": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says CNN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
-      "published": "2027-01-01T21:34:39+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "CNBC",
       "source_feed": "CNBC",
       "lane": "General",
@@ -111,18 +135,6 @@
       "summary": "UK withdraws embassy staff from Iran as Trump weighs major military strikes CNBC",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
       "published": "2027-01-01T20:58:33+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "CNN",
-      "source_feed": "CNN",
-      "lane": "General",
-      "title": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-      "summary": "‘Making a Murderer’ subject gets life prison sentence commuted by lame-duck Wisconsin governor CNN",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
-      "published": "2027-01-01T19:20:54+00:00",
       "beats": [
         "Politics"
       ]
@@ -140,13 +152,13 @@
       ]
     },
     {
-      "source": "NPR",
-      "source_feed": "NPR",
+      "source": "NBC News",
+      "source_feed": "NBC News",
       "lane": "General",
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "summary": "New Year's storm batters California with more drenching rains and a blizzard in the mountains NPR",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWx6SUNsT0tsdWpNZ3EtejZiVm00T1BwODl4X1BfQUhiWjZaY1d6SnZaaDFTQWpGTEs5ZS1XOENBMl96VEFxM1R0ZXVrcTlfaUdKWUUzajkxWE1mdDBrZmVTclhXT1NDTXRfeFZoVDIyRWdZWmlOV09UTG8xVF8zdVptUTB1Zw?oc=5",
-      "published": "2027-01-01T17:24:12+00:00",
+      "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
+      "summary": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdllldUFQektHWDgtSFpZM1V0aDB3UW00YXE4UHpGS0YwY3FZeFF0ZnhKMnQ5MHcxYXBkTzR3RzNEQlB5cllna2hOSnlOYzVNLXY4dWcwRFNYZndCeW92VTVOb1k1LWJWVFk4SzNiOGNsaFE5MzRUdWNqRkJEWHMxSVpDd3c0Mm8xSjZvdUx4MEc0TEJtZnRsYzhQS0RPaXhoNUJkWV9ZTDN1TmJhT1Vldm1aaEpsdURlUFF4MA?oc=5",
+      "published": "2027-01-01T14:09:00+00:00",
       "beats": [
         "Politics"
       ]
@@ -225,18 +237,6 @@
       ]
     },
     {
-      "source": "LGBTQ Nation",
-      "source_feed": "LGBTQ Nation",
-      "lane": "LGBTQ press",
-      "title": "NYC gay bar gets death threats after showing the new Harry Potter series",
-      "summary": "NYC gay bar gets death threats after showing the new Harry Potter series LGBTQ Nation",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVVQSy1HUHE1Sl9lcHFaWTBqQmNwMHhZelNXUGVfRjVLdFVET0ItZ1M0eGxFWmNDUGpnSFY3RFVjU3l4MTVOZ0pjbWoyVWpNbmFKbnNELVVjdGhPSnd1eFdyX21BWEtaQWx5anhxV0x4RmY4TzBraEJtb3lqTzFjSy02THZwODgzZUxFdUZmcjM4ekZ2bUFfQmZwNlBMMjY0VlZXeWtn?oc=5",
-      "published": "2026-12-31T18:38:15+00:00",
-      "beats": [
-        "LGBTQ+"
-      ]
-    },
-    {
       "source": "Education Week",
       "source_feed": "Education Week",
       "lane": "General",
@@ -285,30 +285,6 @@
       ]
     },
     {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Opinion | Why ‘Avengers: Doomsday’ Is So Boring",
-      "summary": "Opinion | Why ‘Avengers: Doomsday’ Is So Boring The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FTjNreTdmUkRqeGx0RDFkSkVKMXFOQ2UwNUVKZTBOY2dPeFVZOUQta3NDRFpDZUhQWVNfdXNrQ2NhSmdnXzJqMkZqZ2FpSEZBaXZoZ3RTcVBEVzM3T0Z3ZTMwZVpPTWhnU01sWHBKOFh0Nlc3WE9MNHE1TFFpaTQ?oc=5",
-      "published": "2026-12-31T11:00:25+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
-      "source": "The New York Times",
-      "source_feed": "The New York Times",
-      "lane": "General",
-      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-      "summary": "Inside Ukraine’s Largest Counteroffensive of the Year The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFFOVlpSa0hTNUQzb2piYTh1Q09CclJ1b0NaREV4YjVubVZPVjVpVm5ZS25QT3p2T2czMGVJbkpGNkFNOFZjZ1ljeHpaSk1nRXlaX1FyTHNaSVpoVWcxcUE3bjF2WDhnNFRGcGVpQWNWYzBhNDVjRHg0WHRnc1R2YVQxaWhveGh6VWI1RkY4X0hvSjBkY2YtVQ?oc=5",
-      "published": "2026-12-31T10:01:26+00:00",
-      "beats": [
-        "Politics"
-      ]
-    },
-    {
       "source": "NBC News",
       "source_feed": "NBC News",
       "lane": "General",
@@ -329,6 +305,31 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDRTNGZKLURDa1VvbTJCdnktVVJNdHBNN21NUVgyV0Z6UXRxTVdDWWxTdWRzTnUtWTRPYjZYUE00RVFFYm5abzUtcmh3S1dIRzJOa2g1MERNSTZwQ2FvZWhfN2pEVnFRWkZpT3Bydmk4RzNib3Q1bWRwekNNOFhiM2QyWW9qYTVXeFlyVm9oRi02d0JDWVpSeEFteEpnZw?oc=5",
       "published": "2026-12-31T06:01:24+00:00",
       "beats": [
+        "LGBTQ+"
+      ]
+    },
+    {
+      "source": "The New York Times",
+      "source_feed": "The New York Times",
+      "lane": "General",
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "summary": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
+      "published": "2026-12-31T05:01:22+00:00",
+      "beats": [
+        "Politics"
+      ]
+    },
+    {
+      "source": "CBS News",
+      "source_feed": "CBS News LGBTQ",
+      "lane": "General",
+      "title": "New Year's Eve fireworks show in San Francisco still on, mayor announces",
+      "summary": "New Year's Eve fireworks show in San Francisco still on, mayor announces CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGJ2MXN2M0MxYmVCNlJCQk9jNEgtZmZnZ25XS0hud2xZNDh5dDJaVHZLVTBNYmtORDd0Nl9pZFlDQVJGRF90a2FrMnVXSng3ekFpLVZBXzR0cVhEMkRsRV92OWFTRm1XZ2o0eTJLRG9BMThWNzQ4UzBXRFdJb25MWGJaUDYxeDJpNlhQVjhTMmMxS1FBcTBtcFlpbXlPMEtscEE?oc=5",
+      "published": "2026-12-31T00:50:57+00:00",
+      "beats": [
+        "Politics",
         "LGBTQ+"
       ]
     },
